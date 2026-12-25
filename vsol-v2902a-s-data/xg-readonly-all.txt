@@ -1,0 +1,837 @@
+=== partitions (cat /proc/partitions) ===
+cat /proc/partitions ; echo __DONE_partitions__
+major minor  #blocks  name
+
+   1        0       4096 ram0
+   1        1       4096 ram1
+   1        2       4096 ram2
+   1        3       4096 ram3
+   1        4       4096 ram4
+   1        5       4096 ram5
+   1        6       4096 ram6
+   1        7       4096 ram7
+   1        8       4096 ram8
+   1        9       4096 ram9
+   1       10       4096 ram10
+   1       11       4096 ram11
+   1       12       4096 ram12
+   1       13       4096 ram13
+   1       14       4096 ram14
+   1       15       4096 ram15
+  31        0        512 mtdblock0
+  31        1      10240 mtdblock1
+  31        2      22528 mtdblock2
+  31        3      10240 mtdblock3
+  31        4      22528 mtdblock4
+  31        5       8192 mtdblock5
+  31        6      16384 mtdblock6
+  31        7      16384 mtdblock7
+  31        8       1024 mtdblock8
+  31        9       3584 mtdblock9
+ 253        0       9284 dm-0
+__DONE_partitions__
+user@OpenWrt:~$ 
+=== devmtd (ls -l /dev/mtd*) ===
+ls -l /dev/mtd* ; echo __DONE_devmtd__
+crw-------    1 root     root       90,   0 Jan  1  1970 /dev/mtd0
+crw-------    1 root     root       90,   1 Jan  1  1970 /dev/mtd0ro
+crw-------    1 root     root       90,   2 Jan  1  1970 /dev/mtd1
+crw-------    1 root     root       90,   3 Jan  1  1970 /dev/mtd1ro
+crw-------    1 root     root       90,   4 Jan  1  1970 /dev/mtd2
+crw-------    1 root     root       90,   5 Jan  1  1970 /dev/mtd2ro
+crw-------    1 root     root       90,   6 Jan  1  1970 /dev/mtd3
+crw-------    1 root     root       90,   7 Jan  1  1970 /dev/mtd3ro
+crw-------    1 root     root       90,   8 Jan  1  1970 /dev/mtd4
+crw-------    1 root     root       90,   9 Jan  1  1970 /dev/mtd4ro
+crw-------    1 root     root       90,  10 Jan  1  1970 /dev/mtd5
+crw-------    1 root     root       90,  11 Jan  1  1970 /dev/mtd5ro
+crw-------    1 root     root       90,  12 Jan  1  1970 /dev/mtd6
+crw-------    1 root     root       90,  13 Jan  1  1970 /dev/mtd6ro
+crw-------    1 root     root       90,  14 Jan  1  1970 /dev/mtd7
+crw-------    1 root     root       90,  15 Jan  1  1970 /dev/mtd7ro
+crw-------    1 root     root       90,  16 Jan  1  1970 /dev/mtd8
+crw-------    1 root     root       90,  17 Jan  1  1970 /dev/mtd8ro
+crw-------    1 root     root       90,  18 Jan  1  1970 /dev/mtd9
+crw-------    1 root     root       90,  19 Jan  1  1970 /dev/mtd9ro
+brw-------    1 root     root       31,   0 Jan  1  1970 /dev/mtdblock0
+brw-------    1 root     root       31,   1 Jan  1  1970 /dev/mtdblock1
+brw-------    1 root     root       31,   2 Jan  1  1970 /dev/mtdblock2
+brw-------    1 root     root       31,   3 Jan  1  1970 /dev/mtdblock3
+brw-------    1 root     root       31,   4 Jan  1  1970 /dev/mtdblock4
+brw-------    1 root     root       31,   5 Jan  1  1970 /dev/mtdblock5
+brw-------    1 root     root       31,   6 Jan  1  1970 /dev/mtdblock6
+brw-------    1 root     root       31,   7 Jan  1  1970 /dev/mtdblock7
+brw-------    1 root     root       31,   8 Jan  1  1970 /dev/mtdblock8
+brw-------    1 root     root       31,   9 Jan  1  1970 /dev/mtdblock9
+__DONE_devmtd__
+user@OpenWrt:~$ 
+=== mtd (cat /proc/mtd) ===
+cat /proc/mtd ; echo __DONE_mtd__
+dev:    size   erasesize  name
+mtd0: 00080000 00020000 "bootloader"
+mtd1: 00a00000 00020000 "kernel"
+mtd2: 01600000 00020000 "filesystem"
+mtd3: 00a00000 00020000 "kernel_slave"
+mtd4: 01600000 00020000 "filesystem_slave"
+mtd5: 00800000 00020000 "rootfs_data"
+mtd6: 01000000 00020000 "framework"
+mtd7: 01000000 00020000 "framework_slave"
+mtd8: 00100000 00020000 "factory"
+mtd9: 00380000 00020000 "art"
+__DONE_mtd__
+user@OpenWrt:~$ 
+=== cpuinfo (cat /proc/cpuinfo) ===
+cat /proc/cpuinfo ; echo __DONE_cpuinfo__
+processor	: 0
+BogoMIPS	: 50.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd03
+CPU revision	: 4
+
+processor	: 1
+BogoMIPS	: 50.00
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid
+CPU implementer	: 0x41
+CPU architecture: 8
+CPU variant	: 0x0
+CPU part	: 0xd03
+CPU revision	: 4
+
+__DONE_cpuinfo__
+user@OpenWrt:~$ 
+=== version (cat /proc/version) ===
+cat /proc/version ; echo __DONE_version__
+Linux version 5.4.55 (lijini@ict-152) (gcc version 10.2.0 (OpenWrt GCC 10.2.0 r16325-88151b8303)) #0 SMP Mon Oct 19 02:33:30 UTC 2026
+__DONE_version__
+user@OpenWrt:~$ 
+=== cmdline (cat /proc/cmdline) ===
+cat /proc/cmdline ; echo __DONE_cmdline__
+sdram_conf=0x00108893 vendor_name=MONU product_name=XB92 ethaddr=b4:64:15:3c:26:60 snmp_sysobjid=1.2.3.4.5 country_code=ff ether_gpio=0c power_gpio=1515 dsl_gpio=12 internet_gpio=13 multi_upgrade_gpio=070c1a1b000000000000000000000000 onu_type=61 qdma_init=802188 root=/dev/dm-0 ro rootwait console=ttyS0,115200n8 earlycon bootflag=0 dram_limit=512M srdsPortCnt=5 srdsParmCntPerPort=3 srdsIfNameAllComp=13,NONE,XFI,USXGMII,HSGMII,PON,PCIE_G3_1LANE,PCIE_G2_1LANE,USB3.0,USB2.0_only,HSGMII+USB2.0,5G_BaseR,FTTR_OLT,SGMII srdsPortNameAllComp=1,2,3,4,5 srdsEtherTypeAllComp=3,NONE,LAN,WAN srdsEtherPhyTypeAllComp=10,NONE,an8811,A,B,C,D,E,DSL,F,SGMII srdsPortCombo=06,04,01,02,03,00,0c,07,01,02,03,0a,00,0b,0c,06,05,06,03,02,01,00,07,05,06,03,02,01,00,0c,04,07,09,00,0c rfb_cfg=000,310,005,005,002,aaa,bbb rfb_no=rfb_defult rfb_id1=0 rfb_id2=00 board_args=ffffffff:0000000c 8811phy_addr=0-F-0-0-0 arht_low_power=0 tclinux_info=0x36d713,0x157000,0x369713,0xe38e8300,0x151e161b,0x0,0x0,0x0,0x0,0x0 dm-mod.waitfor="PARTLABEL=filesystem" dm-mod.create="dm-verity,,,ro,0 18568 verity 1 PARTLABEL=filesystem PARTLABEL=filesystem 4096 4096 2321 2322 sha256 cbc7cbcbb214be531890cd8041e23141dfdf2344f745322444e12caec387b63a a2edddab36be1144828afa9d8873ae95625e64f720dd6fa54f7e1dd0beb0f6b7" 
+__DONE_cmdline__
+user@OpenWrt:~$ 
+=== uptime (cat /proc/uptime; date) ===
+cat /proc/uptime; date ; echo __DONE_uptime__
+2225579.92 4364107.76
+Fri Nov 13 20:43:44 UTC 2026
+__DONE_uptime__
+user@OpenWrt:~$ 
+=== ps (ps w) ===
+ps w ; echo __DONE_ps__
+  PID USER       VSZ STAT COMMAND
+    1 root      1620 S    /sbin/procd
+    2 root         0 SW   [kthreadd]
+    3 root         0 IW<  [rcu_gp]
+    4 root         0 IW<  [rcu_par_gp]
+    6 root         0 IW<  [kworker/0:0H-kb]
+    8 root         0 IW<  [mm_percpu_wq]
+    9 root         0 SW   [ksoftirqd/0]
+   10 root         0 IW   [rcu_sched]
+   11 root         0 SW   [migration/0]
+   12 root         0 SW   [cpuhp/0]
+   13 root         0 SW   [cpuhp/1]
+   14 root         0 SW   [migration/1]
+   15 root         0 SW   [ksoftirqd/1]
+   17 root         0 IW<  [kworker/1:0H]
+   18 root         0 IW<  [netns]
+   19 root         0 IW   [kworker/0:1-eve]
+   20 root         0 SW   [oom_reaper]
+   21 root         0 IW<  [writeback]
+   22 root         0 SW   [kcompactd0]
+   57 root         0 IW<  [kblockd]
+   58 root         0 IW<  [blkcg_punt_bio]
+   59 root         0 IW<  [md]
+   61 root         0 SW   [kswapd0]
+   63 root         0 SW   [hwrng]
+   64 root         0 IW   [kworker/u4:1-ev]
+   65 root         0 IW<  [dm_bufio_cache]
+   66 root         0 IW<  [ipv6_addrconf]
+   68 root         0 IW<  [kdmflush]
+   69 root         0 IW<  [kverityd]
+   70 root         0 IW<  [kworker/1:1H-kb]
+   71 root         0 IW<  [kworker/0:1H-kb]
+   72 root         0 IW   [kworker/u4:2-ev]
+   91 root         0 DW   [dis_if]
+  179 root         0 SWN  [jffs2_gcd_mtd5]
+  422 ubus      1284 S    /sbin/ubusd
+  423 root       840 S    /sbin/askfirst /usr/libexec/login.sh
+  457 root       968 S    /sbin/urngd
+  518 root         0 IW   [kworker/1:2-eve]
+  525 root         0 SW   [xpon_daemon]
+  642 root      1452 S    /usr/bin/boardinfo -d
+  690 root         0 IW<  [cryptodev_queue]
+  877 root      2752 S    /sbin/rpcd -s /var/run/ubus/ubus.sock -t 30
+ 1080 root      1784 S    /sbin/netifd
+ 1455 root         0 IW   [kworker/1:0]
+ 1766 root      5572 S    /usr/sbin/uhttpd -f -h /www -r OpenWrt -x /cgi-bin -u /ubus -t 60 -T 30 -k 20 -A 1 -n 3 -N 100 -y /APPC=/
+ 2257 root      8584 S    /userfs/bin/omci
+ 2438 root      3072 S    /userfs/bin/ponmgr_cfg
+ 2714 logd      1204 S    /sbin/logd -S 64
+ 5979 root         0 IW   [kworker/0:0-eve]
+11675 root      1252 S    /usr/sbin/dropbear -F -P /var/run/dropbear.1.pid -p 22 -I 300 -K 300 -T 3 -c /usr/libexec/login.sh -n
+11834 root      1308 R    /usr/sbin/dropbear -F -P /var/run/dropbear.1.pid -p 22 -I 300 -K 300 -T 3 -c /usr/libexec/login.sh -n -2
+11835 user      1376 S    /bin/ash --login
+11855 user      1360 R    ps w
+__DONE_ps__
+user@OpenWrt:~$ 
+=== network (cat /etc/config/network) ===
+cat /etc/config/network ; echo __DONE_network__
+
+config interface 'loopback'
+	option proto 'static'
+	option ipaddr '127.0.0.1'
+	option netmask '255.0.0.0'
+	option lastchange '2005'
+	option device 'lo'
+
+config globals 'globals'
+	option ula_prefix 'fdea:7583:2902::/48'
+
+config interface 'lan'
+	option proto 'static'
+	option ipaddr '192.168.1.1'
+	option netmask '255.255.255.0'
+	option ip6assign '60'
+	option ip6ifaceid '::1'
+	option device 'br-lan'
+
+config device
+	option name 'br-lan'
+	option type 'bridge'
+	list ports 'eth0.1'
+	list ports 'eth0.8'
+	list ports 'pon'
+	option hash_max '4096'
+	option vlan_filtering '0'
+	option eth_portmap '-1 1 2 3 4 -1 -1'
+	option sendredirects '0'
+
+config bridge-vlan
+	option device 'br-lan'
+	option vlan '1'
+	list ports 'eth0.1:u*'
+	list ports 'eth0.8:u*'
+	list ports 'pon'
+
+config syswan 'syswan'
+	option maxWanId '0'
+	option pon_adapt 'pon'
+
+__DONE_network__
+user@OpenWrt:~$ 
+=== system (cat /etc/config/system) ===
+cat /etc/config/system ; echo __DONE_system__
+
+config system
+	option hostname 'OpenWrt'
+	option log_proto 'udp'
+	option ttylogin '1'
+	option urandom_seed '1'
+	option zonename 'UTC'
+	option timezone 'UTC'
+	option log_size '0'
+	option conloglevel '1'
+	option cronloglevel '9'
+
+config timeserver 'ntp'
+	option enable_server '0'
+	list server '0.openwrt.pool.ntp.org'
+	list server '1.openwrt.pool.ntp.org'
+	option enabled '0'
+
+config led
+	option name 'system'
+	option sysfs 'system'
+	option trigger 'timer'
+
+config led
+	option name 'sfp'
+	option sysfs 'sfp'
+	option trigger 'netdev'
+	option dev 'eth0.8'
+	list mode 'link'
+	list mode 'tx'
+	list mode 'rx'
+
+__DONE_system__
+user@OpenWrt:~$ 
+=== custom (cat /etc/config/custom) ===
+cat /etc/config/custom ; echo __DONE_custom__
+cat: can't open '/etc/config/custom': Permission denied
+__DONE_custom__
+user@OpenWrt:~$ 
+=== pon (cat /etc/config/pon 2>/dev/null) ===
+cat /etc/config/pon 2>/dev/null ; echo __DONE_pon__
+__DONE_pon__
+user@OpenWrt:~$ 
+=== firewall (cat /etc/config/firewall) ===
+cat /etc/config/firewall ; echo __DONE_firewall__
+cat: can't open '/etc/config/firewall': Permission denied
+__DONE_firewall__
+user@OpenWrt:~$ 
+=== bobconf (ls -l /etc/7570_bob.conf /etc/lddla/ 2>/dev/null) ===
+ls -l /etc/7570_bob.conf /etc/lddla/ 2>/dev/null ; echo __DONE_b
+obconf__
+-rw-rw-r--    1 root     root           256 Oct 19 02:31 /etc/7570_bob.conf
+
+/etc/lddla/:
+-rwxr-xr-x    1 root     root            56 Oct 19 02:31 A60993.elf.dm
+-rwxr-xr-x    1 root     root         14788 Oct 19 02:31 A60993.elf.pm
+-rw-r--r--    1 root     root          1024 Oct 19 02:31 bob.conf
+__DONE_bobconf__
+user@OpenWrt:~$ 
+=== i2c (ls -l /proc/bus/i2c/devices/ 2>/dev/null; cat /proc/bus/i2c/devices/*/name 2>/dev/null) ===
+ls -l /proc/bus/i2c/devices/ 2>/dev/null; cat /proc/bus/i2c/devi
+ces/*/name 2>/dev/null ; echo __DONE_i2c__
+__DONE_i2c__
+user@OpenWrt:~$ 
+=== i2cdev (ls -la /sys/bus/i2c/devices/; echo ---; ls -la /sys/bus/i2c/devices/i2c-0/ /sys/bus/i2c/devices/i2c-1/ | head -60) ===
+ls -la /sys/bus/i2c/devices/; echo ---; ls -la /sys/bus/i2c/devi
+ces/i2c-0/ /sys/bus/i2c/devices/i2c-1/ | head -60 ; echo __DONE_i2cdev__
+drwxr-xr-x    2 root     root             0 Jan  1  1970 .
+drwxr-xr-x    4 root     root             0 Jan  1  1970 ..
+lrwxrwxrwx    1 root     root             0 Jan  1  1970 i2c-0 -> ../../../devices/platform/1fbf8000.i2c/i2c-0
+lrwxrwxrwx    1 root     root             0 Jan  1  1970 i2c-1 -> ../../../devices/platform/1fbf8100.i2c1/i2c-1
+---
+/sys/bus/i2c/devices/i2c-0/:
+drwxr-xr-x    4 root     root             0 Jan  1  1970 .
+drwxr-xr-x    4 root     root             0 Jan  1  1970 ..
+--w-------    1 root     root          4096 Nov 13 20:43 delete_device
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 device -> ../../1fbf8000.i2c
+drwxr-xr-x    3 root     root             0 Jan  1  1970 i2c-dev
+-r--r--r--    1 root     root          4096 Nov 13 20:43 name
+--w-------    1 root     root          4096 Nov 13 20:43 new_device
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 of_node -> ../../../../firmware/devicetree/base/i2c@1fbf8000
+drwxr-xr-x    2 root     root             0 Nov 13 20:43 power
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 subsystem -> ../../../../bus/i2c
+-rw-r--r--    1 root     root          4096 Nov 13 20:43 uevent
+
+/sys/bus/i2c/devices/i2c-1/:
+drwxr-xr-x    4 root     root             0 Jan  1  1970 .
+drwxr-xr-x    4 root     root             0 Jan  1  1970 ..
+--w-------    1 root     root          4096 Nov 13 20:43 delete_device
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 device -> ../../1fbf8100.i2c1
+drwxr-xr-x    3 root     root             0 Jan  1  1970 i2c-dev
+-r--r--r--    1 root     root          4096 Nov 13 20:43 name
+--w-------    1 root     root          4096 Nov 13 20:43 new_device
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 of_node -> ../../../../firmware/devicetree/base/i2c1@1fbf8100
+drwxr-xr-x    2 root     root             0 Nov 13 20:43 power
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 subsystem -> ../../../../bus/i2c
+-rw-r--r--    1 root     root          4096 Nov 13 20:43 uevent
+__DONE_i2cdev__
+user@OpenWrt:~$ 
+=== i2c_names (cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2c-1/name) ===
+cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2
+c-1/name ; echo __DONE_i2c_names__
+1fbf8000.i2c
+1fbf8100.i2c1
+__DONE_i2c_names__
+user@OpenWrt:~$ 
+=== dtb_i2c (find /sys/firmware/devicetree/base/i2c@1fbf8000 /sys/firmware/devicetree/base/i2c1@1fbf8100 -maxdepth 3 2>/dev/null | head -60) ===
+find /sys/firmware/devicetree/base/i2c@1fbf8000 /sys/firmware/de
+vicetree/base/i2c1@1fbf8100 -maxdepth 3 2>/dev/null | head -60 ; echo __DONE_dtb
+_i2c__
+/sys/firmware/devicetree/base/i2c@1fbf8000
+/sys/firmware/devicetree/base/i2c@1fbf8000/clock-frequency
+/sys/firmware/devicetree/base/i2c@1fbf8000/compatible
+/sys/firmware/devicetree/base/i2c@1fbf8000/reg
+/sys/firmware/devicetree/base/i2c@1fbf8000/name
+/sys/firmware/devicetree/base/i2c1@1fbf8100
+/sys/firmware/devicetree/base/i2c1@1fbf8100/clock-frequency
+/sys/firmware/devicetree/base/i2c1@1fbf8100/compatible
+/sys/firmware/devicetree/base/i2c1@1fbf8100/reg
+/sys/firmware/devicetree/base/i2c1@1fbf8100/name
+__DONE_dtb_i2c__
+user@OpenWrt:~$ 
+=== dtb_compat (cat /sys/firmware/devicetree/base/compatible | tr "\000" " "; echo; cat /sys/firmware/devicetree/base/model | tr "\000" " "; echo) ===
+cat /sys/firmware/devicetree/base/compatible | tr "\000" " "; ec
+ho; cat /sys/firmware/devicetree/base/model | tr "\000" " "; echo ; echo __DONE_
+dtb_compat__
+airoha,an7583 
+cat: can't open '/sys/firmware/devicetree/base/model': No such file or directory
+
+__DONE_dtb_compat__
+user@OpenWrt:~$ 
+=== sys_i2c (find /sys -maxdepth 5 -iname "*i2c*" 2>/dev/null | head -40; echo ---; find /sys -maxdepth 5 -iname "*bob*" 2>/dev/null | head -40) ===
+find /sys -maxdepth 5 -iname "*i2c*" 2>/dev/null | head -40; ech
+o ---; find /sys -maxdepth 5 -iname "*bob*" 2>/dev/null | head -40 ; echo __DONE
+_sys_i2c__
+/sys/class/i2c-adapter
+/sys/class/i2c-adapter/i2c-1
+/sys/class/i2c-adapter/i2c-0
+/sys/class/i2c-dev
+/sys/class/i2c-dev/i2c-1
+/sys/class/i2c-dev/i2c-0
+/sys/devices/platform/1fbf8000.i2c
+/sys/devices/platform/1fbf8000.i2c/i2c-0
+/sys/devices/platform/1fbf8000.i2c/i2c-0/i2c-dev
+/sys/devices/platform/1fbf8100.i2c1
+/sys/devices/platform/1fbf8100.i2c1/i2c-1
+/sys/devices/platform/1fbf8100.i2c1/i2c-1/i2c-dev
+/sys/bus/platform/devices/1fbf8000.i2c
+/sys/bus/platform/devices/1fbf8100.i2c1
+/sys/bus/platform/drivers/airoha-i2c
+/sys/bus/platform/drivers/airoha-i2c/1fbf8000.i2c
+/sys/bus/platform/drivers/airoha-i2c/1fbf8100.i2c1
+/sys/bus/platform/drivers/ecnt-i2c_slave
+/sys/bus/i2c
+/sys/bus/i2c/devices/i2c-1
+/sys/bus/i2c/devices/i2c-0
+/sys/firmware/devicetree/base/i2c1@1fbf8100
+/sys/firmware/devicetree/base/i2c@1fbf8000
+---
+__DONE_sys_i2c__
+user@OpenWrt:~$ 
+=== modules (ls /lib/modules/5.4.55/ | grep -iE "bob|en75|an89|pon|i2c|phy|nand") ===
+ls /lib/modules/5.4.55/ | grep -iE "bob|en75|an89|pon|i2c|phy|na
+nd" ; echo __DONE_modules__
+econet_bob.ko
+en7571.ko
+en7572.ko
+eth_ephy.ko
+phy_10g.ko
+ponvlan.ko
+xpon.ko
+xpon_10g.ko
+xpon_igmp.ko
+xpon_int.ko
+xponmap.ko
+__DONE_modules__
+user@OpenWrt:~$ 
+=== modules_lsmod (cat /proc/modules | head -80) ===
+cat /proc/modules | head -80 ; echo __DONE_modules_lsmod__
+ebtable_nat 12288 0 - Live 0x0000000000000000
+ebtable_filter 12288 0 - Live 0x0000000000000000
+ebtable_broute 12288 1 - Live 0x0000000000000000
+xt_time 12288 0 - Live 0x0000000000000000
+xt_statistic 12288 0 - Live 0x0000000000000000
+xt_recent 16384 0 - Live 0x0000000000000000
+xt_policy 12288 0 - Live 0x0000000000000000
+xt_length 12288 0 - Live 0x0000000000000000
+xt_helper 12288 0 - Live 0x0000000000000000
+xt_esp 12288 0 - Live 0x0000000000000000
+xt_connmark 12288 0 - Live 0x0000000000000000
+xt_connlimit 12288 0 - Live 0x0000000000000000
+xt_connbytes 12288 0 - Live 0x0000000000000000
+xt_comment 12288 152 - Live 0x0000000000000000
+xt_LOG 12288 0 - Live 0x0000000000000000
+xt_DSCP 12288 0 - Live 0x0000000000000000
+xt_CLASSIFY 12288 0 - Live 0x0000000000000000
+urlfilter 192512 0 - Live 0x0000000000000000 (O)
+sfp_power 12288 0 - Live 0x0000000000000000 (O)
+ppp_mppe 12288 0 - Live 0x0000000000000000
+nf_nat_snmp_basic 12288 0 - Live 0x0000000000000000
+nf_nat_amanda 12288 0 - Live 0x0000000000000000
+nf_log_ipv4 12288 0 - Live 0x0000000000000000
+nf_conntrack_snmp 12288 3 nf_nat_snmp_basic, Live 0x0000000000000000
+nf_conntrack_broadcast 12288 1 nf_conntrack_snmp, Live 0x0000000000000000
+nf_conntrack_amanda 12288 3 nf_nat_amanda, Live 0x0000000000000000
+nf_conncount 16384 1 xt_connlimit, Live 0x0000000000000000
+loop_detect 24576 1 sfp_power, Live 0x0000000000000000 (PO)
+iptable_filter 12288 1 - Live 0x0000000000000000
+ipt_REJECT 12288 2 - Live 0x0000000000000000
+ebtables 24576 3 ebtable_nat,ebtable_filter,ebtable_broute, Live 0x0000000000000000
+ebt_vlan_t 12288 0 - Live 0x0000000000000000
+ebt_vlan 12288 0 - Live 0x0000000000000000
+ebt_tc 12288 0 - Live 0x0000000000000000
+ebt_stp 12288 0 - Live 0x0000000000000000
+ebt_snat 12288 0 - Live 0x0000000000000000
+ebt_redirect 12288 0 - Live 0x0000000000000000
+ebt_pkttype 12288 0 - Live 0x0000000000000000
+ebt_mark_m 12288 0 - Live 0x0000000000000000
+ebt_mark 12288 0 - Live 0x0000000000000000
+ebt_limit 12288 0 - Live 0x0000000000000000
+ebt_ip6 12288 0 - Live 0x0000000000000000
+ebt_ip 12288 0 - Live 0x0000000000000000
+ebt_ftos 12288 0 - Live 0x0000000000000000
+ebt_dnat 12288 0 - Live 0x0000000000000000
+ebt_arpreply 12288 0 - Live 0x0000000000000000
+ebt_arp 12288 0 - Live 0x0000000000000000
+ebt_among 12288 0 - Live 0x0000000000000000
+ebt_802_3 12288 0 - Live 0x0000000000000000
+asn1_decoder 12288 1 nf_nat_snmp_basic, Live 0x0000000000000000
+act_connmark 12288 0 - Live 0x0000000000000000
+sch_tbf 16384 0 - Live 0x0000000000000000
+sch_ingress 12288 0 - Live 0x0000000000000000
+sch_htb 20480 0 - Live 0x0000000000000000
+sch_hfsc 20480 0 - Live 0x0000000000000000
+em_u32 12288 0 - Live 0x0000000000000000
+cls_u32 20480 0 - Live 0x0000000000000000
+cls_tcindex 16384 0 - Live 0x0000000000000000
+cls_route 16384 0 - Live 0x0000000000000000
+cls_matchall 12288 0 - Live 0x0000000000000000
+cls_fw 12288 0 - Live 0x0000000000000000
+cls_flow 16384 0 - Live 0x0000000000000000
+cls_basic 12288 0 - Live 0x0000000000000000
+act_skbedit 12288 0 - Live 0x0000000000000000
+act_mirred 12288 0 - Live 0x0000000000000000
+act_gact 12288 0 - Live 0x0000000000000000
+cryptodev 49152 0 - Live 0x0000000000000000 (O)
+nf_log_ipv6 12288 0 - Live 0x0000000000000000
+nf_log_common 12288 2 nf_log_ipv4,nf_log_ipv6, Live 0x0000000000000000
+ip6table_mangle 12288 0 - Live 0x0000000000000000
+ip6table_filter 12288 1 - Live 0x0000000000000000
+ip6t_REJECT 12288 2 - Live 0x0000000000000000
+ifb 12288 0 - Live 0x0000000000000000
+ipcomp6 12288 0 - Live 0x0000000000000000
+xfrm6_tunnel 12288 1 ipcomp6, Live 0x0000000000000000
+esp6 16384 0 - Live 0x0000000000000000
+ah6 12288 0 - Live 0x0000000000000000
+nls_utf8 12288 0 - Live 0x0000000000000000
+nls_cp936 131072 0 - Live 0x0000000000000000
+xpon_igmp 114688 0 - Live 0x0000000000000000 (PO)
+__DONE_modules_lsmod__
+user@OpenWrt:~$ 
+=== proc_list (ls /proc/ | grep -iE "pon|bob|i2c|en75|ldd|ecnt|xpon|sfp|mtd|board|gpio") ===
+ls /proc/ | grep -iE "pon|bob|i2c|en75|ldd|ecnt|xpon|sfp|mtd|boa
+rd|gpio" ; echo __DONE_proc_list__
+gponmap
+lddla
+mtd
+pon_phy
+xgpon
+__DONE_proc_list__
+user@OpenWrt:~$ 
+=== lddla (ls -la /proc/lddla/; echo ---; find /proc/lddla -maxdepth 2 -type f | head -40) ===
+ls -la /proc/lddla/; echo ---; find /proc/lddla -maxdepth 2 -typ
+e f | head -40 ; echo __DONE_lddla__
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 .
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 ..
+-r--r--r--    1 root     root             0 Oct 19 02:31 debug
+---
+/proc/lddla/debug
+__DONE_lddla__
+user@OpenWrt:~$ 
+=== lddla_debug (cat /proc/lddla/debug 2>/dev/null | head -80) ===
+cat /proc/lddla/debug 2>/dev/null | head -80 ; echo __DONE_lddla
+_debug__
+pon_mode: XGPON
+vsproduct: check Bosa ProSucc
+__DONE_lddla_debug__
+user@OpenWrt:~$ 
+=== ldd_la (ls -la /proc/ldd_la/ 2>/dev/null; cat /proc/ldd_la/debug 2>/dev/null | head -60) ===
+ls -la /proc/ldd_la/ 2>/dev/null; cat /proc/ldd_la/debug 2>/dev/
+null | head -60 ; echo __DONE_ldd_la__
+__DONE_ldd_la__
+user@OpenWrt:~$ 
+=== boardinfo (cat /proc/boardinfo 2>/dev/null; cat /sys/class/boardinfo/* 2>/dev/null | head -40) ===
+cat /proc/boardinfo 2>/dev/null; cat /sys/class/boardinfo/* 2>/d
+ev/null | head -40 ; echo __DONE_boardinfo__
+__DONE_boardinfo__
+user@OpenWrt:~$ 
+=== logread (logread 2>/dev/null | grep -iE "bob|i2c|nand|en757|an89|xpon|pon" | head -60) ===
+logread 2>/dev/null | grep -iE "bob|i2c|nand|en757|an89|xpon|pon
+" | head -60 ; echo __DONE_logread__
+__DONE_logread__
+user@OpenWrt:~$ 
+=== xgpon (ls -la /proc/xgpon/; echo ---; find /proc/xgpon -maxdepth 2 -type f | head -40) ===
+ls -la /proc/xgpon/; echo ---; find /proc/xgpon -maxdepth 2 -typ
+e f | head -40 ; echo __DONE_xgpon__
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 .
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 ..
+-rw-r--r--    1 root     root             0 Oct 19 02:31 bbf247Flag
+-rw-r--r--    1 root     root             0 Nov 13 20:43 counter
+-rw-r--r--    1 root     root             0 Nov 13 20:43 crypto
+-rw-r--r--    1 root     root             0 Nov 13 20:43 debug
+-rw-r--r--    1 root     root             0 Nov 13 20:43 emulate
+-rw-r--r--    1 root     root             0 Nov 13 20:43 errcnt
+-rw-r--r--    1 root     root             0 Nov 13 20:43 errsts
+-rw-r--r--    1 root     root             0 Nov 13 20:43 keyinfo
+---
+/proc/xgpon/debug
+/proc/xgpon/crypto
+/proc/xgpon/errcnt
+/proc/xgpon/errsts
+/proc/xgpon/counter
+/proc/xgpon/emulate
+/proc/xgpon/keyinfo
+/proc/xgpon/bbf247Flag
+__DONE_xgpon__
+user@OpenWrt:~$ 
+=== xgpon_debug (cat /proc/xgpon/debug 2>/dev/null) ===
+cat /proc/xgpon/debug 2>/dev/null ; echo __DONE_xgpon_debug__
+__DONE_xgpon_debug__
+user@OpenWrt:~$ 
+=== xgpon_counter (cat /proc/xgpon/counter 2>/dev/null) ===
+cat /proc/xgpon/counter 2>/dev/null ; echo __DONE_xgpon_counter_
+_
+__DONE_xgpon_counter__
+user@OpenWrt:~$ 
+=== xgpon_errcnt (cat /proc/xgpon/errcnt 2>/dev/null) ===
+cat /proc/xgpon/errcnt 2>/dev/null ; echo __DONE_xgpon_errcnt__
+__DONE_xgpon_errcnt__
+user@OpenWrt:~$ 
+=== xgpon_errsts (cat /proc/xgpon/errsts 2>/dev/null) ===
+cat /proc/xgpon/errsts 2>/dev/null ; echo __DONE_xgpon_errsts__
+__DONE_xgpon_errsts__
+user@OpenWrt:~$ 
+=== ponphy (ls -la /proc/pon_phy/; echo ---; find /proc/pon_phy -maxdepth 2 -type f | head -40) ===
+ls -la /proc/pon_phy/; echo ---; find /proc/pon_phy -maxdepth 2 
+-type f | head -40 ; echo __DONE_ponphy__
+dr-xr-xr-x    2 root     root             0 Nov 13 20:43 .
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 ..
+-r--r--r--    1 root     root             0 Nov 13 20:43 debug
+-r--r--r--    1 root     root             0 Nov 13 20:43 err_cnt
+-r--r--r--    1 root     root             0 Nov 13 20:43 rogue
+-r--r--r--    1 root     root             0 Nov 13 20:43 temperature
+---
+/proc/pon_phy/debug
+/proc/pon_phy/rogue
+/proc/pon_phy/err_cnt
+/proc/pon_phy/temperature
+__DONE_ponphy__
+user@OpenWrt:~$ 
+=== pon_stat (cat /proc/pon_phy/rogue 2>/dev/null; cat /proc/xgpon/bbf247Flag 2>/dev/null) ===
+cat /proc/pon_phy/rogue 2>/dev/null; cat /proc/xgpon/bbf247Flag 
+2>/dev/null ; echo __DONE_pon_stat__
+rogueonu 0 
+0
+__DONE_pon_stat__
+user@OpenWrt:~$ 
+=== gponmap (ls -la /proc/gponmap/ 2>/dev/null) ===
+ls -la /proc/gponmap/ 2>/dev/null ; echo __DONE_gponmap__
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 .
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 ..
+-r--r--r--    1 root     root             0 Oct 19 02:31 gponmap_debug
+-r--r--r--    1 root     root             0 Nov 13 20:43 port_info
+__DONE_gponmap__
+user@OpenWrt:~$ 
+=== port_info (cat /proc/gponmap/port_info 2>/dev/null) ===
+cat /proc/gponmap/port_info 2>/dev/null ; echo __DONE_port_info_
+_
+__DONE_port_info__
+user@OpenWrt:~$ 
+=== gponmap_debug (cat /proc/gponmap/gponmap_debug 2>/dev/null) ===
+cat /proc/gponmap/gponmap_debug 2>/dev/null ; echo __DONE_gponma
+p_debug__
+0
+__DONE_gponmap_debug__
+user@OpenWrt:~$ 
+=== mtd_class (find /sys/class/mtd -maxdepth 2 | head -40) ===
+find /sys/class/mtd -maxdepth 2 | head -40 ; echo __DONE_mtd_cla
+ss__
+/sys/class/mtd
+/sys/class/mtd/mtd8
+/sys/class/mtd/mtd9ro
+/sys/class/mtd/mtd6
+/sys/class/mtd/mtd2ro
+/sys/class/mtd/mtd4
+/sys/class/mtd/mtd5ro
+/sys/class/mtd/mtd2
+/sys/class/mtd/mtd8ro
+/sys/class/mtd/mtd0
+/sys/class/mtd/mtd1ro
+/sys/class/mtd/mtd9
+/sys/class/mtd/mtd4ro
+/sys/class/mtd/mtd7
+/sys/class/mtd/mtd7ro
+/sys/class/mtd/mtd5
+/sys/class/mtd/mtd3
+/sys/class/mtd/mtd0ro
+/sys/class/mtd/mtd1
+/sys/class/mtd/mtd3ro
+/sys/class/mtd/mtd6ro
+__DONE_mtd_class__
+user@OpenWrt:~$ 
+=== mtd0_sysfs (find /sys/class/mtd/mtd0/ -maxdepth 4 2>/dev/null | head -40) ===
+find /sys/class/mtd/mtd0/ -maxdepth 4 2>/dev/null | head -40 ; e
+cho __DONE_mtd0_sysfs__
+/sys/class/mtd/mtd0/
+/sys/class/mtd/mtd0/uevent
+/sys/class/mtd/mtd0/writesize
+/sys/class/mtd/mtd0/bitflip_threshold
+/sys/class/mtd/mtd0/oobsize
+/sys/class/mtd/mtd0/power
+/sys/class/mtd/mtd0/power/runtime_active_time
+/sys/class/mtd/mtd0/power/runtime_status
+/sys/class/mtd/mtd0/power/autosuspend_delay_ms
+/sys/class/mtd/mtd0/power/runtime_suspended_time
+/sys/class/mtd/mtd0/power/control
+/sys/class/mtd/mtd0/corrected_bits
+/sys/class/mtd/mtd0/oobavail
+/sys/class/mtd/mtd0/ecc_failures
+/sys/class/mtd/mtd0/erasesize
+/sys/class/mtd/mtd0/dev
+/sys/class/mtd/mtd0/mtdblock0
+/sys/class/mtd/mtd0/mtdblock0/uevent
+/sys/class/mtd/mtd0/mtdblock0/ext_range
+/sys/class/mtd/mtd0/mtdblock0/range
+/sys/class/mtd/mtd0/mtdblock0/alignment_offset
+/sys/class/mtd/mtd0/mtdblock0/power
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_active_time
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_status
+/sys/class/mtd/mtd0/mtdblock0/power/autosuspend_delay_ms
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_suspended_time
+/sys/class/mtd/mtd0/mtdblock0/power/control
+/sys/class/mtd/mtd0/mtdblock0/dev
+/sys/class/mtd/mtd0/mtdblock0/device
+/sys/class/mtd/mtd0/mtdblock0/holders
+/sys/class/mtd/mtd0/mtdblock0/ro
+/sys/class/mtd/mtd0/mtdblock0/mq
+/sys/class/mtd/mtd0/mtdblock0/mq/0
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu_list
+/sys/class/mtd/mtd0/mtdblock0/mq/0/nr_reserved_tags
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu1
+/sys/class/mtd/mtd0/mtdblock0/mq/0/nr_tags
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu0
+/sys/class/mtd/mtd0/mtdblock0/stat
+/sys/class/mtd/mtd0/mtdblock0/events_poll_msecs
+__DONE_mtd0_sysfs__
+user@OpenWrt:~$ 
+=== mtd0_name (cat /sys/class/mtd/mtd0/name; cat /sys/class/mtd/mtd0/type; cat /sys/class/mtd/mtd0/erasesize) ===
+cat /sys/class/mtd/mtd0/name; cat /sys/class/mtd/mtd0/type; cat 
+/sys/class/mtd/mtd0/erasesize ; echo __DONE_mtd0_name__
+bootloader
+nand
+131072
+__DONE_mtd0_name__
+user@OpenWrt:~$ 
+=== dmesg (dmesg) ===
+dmesg ; echo __DONE_dmesg__
+[  227.620967] br-lan: port 1(eth0.1) entered disabled state
+[1201322.000831] hsgmmii_lan_channel_retire:1815 do channel retire for GDMA3
+[1201322.002085] br-lan: port 2(eth0.8) entered disabled state
+[1202559.172294] br-lan: port 2(eth0.8) entered blocking state
+[1202559.172301] br-lan: port 2(eth0.8) entered forwarding state
+[1411260.818039] br-lan: port 3(pon) entered disabled state
+[1411722.512988] ponTime:O5
+[1411724.661469] [pon_mac_filter_ioctl][68]:ponvlan mac filter ioctl file fail
+[1411730.766409] br-lan: port 3(pon) entered blocking state
+[1411730.766419] br-lan: port 3(pon) entered forwarding state
+[1411730.767009] ponTime:Traffic Up
+[2225470.362317] br-lan: port 1(eth0.1) entered blocking state
+[2225470.362325] br-lan: port 1(eth0.1) entered forwarding state
+[2225560.522292] Debug Level: 0 MSG_EQD:200  MSG_OAM|MSG_EQD:210 (MSG_OAM|MSG_EQD):210
+[2225560.524663] rx_mpi_sof_cnt:   840e5858         tx_mpi_sof_cnt:   64efee59
+[2225560.524669] rx_ploamd_cnt:    00050466         tx_ploamu_cnt:    6101c5e6
+[2225560.524671] rx_omci_cnt_fe:   00001aa8         tx_omci_cnt_fe:   00002545
+[2225560.524673] rx_omci_cnt_mac:  00001aa8         tx_omci_cnt_mac:  00002545
+[2225560.524676] rx_xgem_cnt:      134cfe6e         tx_xgem_cnt:      0f75bd60
+[2225560.524678] rx_mbi_ack_cnt:   134cfe6e         tx_mbi_ack_cnt:   0f759e24
+[2225560.524680] rx_non_idle_bcnt: da1ac4b1         tx_non_idle_bcnt: 077ea392
+[2225560.524682] rx_bip_protect_wcnt: 00000000      tx_nlf_xgem_cnt:  001a7707
+[2225560.524684]                                tx_ack_ploamu_cnt:6101c5db
+[2225560.524686]                                tx_idle_bcnt:     c5377f74
+[2225560.527079] rx_hlend_hec_1err_cnt:   00000000
+[2225560.527084] rx_hlend_hec_2err_cnt:   00000000
+[2225560.527086] rx_hlend_hec_3err_cnt:   00000000
+[2225560.527088] rx_alloc_hec_1err_cnt:   00000000
+[2225560.527089] rx_alloc_hec_2err_cnt:   00000000
+[2225560.527091] rx_alloc_hec_3err_cnt:   00000000
+[2225560.527092] rx_hdr_hec_1err_cnt:     00000000
+[2225560.527094] rx_hdr_hec_1err_cnt:     00000000
+[2225560.527095] rx_hdr_hec_1err_cnt:     00000000
+[2225560.527097] rx_pon_id_hec_err_cnt:   00000000
+[2225560.527099] rx_sfc_hec_err_cnt:      00000000
+[2225560.527101] rx_omci_mic_err_cnt:     00000000
+[2225560.527102] rx_ploam_mic_err_cnt:    00000000
+[2225560.527104] rx_eth_crc_err_cnt:      00000000
+[2225560.527105] rx_bip_err_cnt:          00000000
+[2225560.527107] rx_key_err_cnt:          00000000
+[2225560.527109] rx_lost_wcnt:            00000000
+[2225560.527110] invld_prof_bst_gnt_cnt:  00000000
+[2225560.527112] rx_mbi_xgem_drop_cnt:    00000000
+[2225560.529597] Fifo error status:00000000
+[2225560.529603] tx_aes_rdm_ciph_fifo_ovrn: 0    |   Tx error status:00000004
+[2225560.529605] byte_mib_cmd_fifo_ovrn:    0    |   tx_prof_invld_err:     1
+[2225560.529607] frm_mib_cmd_fifo_ovrn:     0    |   tx_late_start_err:     0
+[2225560.529609] mib_cmd_fifo_ovrn:         0    |   tx_bst_sgl_diff_err:   0
+[2225560.529611] mib_tx_cmd_fifo_ovrn:      0    |
+[2225560.529613] snf_ds_fifo_ovrn:          0    |   Rx error status:0000202f
+[2225560.529615] snf_us_fifo_ovrn:          0    |   rx_omci_mic_err:       0
+[2225560.529617] rx_ploamd_fifo_udrn:       0    |   rx_ploam_mic_err:      0
+[2225560.529619] rx_ploamd_fifo_ovrn:       0    |   rx_eth_crc_err:        0
+[2225560.529621] rx_mbi_pl_fifo_ovrn:       0    |   rx_aes_key_err:        0
+[2225560.529623] rx_mbi_hdr_fifo_ovrn:      0    |   rx_gem_intlv_err:      0
+[2225560.529625] rx_aes_rdm_ciph_fifo_ovrn: 0    |   rx_los_gem_del_err:    1
+[2225560.529627] rx_aes_ciph_txt_fifo_ovrn: 0    |   rx_bip_err:            0
+[2225560.529629] rx_aes_cryp_cnt_fifo_ovrn: 0    |   rx_hlend_hec_err:      1
+[2225560.529631] tx_align_fifo_udrn:        0    |   rx_pon_id_hec_err:     1
+[2225560.529633] tx_ploamu_fifo_ovrn:       0    |   rx_sfc_hec_uc_err:     1
+[2225560.529635] bst_fifo_ovrn:             0    |   rx_eof_err:            1
+[2225560.529637] sgl_fifo_ovrn:             0    |   rx_mbi_xgem_drop_err   0
+[2225560.529639]                                 |   rx_alloc_hec_err       0
+[2225560.529641]                                 |   rx_xgem_hdr_hec_err    1
+[2225560.529642] Bwmap chk error status:00000001       
+[2225560.529645] o2349_continue_gnt_recv:       0   |   o49_no_deft_tcont_gnt_recv:  0
+[2225560.529647] o2349_no_ploamu_only_gnt_recv: 0   |   o2349_no_ploamu_gnt_recv:    0
+[2225560.529649] other_tid_ins_my_bst_err:      0   |   max_bst_len_err:             0
+[2225560.529651] max_my_bst_num_err:            0   |   max_my_alloc_num_err:        0
+[2225560.529653] max_bst_alloc_num_err:         0   |   max_bwm_alloc_num_err:       0
+[2225560.529655] alloc_hec_uc_err:              0   |   bst_split_err:               0
+[2225560.529657] my_tid_ins_bst_err:            0   |   min_gsize_err:               0
+[2225560.529659] max_gsize_err:                 0   |   start_time_order_err:        0
+[2225560.529661] max_start_time_err:            0   |   min_bst_intvl_err:           1
+[2225560.579904] LAN_Port 	 ETH_Name 	 Unit_Type 	 ETH_Type
+[2225560.579913]       0 	      pon 	 48( VEIP) 	 2(  HGU)
+[2225560.579919]       1 	   eth0.1 	 47(   1G) 	 0( AUTO)
+[2225560.579923]       2 	   eth0.8 	 49(  10G) 	 0( AUTO)
+[2225686.463326] Debug Level: 0 MSG_EQD:200  MSG_OAM|MSG_EQD:210 (MSG_OAM|MSG_EQD):210
+[2225686.723306] rx_mpi_sof_cnt:   841dbfdd         tx_mpi_sof_cnt:   64f3c9b9
+[2225686.723312] rx_ploamd_cnt:    0005049a         tx_ploamu_cnt:    61059fb9
+[2225686.723314] rx_omci_cnt_fe:   00001aa8         tx_omci_cnt_fe:   00002545
+[2225686.723316] rx_omci_cnt_mac:  00001aa8         tx_omci_cnt_mac:  00002545
+[2225686.723319] rx_xgem_cnt:      134d580d         tx_xgem_cnt:      0f76100c
+[2225686.723321] rx_mbi_ack_cnt:   134d580d         tx_mbi_ack_cnt:   0f75f0cf
+[2225686.723323] rx_non_idle_bcnt: dac9e314         tx_non_idle_bcnt: 07b98f09
+[2225686.723325] rx_bip_protect_wcnt: 00000000      tx_nlf_xgem_cnt:  001a7725
+[2225686.723327]                                tx_ack_ploamu_cnt:61059fae
+[2225686.723329]                                tx_idle_bcnt:     4c3e7c0c
+[2225707.433345] rx_hlend_hec_1err_cnt:   00000000
+[2225707.433351] rx_hlend_hec_2err_cnt:   00000000
+[2225707.433353] rx_hlend_hec_3err_cnt:   00000000
+[2225707.433355] rx_alloc_hec_1err_cnt:   00000000
+[2225707.433356] rx_alloc_hec_2err_cnt:   00000000
+[2225707.433358] rx_alloc_hec_3err_cnt:   00000000
+[2225707.433360] rx_hdr_hec_1err_cnt:     00000000
+[2225707.433361] rx_hdr_hec_1err_cnt:     00000000
+[2225707.433363] rx_hdr_hec_1err_cnt:     00000000
+[2225707.433364] rx_pon_id_hec_err_cnt:   00000000
+[2225707.433366] rx_sfc_hec_err_cnt:      00000000
+[2225707.433368] rx_omci_mic_err_cnt:     00000000
+[2225707.433369] rx_ploam_mic_err_cnt:    00000000
+[2225707.433371] rx_eth_crc_err_cnt:      00000000
+[2225707.433373] rx_bip_err_cnt:          00000000
+[2225707.433374] rx_key_err_cnt:          00000000
+[2225707.433376] rx_lost_wcnt:            00000000
+[2225707.433377] invld_prof_bst_gnt_cnt:  00000000
+[2225707.433379] rx_mbi_xgem_drop_cnt:    00000000
+[2225707.683313] Fifo error status:00000000
+[2225707.683320] tx_aes_rdm_ciph_fifo_ovrn: 0    |   Tx error status:00000004
+[2225707.683322] byte_mib_cmd_fifo_ovrn:    0    |   tx_prof_invld_err:     1
+[2225707.683324] frm_mib_cmd_fifo_ovrn:     0    |   tx_late_start_err:     0
+[2225707.683326] mib_cmd_fifo_ovrn:         0    |   tx_bst_sgl_diff_err:   0
+[2225707.683328] mib_tx_cmd_fifo_ovrn:      0    |
+[2225707.683330] snf_ds_fifo_ovrn:          0    |   Rx error status:0000202f
+[2225707.683332] snf_us_fifo_ovrn:          0    |   rx_omci_mic_err:       0
+[2225707.683334] rx_ploamd_fifo_udrn:       0    |   rx_ploam_mic_err:      0
+[2225707.683336] rx_ploamd_fifo_ovrn:       0    |   rx_eth_crc_err:        0
+[2225707.683339] rx_mbi_pl_fifo_ovrn:       0    |   rx_aes_key_err:        0
+[2225707.683341] rx_mbi_hdr_fifo_ovrn:      0    |   rx_gem_intlv_err:      0
+[2225707.683343] rx_aes_rdm_ciph_fifo_ovrn: 0    |   rx_los_gem_del_err:    1
+[2225707.683345] rx_aes_ciph_txt_fifo_ovrn: 0    |   rx_bip_err:            0
+[2225707.683347] rx_aes_cryp_cnt_fifo_ovrn: 0    |   rx_hlend_hec_err:      1
+[2225707.683349] tx_align_fifo_udrn:        0    |   rx_pon_id_hec_err:     1
+[2225707.683351] tx_ploamu_fifo_ovrn:       0    |   rx_sfc_hec_uc_err:     1
+[2225707.683353] bst_fifo_ovrn:             0    |   rx_eof_err:            1
+[2225707.683355] sgl_fifo_ovrn:             0    |   rx_mbi_xgem_drop_err   0
+[2225707.683356]                                 |   rx_alloc_hec_err       0
+[2225707.683358]                                 |   rx_xgem_hdr_hec_err    1
+[2225707.683360] Bwmap chk error status:00000001       
+[2225707.683362] o2349_continue_gnt_recv:       0   |   o49_no_deft_tcont_gnt_recv:  0
+[2225707.683364] o2349_no_ploamu_only_gnt_recv: 0   |   o2349_no_ploamu_gnt_recv:    0
+[2225707.683366] other_tid_ins_my_bst_err:      0   |   max_bst_len_err:             0
+[2225707.683369] max_my_bst_num_err:            0   |   max_my_alloc_num_err:        0
+[2225707.683371] max_bst_alloc_num_err:         0   |   max_bwm_alloc_num_err:       0
+[2225707.683373] alloc_hec_uc_err:              0   |   bst_split_err:               0
+[2225707.683375] my_tid_ins_bst_err:            0   |   min_gsize_err:               0
+[2225707.683377] max_gsize_err:                 0   |   start_time_order_err:        0
+[2225707.683379] max_start_time_err:            0   |   min_bst_intvl_err:           1
+[2225708.673327] LAN_Port 	 ETH_Name 	 Unit_Type 	 ETH_Type
+[2225708.673337]       0 	      pon 	 48( VEIP) 	 2(  HGU)
+[2225708.673343]       1 	   eth0.1 	 47(   1G) 	 0( AUTO)
+[2225708.673347]       2 	   eth0.8 	 49(  10G) 	 0( AUTO)
+__DONE_dmesg__
+user@OpenWrt:~$ 

@@ -1,0 +1,1107 @@
+# VSOL V2902A-S XGS-PON read-only dump (2026-12-25)
+
+
+===== FILE: xgs-readonly-part1.txt =====
+=== partitions (cat /proc/partitions) ===
+cat /proc/partitions ; echo __DONE_partitions__
+
+major minor  #blocks  name
+
+
+
+   1        0       4096 ram0
+
+   1        1       4096 ram1
+
+   1        2       4096 ram2
+
+   1        3       4096 ram3
+
+   1        4       4096 ram4
+
+   1        5       4096 ram5
+
+   1        6       4096 ram6
+
+   1        7       4096 ram7
+
+   1        8       4096 ram8
+
+   1        9       4096 ram9
+
+   1       10       4096 ram10
+
+   1       11       4096 ram11
+
+   1       12       4096 ram12
+
+   1       13       4096 ram13
+
+   1       14       4096 ram14
+
+   1       15       4096 ram15
+
+  31        0        512 mtdblock0
+
+  31        1      10240 mtdblock1
+
+  31        2      22528 mtdblock2
+
+  31        3      10240 mtdblock3
+
+  31        4      22528 mtdblock4
+
+  31        5       8192 mtdblock5
+
+  31        6      16384 mtdblock6
+
+  31        7      16384 mtdblock7
+
+  31        8       1024 mtdblock8
+
+  31        9       3584 mtdblock9
+
+ 253        0       9284 dm-0
+
+__DONE_partitions__
+
+user@OpenWrt:~$ [6n
+=== devmtd (ls -l /dev/mtd*) ===
+ls -l /dev/mtd* ; echo __DONE_devmtd__
+
+crw-------    1 root     root       90,   0 Jan  1  1970 [1;35m/dev/mtd0[m
+
+crw-------    1 root     root       90,   1 Jan  1  1970 [1;35m/dev/mtd0ro[m
+
+crw-------    1 root     root       90,   2 Jan  1  1970 [1;35m/dev/mtd1[m
+
+crw-------    1 root     root       90,   3 Jan  1  1970 [1;35m/dev/mtd1ro[m
+
+crw-------    1 root     root       90,   4 Jan  1  1970 [1;35m/dev/mtd2[m
+
+crw-------    1 root     root       90,   5 Jan  1  1970 [1;35m/dev/mtd2ro[m
+
+crw-------    1 root     root       90,   6 Jan  1  1970 [1;35m/dev/mtd3[m
+
+crw-------    1 root     root       90,   7 Jan  1  1970 [1;35m/dev/mtd3ro[m
+
+crw-------    1 root     root       90,   8 Jan  1  1970 [1;35m/dev/mtd4[m
+
+crw-------    1 root     root       90,   9 Jan  1  1970 [1;35m/dev/mtd4ro[m
+
+crw-------    1 root     root       90,  10 Jan  1  1970 [1;35m/dev/mtd5[m
+
+crw-------    1 root     root       90,  11 Jan  1  1970 [1;35m/dev/mtd5ro[m
+
+crw-------    1 root     root       90,  12 Jan  1  1970 [1;35m/dev/mtd6[m
+
+crw-------    1 root     root       90,  13 Jan  1  1970 [1;35m/dev/mtd6ro[m
+
+crw-------    1 root     root       90,  14 Jan  1  1970 [1;35m/dev/mtd7[m
+
+crw-------    1 root     root       90,  15 Jan  1  1970 [1;35m/dev/mtd7ro[m
+
+crw-------    1 root     root       90,  16 Jan  1  1970 [1;35m/dev/mtd8[m
+
+crw-------    1 root     root       90,  17 Jan  1  1970 [1;35m/dev/mtd8ro[m
+
+crw-------    1 root     root       90,  18 Jan  1  1970 [1;35m/dev/mtd9[m
+
+crw-------    1 root     root       90,  19 Jan  1  1970 [1;35m/dev/mtd9ro[m
+
+brw-------    1 root     root       31,   0 Jan  1  1970 [1;35m/dev/mtdblock0[m
+
+brw-------    1 root     root       31,   1 Jan  1  1970 [1;35m/dev/mtdblock1[m
+
+brw-------    1 root     root       31,   2 Jan  1  1970 [1;35m/dev/mtdblock2[m
+
+brw-------    1 root     root       31,   3 Jan  1  1970 [1;35m/dev/mtdblock3[m
+
+brw-------    1 root     root       31,   4 Jan  1  1970 [1;35m/dev/mtdblock4[m
+
+brw-------    1 root     root       31,   5 Jan  1  1970 [1;35m/dev/mtdblock5[m
+
+brw-------    1 root     root       31,   6 Jan  1  1970 [1;35m/dev/mtdblock6[m
+
+brw-------    1 root     root       31,   7 Jan  1  1970 [1;35m/dev/mtdblock7[m
+
+brw-------    1 root     root       31,   8 Jan  1  1970 [1;35m/dev/mtdblock8[m
+
+brw-------    1 root     root       31,   9 Jan  1  1970 [1;35m/dev/mtdblock9[m
+
+__DONE_devmtd__
+
+user@OpenWrt:~$ [6n
+=== cpuinfo (cat /proc/cpuinfo) ===
+cat /proc/cpuinfo ; echo __DONE_cpuinfo__
+
+processor	: 0
+
+BogoMIPS	: 50.00
+
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid
+
+CPU implementer	: 0x41
+
+CPU architecture: 8
+
+CPU variant	: 0x0
+
+CPU part	: 0xd03
+
+CPU revision	: 4
+
+
+
+processor	: 1
+
+BogoMIPS	: 50.00
+
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid
+
+CPU implementer	: 0x41
+
+CPU architecture: 8
+
+CPU variant	: 0x0
+
+CPU part	: 0xd03
+
+CPU revision	: 4
+
+
+
+__DONE_cpuinfo__
+
+user@OpenWrt:~$ [6n
+=== ps (ps w) ===
+ps w ; echo __DONE_ps__
+
+  PID USER       VSZ STAT COMMAND
+
+    1 root      1620 S    /sbin/procd
+
+    2 root         0 SW   [kthreadd]
+
+    3 root         0 IW<  [rcu_gp]
+
+    4 root         0 IW<  [rcu_par_gp]
+
+    6 root         0 IW<  [kworker/0:0H-kb]
+
+    7 root         0 IW   [kworker/u4:0-ev]
+
+    8 root         0 IW<  [mm_percpu_wq]
+
+    9 root         0 SW   [ksoftirqd/0]
+
+   10 root         0 IW   [rcu_sched]
+
+   11 root         0 SW   [migration/0]
+
+   12 root         0 SW   [cpuhp/0]
+
+   13 root         0 SW   [cpuhp/1]
+
+   14 root         0 SW   [migration/1]
+
+   15 root         0 SW   [ksoftirqd/1]
+
+   17 root         0 IW<  [kworker/1:0H]
+
+   18 root         0 IW<  [netns]
+
+   19 root         0 IW   [kworker/0:1-eve]
+
+   20 root         0 SW   [oom_reaper]
+
+   21 root         0 IW<  [writeback]
+
+   22 root         0 SW   [kcompactd0]
+
+   57 root         0 IW<  [kblockd]
+
+   58 root         0 IW<  [blkcg_punt_bio]
+
+   59 root         0 IW<  [md]
+
+   60 root         0 IW   [kworker/1:1-rcu]
+
+   61 root         0 SW   [kswapd0]
+
+   63 root         0 SW   [hwrng]
+
+   65 root         0 IW<  [dm_bufio_cache]
+
+   66 root         0 IW<  [ipv6_addrconf]
+
+   68 root         0 IW<  [kdmflush]
+
+   69 root         0 IW<  [kverityd]
+
+   70 root         0 IW<  [kworker/1:1H-kb]
+
+   71 root         0 IW<  [kworker/0:1H-kb]
+
+   72 root         0 RW   [kworker/u4:2-ev]
+
+   91 root         0 DW   [dis_if]
+
+  179 root         0 SWN  [jffs2_gcd_mtd5]
+
+  422 ubus      1284 S    /sbin/ubusd
+
+  423 root       840 S    /sbin/askfirst /usr/libexec/login.sh
+
+  457 root       968 S    /sbin/urngd
+
+  517 root         0 IW   [kworker/1:2-eve]
+
+  525 root         0 SW   [xpon_daemon]
+
+  642 root      1452 S    /usr/bin/boardinfo -d
+
+  690 root         0 IW<  [cryptodev_queue]
+
+  877 root      2708 S    /sbin/rpcd -s /var/run/ubus/ubus.sock -t 30
+
+ 1080 root      1784 S    /sbin/netifd
+
+ 1761 root      5572 S    /usr/sbin/uhttpd -f -h /www -r OpenWrt -x /cgi-bin -u /ubus -t 60 -T 30 -k 20 -A 1 -n 3 -N 100 -y /APPC=/
+
+ 2277 root      8584 S    /userfs/bin/omci
+
+ 2311 root         0 IW   [kworker/0:0-eve]
+
+ 2439 root      3072 S    /userfs/bin/ponmgr_cfg
+
+ 2913 logd      1204 S    /sbin/logd -S 64
+
+12473 root      1252 S    /usr/sbin/dropbear -F -P /var/run/dropbear.1.pid -p 22 -I 300 -K 300 -T 3 -c /usr/libexec/login.sh -n
+
+12604 root      1308 R    /usr/sbin/dropbear -F -P /var/run/dropbear.1.pid -p 22 -I 300 -K 300 -T 3 -c /usr/libexec/login.sh -n -2
+
+12605 user      1376 S    /bin/ash --login
+
+12620 user      1360 R    ps w
+
+__DONE_ps__
+
+user@OpenWrt:~$ [6n
+=== network (cat /etc/config/network) ===
+cat /etc/config/network ; echo __DONE_network__
+
+
+
+config interface 'loopback'
+
+	option proto 'static'
+
+	option ipaddr '127.0.0.1'
+
+	option netmask '255.0.0.0'
+
+	option lastchange '2005'
+
+	option device 'lo'
+
+
+
+config globals 'globals'
+
+	option ula_prefix 'fdea:7583:2902::/48'
+
+
+
+config interface 'lan'
+
+	option proto 'static'
+
+	option ipaddr '192.168.1.1'
+
+	option netmask '255.255.255.0'
+
+	option ip6assign '60'
+
+	option ip6ifaceid '::1'
+
+	option device 'br-lan'
+
+
+
+config device
+
+	option name 'br-lan'
+
+	option type 'bridge'
+
+	list ports 'eth0.1'
+
+	list ports 'eth0.8'
+
+	list ports 'pon'
+
+	option hash_max '4096'
+
+	option vlan_filtering '0'
+
+	option eth_portmap '-1 1 2 3 4 -1 -1'
+
+	option sendredirects '0'
+
+
+
+config bridge-vlan
+
+	option device 'br-lan'
+
+	option vlan '1'
+
+	list ports 'eth0.1:u*'
+
+	list ports 'eth0.8:u*'
+
+	list ports 'pon'
+
+
+
+config syswan 'syswan'
+
+	option maxWanId '0'
+
+	option pon_adapt 'pon'
+
+
+
+__DONE_network__
+
+user@OpenWrt:~$ [6n
+=== system (cat /etc/config/system) ===
+cat /etc/config/system ; echo __DONE_system__
+
+
+
+config system
+
+	option hostname 'OpenWrt'
+
+	option log_proto 'udp'
+
+	option ttylogin '1'
+
+	option urandom_seed '1'
+
+	option zonename 'UTC'
+
+	option conloglevel '1'
+
+	option cronloglevel '9'
+
+	option timezone 'UTC'
+
+	option log_size '0'
+
+
+
+config timeserver 'ntp'
+
+	option enable_server '0'
+
+	list server '0.openwrt.pool.ntp.org'
+
+	list server '1.openwrt.pool.ntp.org'
+
+	option enabled '0'
+
+
+
+config led
+
+	option name 'system'
+
+	option sysfs 'system'
+
+	option trigger 'timer'
+
+
+
+config led
+
+	option name 'sfp'
+
+	option sysfs 'sfp'
+
+	option trigger 'netdev'
+
+	option dev 'eth0.8'
+
+	list mode 'link'
+
+	list mode 'tx'
+
+	list mode 'rx'
+
+
+
+__DONE_system__
+
+user@OpenWrt:~$ [6n
+=== custom (cat /etc/config/custom) ===
+cat /etc/config/custom ; echo __DONE_custom__
+
+cat: can't open '/etc/config/custom': Permission denied
+
+__DONE_custom__
+
+user@OpenWrt:~$ [6n
+=== pon (cat /etc/config/pon 2>/dev/null) ===
+cat /etc/config/pon 2>/dev/null ; echo __DONE_pon__
+
+__DONE_pon__
+
+user@OpenWrt:~$ [6n
+=== i2c (ls -l /proc/bus/i2c/devices/ 2>/dev/null; cat /proc/bus/i2c/devices/*/name 2>/dev/null) ===
+ls -l /proc/bus/i2c/devices/ 2>/dev/null; cat /proc/bus/i2c/devices/*/name 2>/dev/null ; echo __DONE_i2c__
+
+__DONE_i2c__
+
+user@OpenWrt:~$ [6n
+=== modules (ls /lib/modules/5.4.55/ | grep -iE "bob|en75|an89|pon|i2c|phy|nand") ===
+ls /lib/modules/5.4.55/ | grep -iE "bob|en75|an89|pon|i2c|phy|nand" ; echo __DONE_modules__
+
+econet_bob.ko
+
+en7571.ko
+
+en7572.ko
+
+eth_ephy.ko
+
+phy_10g.ko
+
+ponvlan.ko
+
+xpon.ko
+
+xpon_10g.ko
+
+xpon_igmp.ko
+
+xpon_int.ko
+
+xponmap.ko
+
+__DONE_modules__
+
+user@OpenWrt:~$ [6n
+
+===== FILE: xgs-readonly-part2.txt =====
+=== lddla (ls -la /proc/ldd_la/ 2>/dev/null; cat /proc/ldd_la/debug 2>/dev/null | head -60) ===
+ls -la /proc/ldd_la/ 2>/dev/null; cat /proc/ldd_la/debug 2>/dev/null | head -60 ; echo __DONE_lddla__
+
+__DONE_lddla__
+
+user@OpenWrt:~$ [6n
+=== proc_list (ls /proc/ | grep -iE "pon|bob|i2c|en75|ldd|ecnt|xpon|sfp|mtd|board|gpio") ===
+ls /proc/ | grep -iE "pon|bob|i2c|en75|ldd|ecnt|xpon|sfp|mtd|board|gpio" ; echo __DONE_proc_list__
+
+gponmap
+
+lddla
+
+mtd
+
+pon_phy
+
+xgpon
+
+__DONE_proc_list__
+
+user@OpenWrt:~$ [6n
+=== sys_i2c (find /sys -maxdepth 5 -iname "*i2c*" 2>/dev/null | head -40; echo ---; find /sys -maxdepth 5 -iname "*bob*" 2>/dev/null | head -40) ===
+find /sys -maxdepth 5 -iname "*i2c*" 2>/dev/null | head -40; echo ---; find /sys -maxdepth 5 -iname "*bob*" 2>/dev/null | head -40 ; echo __DONE_sys_i2c__
+
+
+=== modules_lsmod (cat /proc/modules | head -60) ===
+cat /proc/modules | head -60 ; echo __DONE_modules_lsmod__
+
+
+=== logread (logread 2>/dev/null | grep -iE "bob|i2c|nand|en757|an89|xpon|pon" | head -60) ===
+logread 2>/dev/null | grep -iE "bob|i2c|nand|en757|an89|xpon|pon" | head -60 ; echo __DONE_logread__
+
+/sys/class/i2c-adapter
+
+
+=== bobconf (ls -l /etc/7570_bob.conf /etc/lddla/ 2>/dev/null) ===
+ls -l /etc/7570_bob.conf /etc/lddla/ 2>/dev/null ; echo __DONE_bobconf__
+
+/sys/class/i2c-adapter/i2c-1
+
+/sys/class/i2c-adapter/i2c-0
+
+/sys/class/i2c-dev
+
+/sys/class/i2c-dev/i2c-1
+
+/sys/class/i2c-dev/i2c-0
+
+/sys/devices/platform/1fbf8000.i2c
+
+/sys/devices/platform/1fbf8000.i2c/i2c-0
+
+/sys/devices/platform/1fbf8000.i2c/i2c-0/i2c-dev
+
+/sys/devices/platform/1fbf8100.i2c1
+
+/sys/devices/platform/1fbf8100.i2c1/i2c-1
+
+/sys/devices/platform/1fbf8100.i2c1/i2c-1/i2c-dev
+
+
+=== boardinfo (cat /proc/boardinfo 2>/dev/null; cat /sys/class/boardinfo/* 2>/dev/null | head -40) ===
+cat /proc/boardinfo 2>/dev/null; cat /sys/class/boardinfo/* 2>/dev/null | head -40 ; echo __DONE_boardinfo__
+
+
+=== uptime (cat /proc/uptime; date) ===
+cat /proc/uptime; date ; echo __DONE_uptime__
+
+/sys/bus/platform/devices/1fbf8000.i2c
+
+/sys/bus/platform/devices/1fbf8100.i2c1
+
+/sys/bus/platform/drivers/airoha-i2c
+
+/sys/bus/platform/drivers/airoha-i2c/1fbf8000.i2c
+
+/sys/bus/platform/drivers/airoha-i2c/1fbf8100.i2c1
+
+/sys/bus/platform/drivers/ecnt-i2c_slave
+
+/sys/bus/i2c
+
+/sys/bus/i2c/devices/i2c-1
+
+/sys/bus/i2c/devices/i2c-0
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100
+
+/sys/firmware/devicetree/base/i2c@1fbf8000
+
+---
+
+
+
+===== FILE: xgs-readonly-part3.txt =====
+=== lddla (ls -la /proc/lddla/; echo ---; find /proc/lddla -maxdepth 2 -type f | head -40) ===
+ls -la /proc/lddla/; echo ---; find /proc/lddla -maxdepth 2 -type f | head -40 ; echo __DONE_lddla__
+
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 [1;34m.[m
+
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 [1;34m..[m
+
+-r--r--r--    1 root     root             0 Oct 19 02:31 [0;0mdebug[m
+
+---
+
+/proc/lddla/debug
+
+__DONE_lddla__
+
+user@OpenWrt:~$ [6n
+=== xgpon (ls -la /proc/xgpon/; echo ---; find /proc/xgpon -maxdepth 2 -type f | head -40) ===
+ls -la /proc/xgpon/; echo ---; find /proc/xgpon -maxdepth 2 -type f | head -40 ; echo __DONE_xgpon__
+
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 [1;34m.[m
+
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 [1;34m..[m
+
+-rw-r--r--    1 root     root             0 Oct 19 02:31 [0;0mbbf247Flag[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0mcounter[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0mcrypto[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0mdebug[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0memulate[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0merrcnt[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0merrsts[m
+
+-rw-r--r--    1 root     root             0 Nov 13 20:43 [0;0mkeyinfo[m
+
+---
+
+/proc/xgpon/debug
+
+/proc/xgpon/crypto
+
+/proc/xgpon/errcnt
+
+/proc/xgpon/errsts
+
+/proc/xgpon/counter
+
+/proc/xgpon/emulate
+
+/proc/xgpon/keyinfo
+
+/proc/xgpon/bbf247Flag
+
+__DONE_xgpon__
+
+user@OpenWrt:~$ [6n
+=== ponphy (ls -la /proc/pon_phy/; echo ---; find /proc/pon_phy -maxdepth 2 -type f | head -40) ===
+ls -la /proc/pon_phy/; echo ---; find /proc/pon_phy -maxdepth 2 -type f | head -40 ; echo __DONE_ponphy__
+
+dr-xr-xr-x    2 root     root             0 Nov 13 20:43 [1;34m.[m
+
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 [1;34m..[m
+
+-r--r--r--    1 root     root             0 Nov 13 20:44 [0;0mdebug[m
+
+-r--r--r--    1 root     root             0 Nov 13 20:44 [0;0merr_cnt[m
+
+-r--r--r--    1 root     root             0 Nov 13 20:44 [0;0mrogue[m
+
+-r--r--r--    1 root     root             0 Nov 13 20:44 [0;0mtemperature[m
+
+---
+
+/proc/pon_phy/debug
+
+/proc/pon_phy/rogue
+
+/proc/pon_phy/err_cnt
+
+/proc/pon_phy/temperature
+
+__DONE_ponphy__
+
+user@OpenWrt:~$ [6n
+=== i2cdev (ls -la /sys/bus/i2c/devices/; echo ---; ls -la /sys/bus/i2c/devices/i2c-0/ /sys/bus/i2c/devices/i2c-1/ | head -60) ===
+ls -la /sys/bus/i2c/devices/; echo ---; ls -la /sys/bus/i2c/devices/i2c-0/ /sys/bus/i2c/devices/i2c-1/ | head -60 ; echo __DONE_i2cdev__
+
+drwxr-xr-x    2 root     root             0 Jan  1  1970 [1;34m.[m
+
+drwxr-xr-x    4 root     root             0 Jan  1  1970 [1;34m..[m
+
+lrwxrwxrwx    1 root     root             0 Jan  1  1970 [1;36mi2c-0[m -> [1;34m../../../devices/platform/1fbf8000.i2c/i2c-0[m
+
+lrwxrwxrwx    1 root     root             0 Jan  1  1970 [1;36mi2c-1[m -> [1;34m../../../devices/platform/1fbf8100.i2c1/i2c-1[m
+
+---
+
+/sys/bus/i2c/devices/i2c-0/:
+
+drwxr-xr-x    4 root     root             0 Jan  1  1970 .
+
+drwxr-xr-x    4 root     root             0 Jan  1  1970 ..
+
+--w-------    1 root     root          4096 Nov 13 20:43 delete_device
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 device -> ../../1fbf8000.i2c
+
+drwxr-xr-x    3 root     root             0 Jan  1  1970 i2c-dev
+
+-r--r--r--    1 root     root          4096 Nov 13 20:43 name
+
+--w-------    1 root     root          4096 Nov 13 20:43 new_device
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 of_node -> ../../../../firmware/devicetree/base/i2c@1fbf8000
+
+drwxr-xr-x    2 root     root             0 Nov 13 20:43 power
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 subsystem -> ../../../../bus/i2c
+
+-rw-r--r--    1 root     root          4096 Nov 13 20:43 uevent
+
+
+
+/sys/bus/i2c/devices/i2c-1/:
+
+drwxr-xr-x    4 root     root             0 Jan  1  1970 .
+
+drwxr-xr-x    4 root     root             0 Jan  1  1970 ..
+
+--w-------    1 root     root          4096 Nov 13 20:43 delete_device
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 device -> ../../1fbf8100.i2c1
+
+drwxr-xr-x    3 root     root             0 Jan  1  1970 i2c-dev
+
+-r--r--r--    1 root     root          4096 Nov 13 20:43 name
+
+--w-------    1 root     root          4096 Nov 13 20:43 new_device
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 of_node -> ../../../../firmware/devicetree/base/i2c1@1fbf8100
+
+drwxr-xr-x    2 root     root             0 Nov 13 20:43 power
+
+lrwxrwxrwx    1 root     root             0 Nov 13 20:43 subsystem -> ../../../../bus/i2c
+
+-rw-r--r--    1 root     root          4096 Nov 13 20:43 uevent
+
+__DONE_i2cdev__
+
+user@OpenWrt:~$ [6n
+=== dtb_i2c (find /sys/firmware/devicetree/base/i2c@1fbf8000 /sys/firmware/devicetree/base/i2c1@1fbf8100 -maxdepth 3 2>/dev/null | head -60) ===
+find /sys/firmware/devicetree/base/i2c@1fbf8000 /sys/firmware/devicetree/base/i2c1@1fbf8100 -maxdepth 3 2>/dev/null | head -60 ; echo __DONE_dtb_i2c__
+
+/sys/firmware/devicetree/base/i2c@1fbf8000
+
+/sys/firmware/devicetree/base/i2c@1fbf8000/clock-frequency
+
+/sys/firmware/devicetree/base/i2c@1fbf8000/compatible
+
+/sys/firmware/devicetree/base/i2c@1fbf8000/reg
+
+/sys/firmware/devicetree/base/i2c@1fbf8000/name
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100/clock-frequency
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100/compatible
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100/reg
+
+/sys/firmware/devicetree/base/i2c1@1fbf8100/name
+
+__DONE_dtb_i2c__
+
+user@OpenWrt:~$ [6n
+
+===== FILE: xgs-readonly-part4.txt =====
+=== cat_lddla (cat /proc/lddla/debug 2>&1 | head -80) ===
+cat /proc/lddla/debug 2>&1 | head -80 ; echo __DONE_cat_lddla__
+
+pon_mode: XGSPON
+
+vsproduct: check Bosa ProSucc
+
+__DONE_cat_lddla__
+
+user@OpenWrt:~$ [6n
+=== cat_ponphy (echo ---debug---; cat /proc/pon_phy/debug 2>&1 | head -60; echo ---temp---; cat /proc/pon_phy/temperature 2>&1 | head -20; echo ---err---; cat /proc/pon_phy/err_cnt 2>&1 | head -20) ===
+echo ---debug---; cat /proc/pon_phy/debug 2>&1 | head -60; echo ---temp---; cat /proc/pon_phy/temperature 2>&1 | head -20; echo ---err---; cat /proc/pon_phy/err_cnt 2>&1 | head -20 ; echo __DONE_cat_ponphy__
+
+---debug---
+
+---temp---
+
+temperature 0x30
+
+---err---
+
+0x1FA8B37C = 0x0 
+
+__DONE_cat_ponphy__
+
+user@OpenWrt:~$ [6n
+=== cat_xgpon (for f in debug counter errcnt errsts; do echo ------; cat /proc/xgpon/ 2>&1 | head -30; done) ===
+for f in debug counter errcnt errsts; do echo ------; cat /proc/xgpon/ 2>&1 | head -30; done ; echo __DONE_cat_xgpon__
+
+------
+
+cat: read error: Is a directory
+
+------
+
+cat: read error: Is a directory
+
+------
+
+cat: read error: Is a directory
+
+------
+
+cat: read error: Is a directory
+
+__DONE_cat_xgpon__
+
+user@OpenWrt:~$ [6n
+=== dtb_root (for f in compatible model #size-cells #address-cells; do echo ------; tr -d " " < /sys/firmware/devicetree/base/ 2>/dev/null; echo; done; echo ---i2c-names---; cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2c-1/name) ===
+for f in compatible model #size-cells #address-cells; do echo ------; tr -d "?" < /sys/firmware/devicetree/base/ 2>/dev/null; echo; done; echo ---i2c-names---; cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2c-1/name ; echo __DONE_dtb_root__
+
+> [6n
+=== gponmap (ls -la /proc/gponmap/ 2>/dev/null | head -30) ===
+ls -la /proc/gponmap/ 2>/dev/null | head -30 ; echo __DONE_gponmap__
+
+/bin/ash: syntax error: unexpected word (expecting "do")
+
+user@OpenWrt:~$ [6n
+
+===== FILE: xgs-readonly-part5.txt =====
+=== xgpon_debug (cat /proc/xgpon/debug) ===
+cat /proc/xgpon/debug ; echo __DONE_xgpon_debug__
+
+__DONE_xgpon_debug__
+
+user@OpenWrt:~$ [6n
+=== xgpon_counter (cat /proc/xgpon/counter) ===
+cat /proc/xgpon/counter ; echo __DONE_xgpon_counter__
+
+__DONE_xgpon_counter__
+
+user@OpenWrt:~$ [6n
+=== xgpon_errcnt (cat /proc/xgpon/errcnt) ===
+cat /proc/xgpon/errcnt ; echo __DONE_xgpon_errcnt__
+
+__DONE_xgpon_errcnt__
+
+user@OpenWrt:~$ [6n
+=== xgpon_errsts (cat /proc/xgpon/errsts) ===
+cat /proc/xgpon/errsts ; echo __DONE_xgpon_errsts__
+
+__DONE_xgpon_errsts__
+
+user@OpenWrt:~$ [6n
+=== dtb_compat (cat /sys/firmware/devicetree/base/compatible | tr "\000" " "; echo; cat /sys/firmware/devicetree/base/model | tr "\000" " "; echo) ===
+cat /sys/firmware/devicetree/base/compatible | tr "\000" " "; echo; cat /sys/firmware/devicetree/base/model | tr "\000" " "; echo ; echo __DONE_dtb_compat__
+
+airoha,an7583 
+
+cat: can't open '/sys/firmware/devicetree/base/model': No such file or directory
+
+
+
+__DONE_dtb_compat__
+
+user@OpenWrt:~$ [6n
+=== i2c_names (cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2c-1/name) ===
+cat /sys/bus/i2c/devices/i2c-0/name; cat /sys/bus/i2c/devices/i2c-1/name ; echo __DONE_i2c_names__
+
+1fbf8000.i2c
+
+1fbf8100.i2c1
+
+__DONE_i2c_names__
+
+user@OpenWrt:~$ [6n
+=== gponmap (ls -la /proc/gponmap/) ===
+ls -la /proc/gponmap/ ; echo __DONE_gponmap__
+
+dr-xr-xr-x    2 root     root             0 Oct 19 02:31 [1;34m.[m
+
+dr-xr-xr-x   76 root     root             0 Jan  1  1970 [1;34m..[m
+
+-r--r--r--    1 root     root             0 Oct 19 02:31 [0;0mgponmap_debug[m
+
+-r--r--r--    1 root     root             0 Nov 13 20:44 [0;0mport_info[m
+
+__DONE_gponmap__
+
+user@OpenWrt:~$ [6n
+=== mtd_class (find /sys/class/mtd -maxdepth 2 | head -40) ===
+find /sys/class/mtd -maxdepth 2 | head -40 ; echo __DONE_mtd_class__
+
+/sys/class/mtd
+
+/sys/class/mtd/mtd8
+
+/sys/class/mtd/mtd9ro
+
+/sys/class/mtd/mtd6
+
+/sys/class/mtd/mtd2ro
+
+/sys/class/mtd/mtd4
+
+/sys/class/mtd/mtd5ro
+
+/sys/class/mtd/mtd2
+
+/sys/class/mtd/mtd8ro
+
+/sys/class/mtd/mtd0
+
+/sys/class/mtd/mtd1ro
+
+/sys/class/mtd/mtd9
+
+/sys/class/mtd/mtd4ro
+
+/sys/class/mtd/mtd7
+
+/sys/class/mtd/mtd7ro
+
+/sys/class/mtd/mtd5
+
+/sys/class/mtd/mtd3
+
+/sys/class/mtd/mtd0ro
+
+/sys/class/mtd/mtd1
+
+/sys/class/mtd/mtd3ro
+
+/sys/class/mtd/mtd6ro
+
+__DONE_mtd_class__
+
+user@OpenWrt:~$ [6n
+=== version (cat /proc/version) ===
+cat /proc/version ; echo __DONE_version__
+
+Linux version 5.4.55 (lijini@ict-152) (gcc version 10.2.0 (OpenWrt GCC 10.2.0 r16325-88151b8303)) #0 SMP Mon Oct 19 02:33:30 UTC 2026
+
+__DONE_version__
+
+user@OpenWrt:~$ [6n
+=== firewall (cat /etc/config/firewall) ===
+cat /etc/config/firewall ; echo __DONE_firewall__
+
+cat: can't open '/etc/config/firewall': Permission denied
+
+__DONE_firewall__
+
+user@OpenWrt:~$ [6n
+
+===== FILE: xgs-readonly-part6.txt =====
+=== port_info (cat /proc/gponmap/port_info) ===
+cat /proc/gponmap/port_info ; echo __DONE_port_info__
+
+__DONE_port_info__
+
+user@OpenWrt:~$ [6n
+=== gponmap_debug (cat /proc/gponmap/gponmap_debug) ===
+cat /proc/gponmap/gponmap_debug ; echo __DONE_gponmap_debug__
+
+0
+
+__DONE_gponmap_debug__
+
+user@OpenWrt:~$ [6n
+=== mtd0_sysfs (find /sys/class/mtd/mtd0/ -maxdepth 4 2>/dev/null | head -40) ===
+find /sys/class/mtd/mtd0/ -maxdepth 4 2>/dev/null | head -40 ; echo __DONE_mtd0_sysfs__
+
+/sys/class/mtd/mtd0/
+
+/sys/class/mtd/mtd0/uevent
+
+/sys/class/mtd/mtd0/writesize
+
+/sys/class/mtd/mtd0/bitflip_threshold
+
+/sys/class/mtd/mtd0/oobsize
+
+/sys/class/mtd/mtd0/power
+
+/sys/class/mtd/mtd0/power/runtime_active_time
+
+/sys/class/mtd/mtd0/power/runtime_status
+
+/sys/class/mtd/mtd0/power/autosuspend_delay_ms
+
+/sys/class/mtd/mtd0/power/runtime_suspended_time
+
+/sys/class/mtd/mtd0/power/control
+
+/sys/class/mtd/mtd0/corrected_bits
+
+/sys/class/mtd/mtd0/oobavail
+
+/sys/class/mtd/mtd0/ecc_failures
+
+/sys/class/mtd/mtd0/erasesize
+
+/sys/class/mtd/mtd0/dev
+
+/sys/class/mtd/mtd0/mtdblock0
+
+/sys/class/mtd/mtd0/mtdblock0/uevent
+
+/sys/class/mtd/mtd0/mtdblock0/ext_range
+
+/sys/class/mtd/mtd0/mtdblock0/range
+
+/sys/class/mtd/mtd0/mtdblock0/alignment_offset
+
+/sys/class/mtd/mtd0/mtdblock0/power
+
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_active_time
+
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_status
+
+/sys/class/mtd/mtd0/mtdblock0/power/autosuspend_delay_ms
+
+/sys/class/mtd/mtd0/mtdblock0/power/runtime_suspended_time
+
+/sys/class/mtd/mtd0/mtdblock0/power/control
+
+/sys/class/mtd/mtd0/mtdblock0/dev
+
+/sys/class/mtd/mtd0/mtdblock0/device
+
+/sys/class/mtd/mtd0/mtdblock0/holders
+
+/sys/class/mtd/mtd0/mtdblock0/ro
+
+/sys/class/mtd/mtd0/mtdblock0/mq
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu_list
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0/nr_reserved_tags
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu1
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0/nr_tags
+
+/sys/class/mtd/mtd0/mtdblock0/mq/0/cpu0
+
+/sys/class/mtd/mtd0/mtdblock0/stat
+
+/sys/class/mtd/mtd0/mtdblock0/events_poll_msecs
+
+__DONE_mtd0_sysfs__
+
+user@OpenWrt:~$ [6n
+=== mtd0_name (cat /sys/class/mtd/mtd0/name; cat /sys/class/mtd/mtd0/type; cat /sys/class/mtd/mtd0/erasesize) ===
+cat /sys/class/mtd/mtd0/name; cat /sys/class/mtd/mtd0/type; cat /sys/class/mtd/mtd0/erasesize ; echo __DONE_mtd0_name__
+
+bootloader
+
+nand
+
+131072
+
+__DONE_mtd0_name__
+
+user@OpenWrt:~$ [6n
+=== pon_stat (cat /proc/pon_phy/rogue; cat /proc/xgpon/bbf247Flag) ===
+cat /proc/pon_phy/rogue; cat /proc/xgpon/bbf247Flag ; echo __DONE_pon_stat__
+
+rogueonu 0 
+
+0
+
+__DONE_pon_stat__
+
+user@OpenWrt:~$ [6n
+
+===== FILE: xgs-readonly-dmesg.txt =====
+dmesg ; echo __DONE_DMESG__
+
+[  298.428931] br-lan: port 1(eth0.1) entered disabled state
+
+[1201895.930600] hsgmmii_lan_channel_retire:1815 do channel retire for GDMA3
+
+[1201895.932338] br-lan: port 2(eth0.8) entered disabled state
+
+[1203142.882288] br-lan: port 2(eth0.8) entered blocking state
+
+[1203142.882296] br-lan: port 2(eth0.8) entered forwarding state
+
+[2225077.712317] br-lan: port 1(eth0.1) entered blocking state
+
+[2225077.712326] br-lan: port 1(eth0.1) entered forwarding state
+
+[2225168.235107] [eponmgr_lib_get_llid_rx_fec][922]:===Unexpected Exit===get llid rx failed!
+
+__DONE_DMESG__
+
+user@OpenWrt:~$ [6n

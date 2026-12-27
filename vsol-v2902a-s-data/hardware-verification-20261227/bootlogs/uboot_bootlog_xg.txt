@@ -1,0 +1,317 @@
+NOTICE:  LZMA: Uncompresed ................ 0x18279
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+Secure key does not exist
+HWCONF is 1f
+NOTICE:  ASIC Mode by register
+enable r2c_rd_bypass_wt
+NOTICE:  ASIC Mode by register
+NOTICE:  ASIC Mode by register
+NOTICE:  ASIC Mode by register
+
+AN7583DRAMC V0.6
+init_times = 0
+MPLL setting done !!!
+dram_type = PCDDR3, data_rate = 1600
+DIV mode = 2
+[Dramc] PCDDR AC Timing update 
+APHY RG Setting
+RX LDO is high
+DelayCellTimex100 (cell=1018)
+MRW RK0 MR#2 = 0x260
+MRW RK0 MR#3 = 0x0
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#0 = 0x1114
+[Dramc] PCDDR AC Timing update 
+DRVP driving setting info: 0x40
+ODTP driving setting info: 0x40
+DRVN driving setting info: 0x61
+ODTN driving setting info: 0x61
+MRW RK0 MR#2 = 0x60
+MRW RK0 MR#1 = 0x80
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#2 = 0x260
+MRW RK0 MR#3 = 0x4
+MRW RK0 MR#3 = 0x0
+-- init_times = 0
+init_times = 1
+MPLL setting done !!!
+dram_type = PCDDR3, data_rate = 1866
+DIV mode = 2
+[Dramc] PCDDR AC Timing update 
+APHY RG Setting
+RX LDO is high
+DelayCellTimex100 (cell=1020)
+MRW RK0 MR#2 = 0x260
+MRW RK0 MR#3 = 0x0
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#0 = 0x1114
+[Dramc] PCDDR AC Timing update 
+DRVP driving setting info: 0x40
+ODTP driving setting info: 0x40
+DRVN driving setting info: 0x61
+ODTN driving setting info: 0x61
+MRW RK0 MR#2 = 0x60
+MRW RK0 MR#1 = 0x80
+MRW RK0 MR#1 = 0x0
+MRW RK0 MR#2 = 0x260
+MRW RK0 MR#3 = 0x4
+MRW RK0 MR#3 = 0x0
+-- init_times = 1
+RBUS out of order setting.
+NOTICE:  ASIC Mode by register
+DRAM FLOW DONE!!!
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL2: Built : 09:01:35, Oct 24 2021
+NOTICE: NOTICE:  LZMA: Uncompresed ................ 0x162fd
+NOTICE:  LZMA: Image address............... 0x1e85d96a
+NOTICE:  LZMA: Properties address.......... 0x1e85d96a
+NOTICE:  LZMA: Uncompressed size address... 0x1e85d96f
+NOTICE:  LZMA: Compressed data address..... 0x1e85d977
+NOTICE:  LZMA: Destination address......... 0x81100000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0x420
+NOTICE:  LZMA: Uncompresed ................ 0x55f4
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+Secure key does not exist
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1NOTICE:  2-5-1
+NOTICE:  4-2
+NOTICE:  FW UN-ENCRYPTION
+NOTICE:  LZMA: Image address............... 0x81880000
+NOTICE:  LZMA: Properties address.......... 0x81880000
+NOTICE:  LZMA: Uncompressed size address... 0x81880005
+NOTICE:  LZMA: Compressed data address..... 0x8188000d
+NOTICE:  LZMA: Destination address......... 0x1f001000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0xbb17
+NOTICE:  LZMA: Uncompresed ................ 0x1e300
+NOTICE:  BL2: Booting BL31
+
+U-Boot TPL 2023.04-g72347dea9 (Oct 19 2026 - 02:31:03 +0000)
+hwtrap_cfg = f
+BOOT_DEVICE_SPI has chose
+Trying to boot from SPI
+boot from master
+## Checking hash(es) for Image atf ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image tee ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image aeon_fw ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image uboot ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image fdt-100 ... sha1,rsa4096:dev+ OK
+L2C_type:256K_L2C
+L1D cache size: 32 KB (with set/asso/line==128/4/64)
+L1I cache size: 32 KB (with set/asso/line==256/2/64)
+L2U cache size: 256 KB (with set/asso/line==256/16/64)
+NOTICE:  BL31: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL31: Built : 09:01:35, Oct 24 2021
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+INFO:    Disabling authentication of images dynamically
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    Maximum SPI INTID supported: 287
+INFO:    BL31: Initializing runtime services
+INFO:  initr_gpio: value of gpio 35 is 1
+In:    serial
+Out:   serial
+Err:   serial
+rfb_id1=0
+rfb_id2=00
+rfb_cfg=000,310,005,005,002,aaa,bbb
+serdes_pon=000
+serdes_ethernet=310
+serdes_wifi1=005
+serdes_wifi2=005
+serdes_usb1=002
+Net:   eth0: eth@1fb59000
+Hit any key to stop autoboot:  5 ecnt_eth_check_serdes_pon 0
+Serdes2 XFI MODE Init, ETH VER = AN7583_ETH.0.09.16
+QP HSGMII VER = AN7583_ETH.0.3.240613
+Could not get PHY for eth@1fb59000: addr 15
+ 4  3  2  1 
+    
+
+boot to tclinux.. 
+Read FIT image total_size=8f4000
+: 256 (order: 1, 8192 bytes, linear)
+[    0.033052] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.033149] NET: Registered protocol family 1
+[    0.033169] PCI: CLS 0 bytes, default 64
+[    0.033618] ETH xsgmii_drv_probe
+[    0.033625] sgmii:int_id: 0
+[    0.033629] ETH Serdes xsgmii_get_base 
+[    0.033663] sgmii:int_name: eth_usxgmii
+[    0.033679] irq = 8a
+[    0.033682] ETH_xsgmii region= 5,8,8
+[    0.033687] ETH_xsgmii->pcs1_base= 0xffffffc01127d900
+[    0.033690] ETH_xsgmii->pcs2_base= 0xffffffc011285a00
+[    0.033693] ETH_xsgmii->an_base=   0xffffffc0034983] [1588v2 ptp] ecnt_ptp->xfi_ptp_base     : 0xffffffc0112cd500
+[    0.034986] [1588v2 ptp] ecnt_ptp->xfi_pon_ptp_base : 0xffffffc0112d9500
+[    0.034989] [1588v2 ptp] ecnt_ptp->irq[0] : 0x80 
+[    0.034992] [1588v2 ptp] ecnt_ptp->irq[1] : 0x81 
+[    0.034996] [1588v2 ptp] ecnt_ptp->irq[2] : 0x82 
+[    0.035359] irq-0: 132 irq-1: 133 
+[    0.035359] (ecnt_pon_phy_probe) probe start
+[    0.035456] (ecnt_pon_phy_probe) rg_base1= 0xffffffc0112e4000
+[    0.035469] (ecnt_pon_phy_probe) rg_base2= 0xffffffc0112e9000
+[    0.035475] (ecnt_pon_phy_probe) rg_base3= 0xffffffc0112eb000
+[      _SPI_NAND_DEVICE_ID_W25N01KV, Flash Size=0x8000000
+[    1.981389] 
+[    1.981389] Block: bad=0, total=1024, bad rate:(0 / 10000).
+[    1.988437] spi nand flash
+[    1.991557] libphy: Fixed MDIO Bus: probed
+[    1.995657] PPP generic driver version 2.4.2
+[    1.999971] PPP BSD Compression module registered
+[    2.004674] PPP Deflate Compression module registered
+[    2.009719] NET: Registered protocol family 24
+[    2.014210] usbcore: registered new interface driver cdc_acm
+[    2.019866] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    2.027918] usbcore: registered new interface driver usbserial_generi0x000000080000-0x000000a80000 : "kernel"
+[    2.400165] 0x000000a80000-0x000002080000 : "filesystem"
+[    2.405889] 0x000002080000-0x000002a80000 : "kernel_slave"
+[    2.411725] 0x000002a80000-0x000004080000 : "filesystem_slave"
+[    2.417944] 0x000004080000-0x000004880000 : "rootfs_data"
+[    2.423710] 0x000004880000-0x000005880000 : "framework"
+[    2.429280] 0x000005880000-0x000006880000 : "framework_slave"
+[    2.435395] 0x000006880000-0x000006980000 : "factory"
+[    2.440775] 0x000006c80000-0x000007000000 : "art"
+[    2.446944] hctosys: unable to open rtc device (rtc0)
+[    2.45[    2.805615] init: Console is alive
+[    2.809105] TC3162 hardware watchdog initialized
+[    2.813812] init: - watchdog -
+[    3.542278] kmodloader: loading kernel modules from /etc/modules-boot.d/*
+[    3.572174] gpio_button_hotplug: loading out-of-tree module taints kernel.
+[    3.579943] kmodloader: done loading kernel modules from /etc/modules-boot.d/*
+[    3.602038] init: - preinit -
+[    4.941928]  PHY=9  reg=0x1a value=0xff  PHY=9  reg=0x1a value=0xff  PHY=9  reg=0x1a value=0xff  PHY=9  reg=0x1a value=0xff 
+[    4.954434]   GE Rext AnaCal Done! (3)(0x23)  
+[    4.959006]   GE Rext AnaCal Done! (3)(0x23)  
+[    4.964135]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    4.971003]   transformer_temp =0  mdi_resister=0  
+[    4.975966]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    4.984199]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    4.991063]   transformer_temp =0  mdi_resister=0  
+[   [    5.681942]  PHY=10  reg=0x1a value=0xff  PHY=10  reg=0x1a value=0xff  PHY=10  reg=0x1a value=0xff  PHY=10  reg=0x1a value=0xff 
+[    5.694463]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    5.701333]   transformer_temp =0  mdi_resister=0  
+[    5.706295]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    5.714528]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    5.721393]   transformer_temp =0  mdi_resister=0  
+[    5.726355]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    5.734588][    6.421913]  PHY=11  reg=0x1a value=0xff  PHY=11  reg=0x1a value=0xff  PHY=11  reg=0x1a value=0xff  PHY=11  reg=0x1a value=0xff 
+[    6.434424]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    6.441290]   transformer_temp =0  mdi_resister=0  
+[    6.446252]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    6.454485]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    6.461350]   transformer_temp =0  mdi_resister=0  
+[    6.466311]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    6.474546][    7.161926]  PHY=12  reg=0x1a value=0xff  PHY=12  reg=0x1a value=0xff  PHY=12  reg=0x1a value=0xff  PHY=12  reg=0x1a value=0xff 
+[    7.174434]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    7.181299]   transformer_temp =0  mdi_resister=0  
+[    7.186259]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    7.194493]   GE R45 AnaCal zcal_idx(before table) (dec: 34) (hex: 0x22) 
+[    7.201359]   transformer_temp =0  mdi_resister=0  
+[    7.206320]   GE R45 AnaCal Done! (cnt:2)(after table) ([7][6:0]:0x46) ([6:0]:0xc6) 
+[    7.214552]mtd[readflash]:device=art tclen=262144 tcoffset=3145728
+Unlocking art ...
+Reading from art to /tmp/prolinecmd_io.log ... 
+[    7.356068]  100M D0R
+[    7.356068]   100M D0R
+[    7.356068]   100M D0R
+[    7.356068]   100M D0R
+[    7.356068]  
+[    9.531709] mount_root: [partname_volume_find:173]ueventgstr = /sys/class/block/*/uevent
+[    9.554445] mount_root: loading kmods from internal overlay
+[    9.567058] kmodloader: loading kernel modules from //etc/modules-boot.d/*
+[    9.575298] kmodloader: done loading kernel modules from //etc/modules-boot.d/*
+[   10.262462] jffs2: jffs2_scan_dirent_node(): Node CRC failed on node at 0x004a47f0: Read 0xffffffff, calculated 0x4f51564b
+[   10.274183] jffs2: Empty flash at 0x004a4830 ends at 0x004a5000
+[   10.283712] jffs2: Empty flash at 0x004ab8e0 ends at 0x004ac000
+[   10.740162] block: attempting to load /tmp/jffs_cfg/upper/etc/config/fstab
+[   10.753814] block: unable to load configuration (fstab: Entry not found)
+[   10.760538] block: attempting to load /tmp/jffs_cfg/etc/config/fstab
+[   10.766940] block: unable to load configuration (fstab: Entry not found)
+[   10.773681] block: attempting to load /etc/config/fstab
+[   10.779467] block: unable to load configuration (fstab: Entry not found)
+[   10.786194] block: no usable configuration
+[   11.413105] jffs2: jffs2_scan_dirent_node(): Node CRC failed on node at 0x004a47f0: Read 0xffffffff, calculated 0x4f51564b
+[   11.424661] jffs2: Empty flash at 0x004a4830 ends at 0x004a5000
+[   11.434212] jffs2: Empty flash at 0x004ab8e0 ends at 0x004ac000
+[   11.906492] block: attempting to load /tmp/jffs_cfg/upper/etc/config/fstab
+[   11.919335] block: unable to load configuration (fstab: Entry not found)
+[   11.926100] block: attempting to load /tmp/jffs_cfg/etc/config/fstab
+[   11.932494] block: unable to load configuration (fstab: Entry not found)
+[   11.939212] block: attempting to load /etc/config/fstab
+[   11.944489] block: unable to load configuration (fstab: Entry not found)
+[   11.951203] block: no usable configuration
+[   11.956829] mount_root: switching to jffs2 overlay
+[   11.963385] overlayfs: upper fs does not support tmpmtd[readflash]:device=art tclen=1 tcoffset=3407872
+Unlocking art ...
+Reading from art to /tmp/dual_image_boot_flag ... 
+[   12.531463] urandom-seed: Seeding with /etc/urandom.seed
+[   17.751900] monitor value xxxxxxx 
+[   18.054639] netif_stop_queue
+[   18.060375] procd: - early -
+[   18.063355] procd: - watchdog -
+[   18.651989] procd: - watchdog -
+[   18.655716] procd: - ubus -
+[   18.715560] procd: - init -
+Please press Enter to activate this console.
+[   18.992180] urngd: v1.0.2 started.
+[   19.057806] [bbf247_register_dev:65] start
+[   19.062024] [bbf247_register_dev:86] success
+[   19.068921] xponMode = 6xPON interrupt initialization
+[   19.088014] 0x408 = 0x1388
+[   19.088014] 0x40A = 0x007d
+[   19.088014] 
+[   19.094912] IC detect: 757x
+[   19.097704] 
+[   19.097704]  MD32 INIT 
+[   19.207557] 
+[   19.207557]  EN7572 RESET 
+[   19.215231] Load /etc/lddla/bob.conf to flash_bob[]
+[   19.220104] Read Data from File OK
+[   22.158388] 
+[   22.158388] MD32 PM load data done! 
+[   22.899706] 
+[   22.899706] MD32 DM load data done! 
+[   22.999715] 
+[   22.999715] MD32 BOB load data done! 
+[   23.006092] CopyTxDDMI:435
+[   23.012120] 
+[   23.012120] MD32 INIT DONE!!! 
+[   23.028498] 
+[   23.028498] ____________________________________________
+[   23.035469] * PHY_VERSION:  X.25        Date: 20241212 *
+[   23.040777] Note : General
+[   23.043482] LINUX_VERSION_CODE : 50437
+[   23.047227] AN7583_SERDES
+[   23.049926] __LITTLE_ENDIAN
+[   23.052806] SCU_WAN_CONF_REG_WAN_SEL=9
+[   23.056550] debugLevel=0x81
+[   23.059354] SCU_WAN_CONF_REG_WAN_SEL=[   23.476523] <select> pma_low_rate_opt_val = 0x80000
+[   23.481396] get SW pma_hi_rate_opt_val = 0xe0400
+[   23.486009] get SW pma_low_rate_opt_val = 0x80000
+[   23.490708] get HW FIR: CN1=0x0, C0B=0x8, C1=0x0, C2=0x0
+[   23.496018] Read XGPON_RX_SYNC_CTRL=0x20202 
+[   23.500283] Set XGPON_RX_SYNC_CTRL=0x30202 
+[   23.504463] _______ PHY init step 1 _______ (done)
+[   23.504463] 
+[   23.510899] [FW] Final phy_mode_config mode=1
+[   23.515252] [FW] Final phy_tx_enable mode=1
+[   23.562548] XPON Mapping Module init OK!
+[   23.573269] pon_vlan_init
+[   23.575894] 
+[   23.575894][   23.856501] [/usr/sbin/sysconf] Auto restore not needed: 0.
+[   24.009592] kmodloader: loading kernel modules from /etc/modules.d/*
+[   24.026868] cryptodev: driver 1.11 loaded.
+[   24.031664] GACT probability on
+[   24.035839] Mirror/redirect action on
+[   24.043230] u32 classifier
+[   24.045934]     input device check on
+[   24.049587]     Actions configured
+[   24.067303] PPP MPPE Compression module registered
+[   24.073761] 
+[   24.073761] url_filter_init
+[   24.082585] xt_time: kernel timezone is -0000
+[   24.088101] kmodloader: done loading kernel modules from /etc/modules.d/*

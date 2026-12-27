@@ -1,0 +1,1021 @@
+booti 0x81800000 - 0x87000000 ===
+booti 0x81800000 - 0x87000000
+## Flattened Device Tree blob at 87000000
+   Booting using the fdt blob at 0x87000000
+Working FDT set to 87000000
+ERROR: reserving fdt memory region failed (addr=84000000 size=a00000 flags=4)
+   Loading Device Tree to 000000009f927000, end 000000009f930c84 ... OK
+Working FDT set to 9f927000
+
+Starting kernel ...
+
+INFO:    mt_on[0:1], entry 800030fc
+I/TC: Secondary CPU 1 initializing
+I/TC: Secondary CPU 1 switching to normal world boot
+Warning : ecnt_avs_handler r1 not support
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd034]
+[    0.000000] Linux version 7.4 (runner@runnervmdxvd2) (aarch64-openwrt-linux-musl-gcc (OpenWrt GCC 15.3.0 toolchain-082165b738) 15.3.0, GNU ld (GNU Binutils) 2.46.1) #0 SMP PREEMPT Fri Dec 25 19:10:28 2026
+[    0.000000] Machine model: VSOL V2902A-S
+[    0.000000] OF: reserved mem: Reserved memory: failed to reserve memory for node 'npu-binary@84000000': base 0x0000000084000000, size 10 MiB
+[    0.000000] OF: reserved mem: 0x0000000080000000..0x00000000801fffff (2048 KiB) nomap non-reusable atf@80000000
+[    0.000000] OF: reserved mem: 0x0000000084000000..0x00000000849fffff (10240 KiB) nomap non-reusable npu-binary@84000000
+[    0.000000] OF: reserved mem: 0x0000000087000000..0x0000000088ffffff (32768 KiB) nomap non-reusable qdma0-buf@87000000
+[    0.000000] OF: reserved mem: 0x0000000089000000..0x0000000089ffffff (16384 KiB) nomap non-reusable qdma1-buf@89000000
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.4
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000080000000-0x000000009fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080000000-0x00000000801fffff]
+[    0.000000]   node   0: [mem 0x0000000080200000-0x0000000086ffffff]
+[    0.000000]   node   0: [mem 0x0000000087000000-0x0000000089ffffff]
+[    0.000000]   node   0: [mem 0x000000008a000000-0x000000009fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x000000009fffffff]
+[    0.000000] percpu: Embedded 31 pages/cpu s86360 r8192 d32424 u126976
+[    0.000000] CPU features: detected: GICv3 CPU interface
+[    0.000000] CPU features: kernel page table isolation disabled by kernel configuration
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: console=ttyS0,115200 ubi.fm_autoconvert=1
+[    0.000000] printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+[    0.000000] Dentry cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.000000] software IO TLB: SWIOTLB bounce buffer size adjusted to 0MB
+[    0.000000] software IO TLB: area num 2.
+[    0.000000] software IO TLB: mapped [mem 0x000000009f940000-0x000000009f9c0000] (0MB)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 131072
+[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[    0.000000] RCU Tasks: Setting shift to 1 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=2.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+[    0.000000] GICv3: 256 SPIs implemented
+[    0.000000] GICv3: 0 Extended SPIs implemented
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv3: GICv3 features: 16 PPIs
+[    0.000000] GICv3: GICD_CTLR.DS=0, SCR_EL3.FIQ=1
+[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x0000000009080000
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.000000] arch_timer: cp15 timer running at 25.00MHz (phys).
+[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x5c40939b5, max_idle_ns: 440795202646 ns
+[    0.000000] sched_clock: 56 bits at 25MHz, resolution 40ns, wraps every 4398046511100ns
+[    0.000340] Calibrating delay loop (skipped), value calculated using timer frequency.. 50.00 BogoMIPS (lpj=250000)
+[    0.000351] pid_max: default: 32768 minimum: 301
+[    0.004353] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.004364] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)
+[    0.005320] VFS: Finished mounting rootfs on nullfs
+[    0.009689] rcu: Hierarchical SRCU implementation.
+[    0.009698] rcu: 	Max phase no-delay instances is 1000.
+[    0.009892] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.010593] smp: Bringing up secondary CPUs ...
+[    0.022076] GICv3: CPU1: found redistributor 1 region 0:0x00000000090a0000
+[    0.022119] CPU1: Booted secondary processor 0x0000000001 [0x410fd034]
+[    0.022228] smp: Brought up 1 node, 2 CPUs
+[    0.022234] SMP: Total of 2 processors activated.
+[    0.022237] CPU: All CPU(s) started at EL2
+[    0.022240] CPU features: detected: 32-bit EL0 Support
+[    0.022243] CPU features: detected: CRC32 instructions
+[    0.022251] CPU features: detected: PMUv3
+[    0.022277] alternatives: applying system-wide alternatives
+[    0.022699] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+[    0.023351] Memory: 376444K/524288K available (10816K kernel code, 1400K rwdata, 7160K rodata, 62592K init, 315K bss, 144608K reserved, 0K cma-reserved)
+[    0.028119] posixtimers hash table entries: 1024 (order: 2, 16384 bytes, linear)
+[    0.028177] futex hash table entries: 512 (32768 bytes on 1 NUMA nodes, total 32 KiB, linear).
+[    0.028261] 12144 pages in range for non-PLT usage
+[    0.028265] 503664 pages in range for PLT usage
+[    0.032082] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.032502] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.032793] thermal_sys: Registered thermal governor 'step_wise'
+[    0.032860] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.032915] ASID allocator initialised with 65536 entries
+[    0.034542] /soc/interrupt-controller@9000000: Fixed dependency cycle(s) with /soc/interrupt-controller@9000000
+[    0.057680] usbcore: registered new interface driver usbfs
+[    0.057715] usbcore: registered new interface driver hub
+[    0.057758] usbcore: registered new device driver usb
+[    0.059093] clocksource: Switched to clocksource arch_sys_counter
+[    0.064955] NET: Registered PF_INET protocol family
+[    0.065078] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.066475] tcp_listen_portaddr_hash hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.066518] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.066552] TCP bind hash table entries: 4096 (order: 5, 131072 bytes, linear)
+[    0.066662] TCP: Hash tables configured (established 4096 bind 4096)
+[    0.066928] MPTCP token hash table entries: 512 (order: 2, 12288 bytes, linear)
+[    0.067058] UDP hash table entries: 256 (order: 2, 16384 bytes, linear)
+[    0.067379] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.067404] NET: Registered PF_XDP protocol family
+[    0.067419] PCI: CLS 0 bytes, default 64
+[    0.067861] NET: Registered PF_INET6 protocol family
+[    0.069378] Segment Routing with IPv6
+[    0.069423] In-situ OAM (IOAM) with IPv6
+[    0.080802] workingset: timestamp_bits=46 (anon: 41) max_order=17 bucket_order=0 (anon: 0)
+[    0.086209] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.086219] jffs2: version 2.2 (NAND) (SUMMARY) (LZMA) (RTIME) (CMODE_PRIORITY) (c) 2001-2006 Red Hat, Inc.
+[    0.171584] airoha-cpu-pmdomain cpufreq: BL31 max CPU OPP state: 14 (stock 1.2 GHz cap)
+[    0.173963] Serial: 8250/16550 driver, 5 ports, IRQ sharing enabled
+[    0.180320] printk: console [ttyS0] disabled
+[    0.180907] 1fbf0000.serial: ttyS0 MMIO32:0x000000001fbf0000 (irq = 15, base_baud = 115200) is a 16550
+[    0.181879] printk: console [ttyS0] enabled
+[    0.189265] random: crng init done
+[    0.197854] spi-nand spi0.0: Winbond SPI NAND was found.
+[    0.197866] spi-nand spi0.0: 128 MiB, block size: 128 KiB, page size: 2048, OOB size: 96
+[    0.339502] 6 fixed-partitions partitions found on MTD device spi0.0
+[    0.339521] Creating 6 MTD partitions on "spi0.0":
+[    0.339527] 0x000000000000-0x000000080000 : "bootloader"
+[    0.341313] 0x000000080000-0x000002080000 : "tclinux"
+[    0.408347] 0x000002080000-0x000004080000 : "tclinux_slave"
+[    0.476342] 0x000004080000-0x000006880000 : "rootfs_data"
+[    0.559809] 0x000006880000-0x000006980000 : "factory"
+[    0.562596] 0x000006c80000-0x000007000000 : "art"
+[    0.731975] airoha_eth 1fb50000.ethernet: GDM1 has no usable MAC, using ce:a1:15:90:45:3d (base ce:a1:15:90:45:39)
+[    0.732074] airoha_eth 1fb50000.ethernet: GDM2 has no usable MAC, using ce:a1:15:90:45:41 (base ce:a1:15:90:45:39)
+[    0.732134] airoha_eth 1fb50000.ethernet: GDM3 has no usable MAC, using ce:a1:15:90:45:45 (base ce:a1:15:90:45:39)
+[    0.767330] airoha-npu 1e900000.npu: error -EBUSY: can't request region for resource [mem 0x84000000-0x849fffff]
+[    0.767350] airoha-npu 1e900000.npu: probe with driver airoha-npu failed with error -16
+[    0.768091] i2c_dev: i2c /dev entries driver
+[    0.768601] i2c-mt7621 1fbf8000.i2c0: clock 100 kHz
+[    0.769765] i2c-mt7621 1fbf8100.i2c1: clock 100 kHz
+[    0.803727] thermal_sys: No trip points found for syscon@1fa20000 id=1
+[    0.837027] thermal_sys: No trip points found for syscon@1fa20000 id=2
+[    0.890391] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[    0.896222] hw perfevents: enabled with armv8_cortex_a53 PMU driver, 7 (0,8000003f) counters available
+[    0.899167] NET: Registered PF_PACKET protocol family
+[    0.899411] 8021q: 802.1Q VLAN Support v1.8
+[    0.948321] mt7530-mmio 1fb58000.switch: configuring for fixed/internal link mode
+[    0.948361] mt7530-mmio 1fb58000.switch: Link is Up - 10Gbps/Full - flow control rx/tx
+[    0.948567] mt7530-mmio 1fb58000.switch lan1 (uninitialized): PHY [mt7530-0:09] driver [Airoha AN7583 PHY] (irq=POLL)
+[    0.950501] airoha_eth 1fb50000.ethernet eth0: entered promiscuous mode
+[    0.950548] DSA: tree 0 setup
+[    0.952694] clk: Disabling unused clocks
+[    0.954847] PM: genpd: Disabling unused power domains
+[    1.028867] Freeing unused kernel memory: 62592K
+[    1.037107] Checked W+X mappings: passed, no W+X pages found
+[    1.037126] Run /init as init process
+[    1.421522] init: Console is alive
+[    1.421681] init: - watchdog -
+[    1.429455] kmodloader: loading kernel modules from /etc/modules-boot.d/*
+[    1.430318] gpio_button_hotplug: loading out-of-tree module taints kernel.
+[    1.459680] SCSI subsystem initialized
+[    1.472467] kmodloader: done loading kernel modules from /etc/modules-boot.d/*
+[    1.489354] init: - preinit -
+hg5580a-identity: checking whether identity needs to be populated
+hg5580a-identity: ERROR: no "identity" partition in /proc/mtd
+[    1.541464] mount_root: loading kmods from internal overlay
+[    1.555681] kmodloader: loading kernel modules from //etc/modules-boot.d/*
+[    1.556421] kmodloader: done loading kernel modules from //etc/modules-boot.d/*
+[    1.560846] mtdblock: MTD device 'rootfs_data' is NAND, please consider using UBI block devices instead.
+[    1.589003] block: no fstab configuration found, skipping
+[    1.590402] jffs2: CLEANMARKER node found at 0x00000000 has totlen 0x800 != normal 0x0
+[    1.607287] jffs2: CLEANMARKER node found at 0x00020000 has totlen 0x800 != normal 0x0
+[    1.624204] jffs2: CLEANMARKER node found at 0x00040000 has totlen 0x800 != normal 0x0
+[    1.641030] jffs2: CLEANMARKER node found at 0x00060000 has totlen 0x800 != normal 0x0
+[    1.657850] jffs2: CLEANMARKER node found at 0x00080000 has totlen 0x800 != normal 0x0
+[    1.674725] jffs2: CLEANMARKER node found at 0x000a0000 has totlen 0x800 != normal 0x0
+[    1.691545] jffs2: CLEANMARKER node found at 0x000c0000 has totlen 0x800 != normal 0x0
+[    1.708359] jffs2: CLEANMARKER node found at 0x000e0000 has totlen 0x800 != normal 0x0
+[    1.725183] jffs2: CLEANMARKER node found at 0x00100000 has totlen 0x800 != normal 0x0
+[    1.741998] jffs2: CLEANMARKER node found at 0x00120000 has totlen 0x800 != normal 0x0
+[    1.758805] jffs2: CLEANMARKER node found at 0x00140000 has totlen 0x800 != normal 0x0
+[    1.775618] jffs2: CLEANMARKER node found at 0x00160000 has totlen 0x800 != normal 0x0
+[    1.792446] jffs2: CLEANMARKER node found at 0x00180000 has totlen 0x800 != normal 0x0
+[    1.809258] jffs2: CLEANMARKER node found at 0x001a0000 has totlen 0x800 != normal 0x0
+[    1.826068] jffs2: CLEANMARKER node found at 0x001c0000 has totlen 0x800 != normal 0x0
+[    1.842898] jffs2: CLEANMARKER node found at 0x001e0000 has totlen 0x800 != normal 0x0
+[    1.859707] jffs2: CLEANMARKER node found at 0x00200000 has totlen 0x800 != normal 0x0
+[    1.876524] jffs2: CLEANMARKER node found at 0x00220000 has totlen 0x800 != normal 0x0
+[    1.893357] jffs2: CLEANMARKER node found at 0x00240000 has totlen 0x800 != normal 0x0
+[    1.910216] jffs2: CLEANMARKER node found at 0x00260000 has totlen 0x800 != normal 0x0
+[    1.927030] jffs2: CLEANMARKER node found at 0x00280000 has totlen 0x800 != normal 0x0
+[    1.943864] jffs2: CLEANMARKER node found at 0x002a0000 has totlen 0x800 != normal 0x0
+[    1.960703] jffs2: CLEANMARKER node found at 0x002c0000 has totlen 0x800 != normal 0x0
+[    1.977512] jffs2: CLEANMARKER node found at 0x002e0000 has totlen 0x800 != normal 0x0
+[    1.994323] jffs2: CLEANMARKER node found at 0x00300000 has totlen 0x800 != normal 0x0
+[    2.011136] jffs2: CLEANMARKER node found at 0x00320000 has totlen 0x800 != normal 0x0
+[    2.027960] jffs2: CLEANMARKER node found at 0x00340000 has totlen 0x800 != normal 0x0
+[    2.044778] jffs2: CLEANMARKER node found at 0x00360000 has totlen 0x800 != normal 0x0
+[    2.061587] jffs2: CLEANMARKER node found at 0x00380000 has totlen 0x800 != normal 0x0
+[    2.078421] jffs2: CLEANMARKER node found at 0x003a0000 has totlen 0x800 != normal 0x0
+[    2.095268] jffs2: CLEANMARKER node found at 0x003c0000 has totlen 0x800 != normal 0x0
+[    2.112094] jffs2: CLEANMARKER node found at 0x003e0000 has totlen 0x800 != normal 0x0
+[    2.128899] jffs2: CLEANMARKER node found at 0x00400000 has totlen 0x800 != normal 0x0
+[    2.144812] jffs2: Empty flash at 0x0040000c ends at 0x00400800
+[    2.153620] jffs2: CLEANMARKER node found at 0x00420000 has totlen 0x800 != normal 0x0
+[    2.170447] jffs2: CLEANMARKER node found at 0x00440000 has totlen 0x800 != normal 0x0
+[    2.187266] jffs2: CLEANMARKER node found at 0x00460000 has totlen 0x800 != normal 0x0
+[    2.204076] jffs2: CLEANMARKER node found at 0x00480000 has totlen 0x800 != normal 0x0
+[    2.220890] jffs2: CLEANMARKER node found at 0x004a0000 has totlen 0x800 != normal 0x0
+[    2.236806] jffs2: Empty flash at 0x004a000c ends at 0x004a0800
+[    2.237003] jffs2: jffs2_scan_dirent_node(): Node CRC failed on node at 0x004a47f0: Read 0xffffffff, calculated 0x4f51564b
+[    2.250693] jffs2: Empty flash at 0x004a4830 ends at 0x004a5000
+[    2.261075] jffs2: Empty flash at 0x004ab8e0 ends at 0x004ac000
+[    2.262295] jffs2: CLEANMARKER node found at 0x004c0000 has totlen 0x800 != normal 0x0
+[    2.279105] jffs2: CLEANMARKER node found at 0x004e0000 has totlen 0x800 != normal 0x0
+[    2.295923] jffs2: CLEANMARKER node found at 0x00500000 has totlen 0x800 != normal 0x0
+[    2.312746] jffs2: CLEANMARKER node found at 0x00520000 has totlen 0x800 != normal 0x0
+[    2.329553] jffs2: CLEANMARKER node found at 0x00540000 has totlen 0x800 != normal 0x0
+[    2.346366] jffs2: CLEANMARKER node found at 0x00560000 has totlen 0x800 != normal 0x0
+[    2.363190] jffs2: CLEANMARKER node found at 0x00580000 has totlen 0x800 != normal 0x0
+[    2.380014] jffs2: CLEANMARKER node found at 0x005a0000 has totlen 0x800 != normal 0x0
+[    2.396829] jffs2: CLEANMARKER node found at 0x005c0000 has totlen 0x800 != normal 0x0
+[    2.413674] jffs2: CLEANMARKER node found at 0x005e0000 has totlen 0x800 != normal 0x0
+[    2.430506] jffs2: CLEANMARKER node found at 0x00600000 has totlen 0x800 != normal 0x0
+[    2.447324] jffs2: CLEANMARKER node found at 0x00620000 has totlen 0x800 != normal 0x0
+[    2.464163] jffs2: CLEANMARKER node found at 0x00640000 has totlen 0x800 != normal 0x0
+[    2.480994] jffs2: CLEANMARKER node found at 0x00660000 has totlen 0x800 != normal 0x0
+[    2.497807] jffs2: CLEANMARKER node found at 0x00680000 has totlen 0x800 != normal 0x0
+[    2.514636] jffs2: CLEANMARKER node found at 0x006a0000 has totlen 0x800 != normal 0x0
+[    2.531473] jffs2: CLEANMARKER node found at 0x006c0000 has totlen 0x800 != normal 0x0
+[    2.548284] jffs2: CLEANMARKER node found at 0x006e0000 has totlen 0x800 != normal 0x0
+[    2.565122] jffs2: CLEANMARKER node found at 0x00700000 has totlen 0x800 != normal 0x0
+[    2.581949] jffs2: CLEANMARKER node found at 0x00720000 has totlen 0x800 != normal 0x0
+[    2.598762] jffs2: CLEANMARKER node found at 0x00740000 has totlen 0x800 != normal 0x0
+[    2.615600] jffs2: CLEANMARKER node found at 0x00760000 has totlen 0x800 != normal 0x0
+[    2.632443] jffs2: CLEANMARKER node found at 0x00780000 has totlen 0x800 != normal 0x0
+[    2.649253] jffs2: CLEANMARKER node found at 0x007a0000 has totlen 0x800 != normal 0x0
+[    2.666066] jffs2: CLEANMARKER node found at 0x007c0000 has totlen 0x800 != normal 0x0
+[    2.682899] jffs2: CLEANMARKER node found at 0x007e0000 has totlen 0x800 != normal 0x0
+[    3.834628] jffs2: error: (716) jffs2_build_filesystem: child dir "etc" (ino #3) of dir ino #2 is also hard linked from dir ino #1
+[    3.834649] jffs2: error: (716) jffs2_build_filesystem: child dir "crontabs" (ino #5) of dir ino #3 is also hard linked from dir ino #1
+[    3.834657] jffs2: error: (716) jffs2_build_filesystem: child dir "luci-mod-vueweb" (ino #6) of dir ino #4 is also hard linked from dir ino #3
+[    3.834734] jffs2: notice: (716) jffs2_build_xattr_subsystem: complete building xattr subsystem, 0 of xdatum (0 unchecked, 0 orphan) and 0 of xref (0 dead, 0 orphan) found.
+[    3.880337] jffs2: CLEANMARKER node found at 0x00000000 has totlen 0x800 != normal 0x0
+[    3.897509] jffs2: CLEANMARKER node found at 0x00020000 has totlen 0x800 != normal 0x0
+[    3.914795] jffs2: CLEANMARKER node found at 0x00040000 has totlen 0x800 != normal 0x0
+[    3.932717] jffs2: CLEANMARKER node found at 0x00060000 has totlen 0x800 != normal 0x0
+[    3.950689] jffs2: CLEANMARKER node found at 0x00080000 has totlen 0x800 != normal 0x0
+[    3.968204] jffs2: CLEANMARKER node found at 0x000a0000 has totlen 0x800 != normal 0x0
+[    3.985397] jffs2: CLEANMARKER node found at 0x000c0000 has totlen 0x800 != normal 0x0
+[    4.002332] jffs2: CLEANMARKER node found at 0x000e0000 has totlen 0x800 != normal 0x0
+[    4.019153] jffs2: CLEANMARKER node found at 0x00100000 has totlen 0x800 != normal 0x0
+[    4.035981] jffs2: CLEANMARKER node found at 0x00120000 has totlen 0x800 != normal 0x0
+[    4.052803] jffs2: CLEANMARKER node found at 0x00140000 has totlen 0x800 != normal 0x0
+[    4.069648] jffs2: CLEANMARKER node found at 0x00160000 has totlen 0x800 != normal 0x0
+[    4.086473] jffs2: CLEANMARKER node found at 0x00180000 has totlen 0x800 != normal 0x0
+[    4.103298] jffs2: CLEANMARKER node found at 0x001a0000 has totlen 0x800 != normal 0x0
+[    4.120143] jffs2: CLEANMARKER node found at 0x001c0000 has totlen 0x800 != normal 0x0
+[    4.136972] jffs2: CLEANMARKER node found at 0x001e0000 has totlen 0x800 != normal 0x0
+[    4.153801] jffs2: CLEANMARKER node found at 0x00200000 has totlen 0x800 != normal 0x0
+[    4.170647] jffs2: CLEANMARKER node found at 0x00220000 has totlen 0x800 != normal 0x0
+[    4.187469] jffs2: CLEANMARKER node found at 0x00240000 has totlen 0x800 != normal 0x0
+[    4.204290] jffs2: CLEANMARKER node found at 0x00260000 has totlen 0x800 != normal 0x0
+[    4.221192] jffs2: CLEANMARKER node found at 0x00280000 has totlen 0x800 != normal 0x0
+[    4.238014] jffs2: CLEANMARKER node found at 0x002a0000 has totlen 0x800 != normal 0x0
+[    4.254854] jffs2: CLEANMARKER node found at 0x002c0000 has totlen 0x800 != normal 0x0
+[    4.271704] jffs2: CLEANMARKER node found at 0x002e0000 has totlen 0x800 != normal 0x0
+[    4.288523] jffs2: CLEANMARKER node found at 0x00300000 has totlen 0x800 != normal 0x0
+[    4.305369] jffs2: CLEANMARKER node found at 0x00320000 has totlen 0x800 != normal 0x0
+[    4.322230] jffs2: CLEANMARKER node found at 0x00340000 has totlen 0x800 != normal 0x0
+[    4.339055] jffs2: CLEANMARKER node found at 0x00360000 has totlen 0x800 != normal 0x0
+[    4.355914] jffs2: CLEANMARKER node found at 0x00380000 has totlen 0x800 != normal 0x0
+[    4.372741] jffs2: CLEANMARKER node found at 0x003a0000 has totlen 0x800 != normal 0x0
+[    4.389577] jffs2: CLEANMARKER node found at 0x003c0000 has totlen 0x800 != normal 0x0
+[    4.406421] jffs2: CLEANMARKER node found at 0x003e0000 has totlen 0x800 != normal 0x0
+[    4.423236] jffs2: CLEANMARKER node found at 0x00400000 has totlen 0x800 != normal 0x0
+[    4.439154] jffs2: Empty flash at 0x0040000c ends at 0x00400800
+[    4.447930] jffs2: CLEANMARKER node found at 0x00420000 has totlen 0x800 != normal 0x0
+[    4.464751] jffs2: CLEANMARKER node found at 0x00440000 has totlen 0x800 != normal 0x0
+[    4.481575] jffs2: CLEANMARKER node found at 0x00460000 has totlen 0x800 != normal 0x0
+[    4.498411] jffs2: CLEANMARKER node found at 0x00480000 has totlen 0x800 != normal 0x0
+[    4.515232] jffs2: CLEANMARKER node found at 0x004a0000 has totlen 0x800 != normal 0x0
+[    4.531151] jffs2: Empty flash at 0x004a000c ends at 0x004a0800
+[    4.531321] jffs2: jffs2_scan_dirent_node(): Node CRC failed on node at 0x004a47f0: Read 0xffffffff, calculated 0x4f51564b
+[    4.545070] jffs2: Empty flash at 0x004a4830 ends at 0x004a5000
+[    4.555408] jffs2: Empty flash at 0x004ab8e0 ends at 0x004ac000
+[    4.556609] jffs2: CLEANMARKER node found at 0x004c0000 has totlen 0x800 != normal 0x0
+[    4.573434] jffs2: CLEANMARKER node found at 0x004e0000 has totlen 0x800 != normal 0x0
+[    4.590253] jffs2: CLEANMARKER node found at 0x00500000 has totlen 0x800 != normal 0x0
+[    4.607075] jffs2: CLEANMARKER node found at 0x00520000 has totlen 0x800 != normal 0x0
+[    4.623935] jffs2: CLEANMARKER node found at 0x00540000 has totlen 0x800 != normal 0x0
+[    4.640757] jffs2: CLEANMARKER node found at 0x00560000 has totlen 0x800 != normal 0x0
+[    4.657583] jffs2: CLEANMARKER node found at 0x00580000 has totlen 0x800 != normal 0x0
+[    4.674433] jffs2: CLEANMARKER node found at 0x005a0000 has totlen 0x800 != normal 0x0
+[    4.691254] jffs2: CLEANMARKER node found at 0x005c0000 has totlen 0x800 != normal 0x0
+[    4.708068] jffs2: CLEANMARKER node found at 0x005e0000 has totlen 0x800 != normal 0x0
+[    4.724915] jffs2: CLEANMARKER node found at 0x00600000 has totlen 0x800 != normal 0x0
+[    4.741749] jffs2: CLEANMARKER node found at 0x00620000 has totlen 0x800 != normal 0x0
+[    4.758568] jffs2: CLEANMARKER node found at 0x00640000 has totlen 0x800 != normal 0x0
+[    4.775446] jffs2: CLEANMARKER node found at 0x00660000 has totlen 0x800 != normal 0x0
+[    4.792270] jffs2: CLEANMARKER node found at 0x00680000 has totlen 0x800 != normal 0x0
+[    4.809102] jffs2: CLEANMARKER node found at 0x006a0000 has totlen 0x800 != normal 0x0
+[    4.825937] jffs2: CLEANMARKER node found at 0x006c0000 has totlen 0x800 != normal 0x0
+[    4.842751] jffs2: CLEANMARKER node found at 0x006e0000 has totlen 0x800 != normal 0x0
+[    4.859578] jffs2: CLEANMARKER node found at 0x00700000 has totlen 0x800 != normal 0x0
+[    4.876445] jffs2: CLEANMARKER node found at 0x00720000 has totlen 0x800 != normal 0x0
+[    4.893260] jffs2: CLEANMARKER node found at 0x00740000 has totlen 0x800 != normal 0x0
+[    4.910079] jffs2: CLEANMARKER node found at 0x00760000 has totlen 0x800 != normal 0x0
+[    4.926916] jffs2: CLEANMARKER node found at 0x00780000 has totlen 0x800 != normal 0x0
+[    4.943735] jffs2: CLEANMARKER node found at 0x007a0000 has totlen 0x800 != normal 0x0
+[    4.960558] jffs2: CLEANMARKER node found at 0x007c0000 has totlen 0x800 != normal 0x0
+[    4.977378] jffs2: CLEANMARKER node found at 0x007e0000 has totlen 0x800 != normal 0x0
+[    6.129881] jffs2: error: (714) jffs2_build_filesystem: child dir "etc" (ino #3) of dir ino #2 is also hard linked from dir ino #1
+[    6.129901] jffs2: error: (714) jffs2_build_filesystem: child dir "crontabs" (ino #5) of dir ino #3 is also hard linked from dir ino #1
+[    6.129910] jffs2: error: (714) jffs2_build_filesystem: child dir "luci-mod-vueweb" (ino #6) of dir ino #4 is also hard linked from dir ino #3
+[    6.129983] jffs2: notice: (714) jffs2_build_xattr_subsystem: complete building xattr subsystem, 0 of xdatum (0 unchecked, 0 orphan) and 0 of xref (0 dead, 0 orphan) found.
+[    6.137338] mtdblock: MTD device 'rootfs_data' is NAND, please consider using UBI block devices instead.
+[    6.192406] block: no fstab configuration found, skipping
+[    6.203632] mount_root: overlay filesystem has not been fully initialized yet
+[    6.340169] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[    6.340190] jffs2: Returned error for crccheck of ino #9. Expect badness...
+[    6.346157] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[    6.346170] jffs2: Returned error for crccheck of ino #10. Expect badness...
+[    6.375629] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    6.375642] jffs2: Returned error for crccheck of ino #12. Expect badness...
+[    6.385145] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+[    6.385157] jffs2: Returned error for crccheck of ino #13. Expect badness...
+[    6.394719] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[    6.394732] jffs2: Returned error for crccheck of ino #14. Expect badness...
+[    6.401760] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[    6.401773] jffs2: Returned error for crccheck of ino #15. Expect badness...
+[    6.409960] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[    6.409979] jffs2: Returned error for crccheck of ino #16. Expect badness...
+[    6.418827] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+[    6.418841] jffs2: Returned error for crccheck of ino #17. Expect badness...
+[    6.458517] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+[    6.458535] jffs2: Returned error for crccheck of ino #18. Expect badness...
+[    6.462978] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    6.463002] jffs2: iget() failed for ino #12
+[    6.556660] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[    6.556689] jffs2: iget() failed for ino #21
+[    6.558472] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[    6.558484] jffs2: iget() failed for ino #25
+[    6.565384] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    6.565400] jffs2: iget() failed for ino #12
+[    6.566951] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[    6.566963] jffs2: iget() failed for ino #9
+[    6.616350] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+[    6.616369] jffs2: iget() failed for ino #18
+[    6.617923] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+[    6.617936] jffs2: iget() failed for ino #17
+[    6.623027] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #28 with mode 0x2000 had more than one node
+[    6.623042] jffs2: iget() failed for ino #28
+[    6.624573] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[    6.624585] jffs2: iget() failed for ino #16
+[    6.627199] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[    6.627212] jffs2: iget() failed for ino #14
+[    6.628747] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[    6.628756] jffs2: Returned error for crccheck of ino #22. Expect badness...
+[    6.631384] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #26 with mode 0x2000 had more than one node
+[    6.631398] jffs2: iget() failed for ino #26
+[    6.633461] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+[    6.633473] jffs2: iget() failed for ino #13
+[    6.633533] jffs2: error: (718) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+[    6.633541] jffs2: Returned error for crccheck of ino #23. Expect badness...
+[    6.634516] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[    6.634526] jffs2: iget() failed for ino #9
+[    6.635297] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[    6.635308] jffs2: iget() failed for ino #10
+[    6.637586] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #24 with mode 0x2000 had more than one node
+[    6.637597] jffs2: iget() failed for ino #24
+[    6.638369] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+[    6.638380] jffs2: iget() failed for ino #23
+[    6.639151] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[    6.639162] jffs2: iget() failed for ino #22
+[    6.639934] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    6.639945] jffs2: iget() failed for ino #12
+[    6.642226] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #27 with mode 0x2000 had more than one node
+[    6.642237] jffs2: iget() failed for ino #27
+[    6.643007] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[    6.643018] jffs2: iget() failed for ino #10
+[    6.659613] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[    6.659634] jffs2: iget() failed for ino #15
+[    6.678751] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #32 with mode 0x2000 had more than one node
+[    6.678780] jffs2: iget() failed for ino #32
+[    6.680089] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #51 with mode 0x2000 had more than one node
+[    6.680103] jffs2: iget() failed for ino #51
+[    6.683894] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #41 with mode 0x2000 had more than one node
+[    6.683906] jffs2: iget() failed for ino #41
+[    6.685682] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+[    6.685693] jffs2: iget() failed for ino #63
+[    6.687469] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #46 with mode 0x2000 had more than one node
+[    6.687480] jffs2: iget() failed for ino #46
+[    6.689253] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #50 with mode 0x2000 had more than one node
+[    6.689265] jffs2: iget() failed for ino #50
+[    6.690794] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #35 with mode 0x2000 had more than one node
+[    6.690805] jffs2: iget() failed for ino #35
+[    6.695345] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #60 with mode 0x2000 had more than one node
+[    6.695357] jffs2: iget() failed for ino #60
+[    6.697639] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #38 with mode 0x2000 had more than one node
+[    6.697650] jffs2: iget() failed for ino #38
+[    6.699934] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #36 with mode 0x2000 had more than one node
+[    6.699947] jffs2: iget() failed for ino #36
+[    6.701476] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #33 with mode 0x2000 had more than one node
+[    6.701487] jffs2: iget() failed for ino #33
+[    6.703012] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #40 with mode 0x2000 had more than one node
+[    6.703023] jffs2: iget() failed for ino #40
+[    6.706808] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #44 with mode 0x2000 had more than one node
+[    6.706820] jffs2: iget() failed for ino #44
+[    6.708096] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #55 with mode 0x2000 had more than one node
+[    6.708107] jffs2: iget() failed for ino #55
+[    6.710135] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #39 with mode 0x2000 had more than one node
+[    6.710147] jffs2: iget() failed for ino #39
+[    6.711423] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #62 with mode 0x2000 had more than one node
+[    6.711434] jffs2: iget() failed for ino #62
+[    6.712961] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #52 with mode 0x2000 had more than one node
+[    6.712972] jffs2: iget() failed for ino #52
+[    6.715249] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #59 with mode 0x2000 had more than one node
+[    6.715260] jffs2: iget() failed for ino #59
+[    6.716787] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #53 with mode 0x2000 had more than one node
+[    6.716799] jffs2: iget() failed for ino #53
+[    6.718324] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #47 with mode 0x2000 had more than one node
+[    6.718335] jffs2: iget() failed for ino #47
+[    6.741966] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #57 with mode 0x2000 had more than one node
+[    6.741989] jffs2: iget() failed for ino #57
+[    6.746867] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+[    6.746882] jffs2: iget() failed for ino #61
+[    6.748411] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #34 with mode 0x2000 had more than one node
+[    6.748423] jffs2: iget() failed for ino #34
+[    6.749951] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #49 with mode 0x2000 had more than one node
+[    6.749963] jffs2: iget() failed for ino #49
+[    6.753243] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #37 with mode 0x2000 had more than one node
+[    6.753254] jffs2: iget() failed for ino #37
+[    6.754782] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #43 with mode 0x2000 had more than one node
+[    6.754793] jffs2: iget() failed for ino #43
+[    6.759861] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #45 with mode 0x2000 had more than one node
+[    6.759875] jffs2: iget() failed for ino #45
+[    6.763414] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #56 with mode 0x2000 had more than one node
+[    6.763426] jffs2: iget() failed for ino #56
+[    6.764956] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #58 with mode 0x2000 had more than one node
+[    6.764967] jffs2: iget() failed for ino #58
+[    6.766496] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #48 with mode 0x2000 had more than one node
+[    6.766506] jffs2: iget() failed for ino #48
+[    6.768033] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #54 with mode 0x2000 had more than one node
+[    6.768044] jffs2: iget() failed for ino #54
+[    7.080112] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    7.080142] jffs2: iget() failed for ino #12
+[    7.081874] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[    7.081895] jffs2: iget() failed for ino #21
+[    7.082939] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[    7.082951] jffs2: iget() failed for ino #25
+[    7.083734] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    7.083745] jffs2: iget() failed for ino #12
+[    7.084768] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[    7.084779] jffs2: iget() failed for ino #9
+[    7.085800] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+[    7.085811] jffs2: iget() failed for ino #18
+[    7.086833] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+[    7.086844] jffs2: iget() failed for ino #17
+Ca[    7.088368] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #28 with mode 0x2000 had more than one node
+n[    7.088379] jffs2: iget() failed for ino #28
+no[    7.089906] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+t[    7.089918] jffs2: iget() failed for ino #16
+ [    7.090942] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+p[    7.090953] jffs2: iget() failed for ino #14
+ar[    7.092218] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #26 with mode 0x2000 had more than one node
+se[    7.092228] jffs2: iget() failed for ino #26
+ c[    7.093501] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+on[    7.093512] jffs2: iget() failed for ino #13
+fig file '/etc/fw_env.config': No such file or directory
+Failed to find NVMEM device
+[    7.094534] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[    7.094544] jffs2: iget() failed for ino #9
+[    7.095313] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[    7.095324] jffs2: iget() failed for ino #10
+[    7.096343] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #24 with mode 0x2000 had more than one node
+[    7.096354] jffs2: iget() failed for ino #24
+[    7.097122] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+[    7.097132] jffs2: iget() failed for ino #23
+[    7.097902] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[    7.097912] jffs2: iget() failed for ino #22
+[    7.098681] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[    7.098692] jffs2: iget() failed for ino #12
+[    7.099715] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #27 with mode 0x2000 had more than one node
+[    7.099727] jffs2: iget() failed for ino #27
+[    7.100495] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[    7.100505] jffs2: iget() failed for ino #10
+[    7.101274] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[    7.101285] jffs2: iget() failed for ino #15
+[    7.101575] jffs2: warning: (714) jffs2_get_inode_nodes: Eep. No valid nodes for ino #5.
+[    7.101584] jffs2: warning: (714) jffs2_do_read_inode_internal: no data nodes found for ino #5
+[    7.101595] jffs2: iget() failed for ino #5
+Pr[    7.102923] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+es[    7.102945] jffs2: iget() failed for ino #12
+s[    7.104142] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+ t[    7.104159] jffs2: iget() failed for ino #21
+he[    7.105204] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+ [f] [    7.105216] jffs2: iget() failed for ino #25
+ke[    7.106763] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+y[    7.106774] jffs2: iget() failed for ino #12
+ [    7.108123] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+a[    7.108134] jffs2: iget() failed for ino #9
+nd[    7.109893] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+ h[    7.109905] jffs2: iget() failed for ino #18
+i[    7.110942] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+t [    7.110953] jffs2: iget() failed for ino #17
+[e[    7.112478] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #28 with mode 0x2000 had more than one node
+nt[    7.112490] jffs2: iget() failed for ino #28
+e[    7.114015] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+r[    7.114027] jffs2: iget() failed for ino #16
+][    7.115048] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+ t[    7.115058] jffs2: iget() failed for ino #14
+o [    7.116325] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #26 with mode 0x2000 had more than one node
+en[    7.116335] jffs2: iget() failed for ino #26
+t[    7.117607] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+e[    7.117618] jffs2: iget() failed for ino #13
+r[    7.118638] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+ f[    7.118649] jffs2: iget() failed for ino #9
+a[    7.119420] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+il[    7.119431] jffs2: iget() failed for ino #10
+sa[    7.120453] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #24 with mode 0x2000 had more than one node
+fe[    7.120464] jffs2: iget() failed for ino #24
+ m[    7.121234] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+o[    7.121244] jffs2: iget() failed for ino #23
+d[    7.122013] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+e[    7.122023] jffs2: iget() failed for ino #22
+
+P[    7.122828] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+re[    7.122839] jffs2: iget() failed for ino #12
+s[    7.123861] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #27 with mode 0x2000 had more than one node
+s [    7.123872] jffs2: iget() failed for ino #27
+th[    7.124640] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+e [    7.124650] jffs2: iget() failed for ino #10
+[[    7.125418] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+1][    7.125429] jffs2: iget() failed for ino #15
+,[    7.126621] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #32 with mode 0x2000 had more than one node
+ [[    7.126644] jffs2: iget() failed for ino #32
+2][    7.127419] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #51 with mode 0x2000 had more than one node
+,[    7.127430] jffs2: iget() failed for ino #51
+ [    7.128955] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #41 with mode 0x2000 had more than one node
+[3[    7.128966] jffs2: iget() failed for ino #41
+] [    7.129739] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+or[    7.129750] jffs2: iget() failed for ino #63
+ [    7.130519] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #46 with mode 0x2000 had more than one node
+[4[    7.130530] jffs2: iget() failed for ino #46
+][    7.131299] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #50 with mode 0x2000 had more than one node
+ k[    7.131309] jffs2: iget() failed for ino #50
+ey[    7.132078] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #35 with mode 0x2000 had more than one node
+ [    7.132089] jffs2: iget() failed for ino #35
+a[    7.133862] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #60 with mode 0x2000 had more than one node
+nd[    7.133873] jffs2: iget() failed for ino #60
+ h[    7.134894] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #38 with mode 0x2000 had more than one node
+it[    7.134905] jffs2: iget() failed for ino #38
+ [    7.135924] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #36 with mode 0x2000 had more than one node
+[[    7.135935] jffs2: iget() failed for ino #36
+en[    7.136705] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #33 with mode 0x2000 had more than one node
+t[    7.136716] jffs2: iget() failed for ino #33
+e[    7.137485] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #40 with mode 0x2000 had more than one node
+r][    7.137495] jffs2: iget() failed for ino #40
+ [    7.139305] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #44 with mode 0x2000 had more than one node
+to[    7.139317] jffs2: iget() failed for ino #44
+ [    7.140089] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #55 with mode 0x2000 had more than one node
+s[    7.140099] jffs2: iget() failed for ino #55
+e[    7.141123] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #39 with mode 0x2000 had more than one node
+le[    7.141134] jffs2: iget() failed for ino #39
+ct[    7.141904] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #62 with mode 0x2000 had more than one node
+ t[    7.141915] jffs2: iget() failed for ino #62
+h[    7.142684] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #52 with mode 0x2000 had more than one node
+e [    7.142695] jffs2: iget() failed for ino #52
+d[    7.143965] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #59 with mode 0x2000 had more than one node
+e[    7.143976] jffs2: iget() failed for ino #59
+b[    7.144746] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #53 with mode 0x2000 had more than one node
+u[    7.144756] jffs2: iget() failed for ino #53
+g[    7.145524] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #47 with mode 0x2000 had more than one node
+ l[    7.145534] jffs2: iget() failed for ino #47
+ev[    7.147059] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #57 with mode 0x2000 had more than one node
+el[    7.147070] jffs2: iget() failed for ino #57
+[    7.148593] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+
+[    7.148604] jffs2: iget() failed for ino #61
+[    7.149376] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #34 with mode 0x2000 had more than one node
+[    7.149387] jffs2: iget() failed for ino #34
+[    7.150157] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #49 with mode 0x2000 had more than one node
+[    7.150167] jffs2: iget() failed for ino #49
+[    7.151711] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #37 with mode 0x2000 had more than one node
+[    7.151722] jffs2: iget() failed for ino #37
+[    7.152494] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #43 with mode 0x2000 had more than one node
+[    7.152504] jffs2: iget() failed for ino #43
+[    7.154777] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #45 with mode 0x2000 had more than one node
+[    7.154789] jffs2: iget() failed for ino #45
+[    7.156312] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #56 with mode 0x2000 had more than one node
+[    7.156324] jffs2: iget() failed for ino #56
+[    7.157092] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #58 with mode 0x2000 had more than one node
+[    7.157103] jffs2: iget() failed for ino #58
+[    7.157872] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #48 with mode 0x2000 had more than one node
+[    7.157882] jffs2: iget() failed for ino #48
+[    7.158650] jffs2: error: (714) jffs2_do_read_inode_internal: Argh. Special inode #54 with mode 0x2000 had more than one node
+[    7.158660] jffs2: iget() failed for ino #54
+[    7.173849] jffs2: warning: (714) jffs2_get_inode_nodes: Eep. No valid nodes for ino #5.
+[    7.173866] jffs2: warning: (714) jffs2_do_read_inode_internal: no data nodes found for ino #5
+[    7.173875] jffs2: iget() failed for ino #5
+[    7.174262] mount_root: switching to jffs2 overlay
+[    7.174693] overlayfs: upper fs does not support tmpfile.
+[    7.174821] overlayfs: "xino" feature enabled using 2 upper inode bits.
+[    7.201021] hg5580a-preinit: root pivoted onto UBIFS overlay
+[    7.401535] mtdblock: MTD device 'factory' is NAND, please consider using UBI block devices instead.
+[    7.660517] airoha_eth 1fb50000.ethernet eth0: configuring for fixed/internal link mode
+[    7.660584] airoha_eth 1fb50000.ethernet eth0: Link is Up - 10Gbps/Full - flow control rx/tx
+[    7.663636] mt7530-mmio 1fb58000.switch lan1: configuring for phy/internal link mode
+[    7.664514] mt7530-mmio 1fb58000.switch lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+- generating board file -
+[   12.009614] platform 1fc7f000.phy: deferred probe pending: airoha-an7583-pcie-phy: Failed to get QP PCIe phy
+[   12.009629] platform fitblk: deferred probe pending: (reason unknown)
+[   18.648976] jffs2: compression type 0x06 not available
+[   18.648998] jffs2: Error: jffs2_decompress returned -5
+[   18.649009] jffs2: read_cache_folio() returned error: -5
+[   18.649017] jffs2: Error garbage collecting node at 004a8b18!
+[   18.659613] jffs2: compression type 0x06 not available
+[   18.659619] jffs2: Error: jffs2_decompress returned -5
+[   18.659623] jffs2: read_cache_folio() returned error: -5
+[   18.659627] jffs2: Error garbage collecting node at 004a8b18!
+[   18.662619] jffs2: compression type 0x06 not available
+[   18.662632] jffs2: Error: jffs2_decompress returned -5
+[   18.662637] jffs2: read_cache_folio() returned error: -5
+[   18.662642] jffs2: Error garbage collecting node at 004a8b18!
+[   18.666762] jffs2: compression type 0x06 not available
+[   18.666776] jffs2: Error: jffs2_decompress returned -5
+[   18.666782] jffs2: read_cache_folio() returned error: -5
+[   18.666786] jffs2: Error garbage collecting node at 004a8b18!
+[   18.670057] jffs2: compression type 0x06 not available
+[   18.670071] jffs2: Error: jffs2_decompress returned -5
+[   18.670076] jffs2: read_cache_folio() returned error: -5
+[   18.670080] jffs2: Error garbage collecting node at 004a8b18!
+[   18.679433] jffs2: compression type 0x06 not available
+[   18.679447] jffs2: Error: jffs2_decompress returned -5
+[   18.679453] jffs2: read_cache_folio() returned error: -5
+[   18.679458] jffs2: Error garbage collecting node at 004a8b18!
+[   18.682938] jffs2: compression type 0x06 not available
+[   18.682951] jffs2: Error: jffs2_decompress returned -5
+[   18.682956] jffs2: read_cache_folio() returned error: -5
+[   18.682960] jffs2: Error garbage collecting node at 004a8b18!
+[   18.686009] jffs2: compression type 0x06 not available
+[   18.686022] jffs2: Error: jffs2_decompress returned -5
+[   18.686027] jffs2: read_cache_folio() returned error: -5
+[   18.686031] jffs2: Error garbage collecting node at 004a8b18!
+[   18.689387] jffs2: compression type 0x06 not available
+[   18.689401] jffs2: Error: jffs2_decompress returned -5
+[   18.689406] jffs2: read_cache_folio() returned error: -5
+[   18.689411] jffs2: Error garbage collecting node at 004a8b18!
+[   18.692294] jffs2: compression type 0x06 not available
+[   18.692305] jffs2: Error: jffs2_decompress returned -5
+[   18.692311] jffs2: read_cache_folio() returned error: -5
+[   18.692315] jffs2: Error garbage collecting node at 004a8b18!
+[   18.696485] jffs2: compression type 0x06 not available
+[   18.696498] jffs2: Error: jffs2_decompress returned -5
+[   18.696503] jffs2: read_cache_folio() returned error: -5
+[   18.696508] jffs2: Error garbage collecting node at 004a8b18!
+[   18.699450] jffs2: compression type 0x06 not available
+[   18.699463] jffs2: Error: jffs2_decompress returned -5
+[   18.699468] jffs2: read_cache_folio() returned error: -5
+[   18.699473] jffs2: Error garbage collecting node at 004a8b18!
+[   18.704671] jffs2: compression type 0x06 not available
+[   18.704683] jffs2: Error: jffs2_decompress returned -5
+[   18.704687] jffs2: read_cache_folio() returned error: -5
+[   18.704692] jffs2: Error garbage collecting node at 004a8b18!
+[   18.707778] jffs2: compression type 0x06 not available
+[   18.707790] jffs2: Error: jffs2_decompress returned -5
+[   18.707795] jffs2: read_cache_folio() returned error: -5
+[   18.707800] jffs2: Error garbage collecting node at 004a8b18!
+[   18.711284] jffs2: compression type 0x06 not available
+[   18.711296] jffs2: Error: jffs2_decompress returned -5
+[   18.711301] jffs2: read_cache_folio() returned error: -5
+[   18.711306] jffs2: Error garbage collecting node at 004a8b18!
+[   18.715157] jffs2: compression type 0x06 not available
+[   18.715169] jffs2: Error: jffs2_decompress returned -5
+[   18.715174] jffs2: read_cache_folio() returned error: -5
+[   18.715179] jffs2: Error garbage collecting node at 004a8b18!
+[   18.717991] jffs2: compression type 0x06 not available
+[   18.718004] jffs2: Error: jffs2_decompress returned -5
+[   18.718008] jffs2: read_cache_folio() returned error: -5
+[   18.718013] jffs2: Error garbage collecting node at 004a8b18!
+[   18.727887] jffs2: compression type 0x06 not available
+[   18.727901] jffs2: Error: jffs2_decompress returned -5
+[   18.727907] jffs2: read_cache_folio() returned error: -5
+[   18.727912] jffs2: Error garbage collecting node at 004a8b18!
+[   18.731913] jffs2: compression type 0x06 not available
+[   18.731926] jffs2: Error: jffs2_decompress returned -5
+[   18.731931] jffs2: read_cache_folio() returned error: -5
+[   18.731935] jffs2: Error garbage collecting node at 004a8b18!
+[   18.743584] mt7530-mmio 1fb58000.switch lan1: Link is Down
+[   18.748455] procd: - early -
+[   18.748544] procd: - watchdog -
+[   19.302801] procd: - watchdog -
+[   19.303591] procd: - ubus -
+[   19.358267] procd: - init -
+Please press Enter to activate this conso[   19.363979] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+le[   19.364028] jffs2: iget() failed for ino #15
+.[   19.365110] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+
+[   19.365159] jffs2: iget() failed for ino #10
+[   19.366561] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #27 with mode 0x2000 had more than one node
+[   19.366606] jffs2: iget() failed for ino #27
+[   19.367606] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[   19.367631] jffs2: iget() failed for ino #22
+[   19.368616] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+[   19.368640] jffs2: iget() failed for ino #23
+[   19.369983] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #24 with mode 0x2000 had more than one node
+[   19.370001] jffs2: iget() failed for ino #24
+[   19.371348] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+[   19.371362] jffs2: iget() failed for ino #13
+[   19.372695] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #26 with mode 0x2000 had more than one node
+[   19.372708] jffs2: iget() failed for ino #26
+[   19.373781] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[   19.373794] jffs2: iget() failed for ino #14
+[   19.375398] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[   19.375412] jffs2: iget() failed for ino #16
+[   19.377016] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #28 with mode 0x2000 had more than one node
+[   19.377030] jffs2: iget() failed for ino #28
+[   19.378105] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+[   19.378118] jffs2: iget() failed for ino #17
+[   19.379195] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+[   19.379209] jffs2: iget() failed for ino #18
+[   19.380286] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[   19.380299] jffs2: iget() failed for ino #9
+[   19.381108] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[   19.381121] jffs2: iget() failed for ino #12
+[   19.381926] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[   19.381939] jffs2: iget() failed for ino #25
+[   19.382748] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[   19.382761] jffs2: iget() failed for ino #21
+[   19.383842] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[   19.383860] jffs2: iget() failed for ino #15
+[   19.383869] overlayfs: failed to look up (K85odhcpd) for ino (-5)
+[   19.384964] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[   19.384980] jffs2: iget() failed for ino #22
+[   19.384989] overlayfs: failed to look up (S19dnsmasq) for ino (-5)
+[   19.387106] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[   19.387129] jffs2: iget() failed for ino #16
+[   19.387138] overlayfs: failed to look up (S35odhcpd) for ino (-5)
+[   19.388667] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[   19.388690] jffs2: iget() failed for ino #14
+[   19.388699] overlayfs: failed to look up (S99omcproxy) for ino (-5)
+[   19.389954] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[   19.389975] jffs2: iget() failed for ino #21
+[   19.389983] overlayfs: failed to look up (S99easycwmpd) for ino (-5)
+[   19.390889] jffs2: error: (1) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[   19.390905] jffs2: iget() failed for ino #25
+[   19.390913] overlayfs: failed to look up (K10bird4) for ino (-5)
+[   19.424295] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[   19.424329] jffs2: iget() failed for ino #15
+[   19.425119] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #10 with mode 0x2000 had more than one node
+[   19.425130] jffs2: iget() failed for ino #10
+[   19.426153] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #27 with mode 0x2000 had more than one node
+[   19.426164] jffs2: iget() failed for ino #27
+[   19.426931] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[   19.426942] jffs2: iget() failed for ino #22
+[   19.427747] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #23 with mode 0x2000 had more than one node
+[   19.427758] jffs2: iget() failed for ino #23
+[   19.428776] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #24 with mode 0x2000 had more than one node
+[   19.428787] jffs2: iget() failed for ino #24
+[   19.430119] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #13 with mode 0x2000 had more than one node
+[   19.430130] jffs2: iget() failed for ino #13
+[   19.431394] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #26 with mode 0x2000 had more than one node
+[   19.431404] jffs2: iget() failed for ino #26
+[   19.432420] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[   19.432431] jffs2: iget() failed for ino #14
+[   19.433952] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[   19.433964] jffs2: iget() failed for ino #16
+[   19.435484] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #28 with mode 0x2000 had more than one node
+[   19.435496] jffs2: iget() failed for ino #28
+[   19.436514] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #17 with mode 0x2000 had more than one node
+[   19.436525] jffs2: iget() failed for ino #17
+[   19.437544] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #18 with mode 0x2000 had more than one node
+[   19.437555] jffs2: iget() failed for ino #18
+[   19.438571] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #9 with mode 0x2000 had more than one node
+[   19.438582] jffs2: iget() failed for ino #9
+[   19.439351] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #12 with mode 0x2000 had more than one node
+[   19.439361] jffs2: iget() failed for ino #12
+[   19.440125] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[   19.440136] jffs2: iget() failed for ino #25
+[   19.440901] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[   19.440911] jffs2: iget() failed for ino #21
+[   19.441786] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #15 with mode 0x2000 had more than one node
+[   19.441798] jffs2: iget() failed for ino #15
+[   19.441807] overlayfs: failed to look up (K85odhcpd) for ino (-5)
+[   19.442717] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[   19.442730] jffs2: iget() failed for ino #22
+[   19.442737] overlayfs: failed to look up (S19dnsmasq) for ino (-5)
+[   19.444403] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[   19.444416] jffs2: iget() failed for ino #16
+[   19.444423] overlayfs: failed to look up (S35odhcpd) for ino (-5)
+[   19.445519] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #14 with mode 0x2000 had more than one node
+[   19.445532] jffs2: iget() failed for ino #14
+[   19.445538] overlayfs: failed to look up (S99omcproxy) for ino (-5)
+[   19.446407] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #21 with mode 0x2000 had more than one node
+[   19.446418] jffs2: iget() failed for ino #21
+[   19.447216] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #25 with mode 0x2000 had more than one node
+[   19.447227] jffs2: iget() failed for ino #25
+[   19.448615] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #54 with mode 0x2000 had more than one node
+[   19.448640] jffs2: iget() failed for ino #54
+[   19.449414] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #48 with mode 0x2000 had more than one node
+[   19.449426] jffs2: iget() failed for ino #48
+[   19.450195] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #58 with mode 0x2000 had more than one node
+[   19.450205] jffs2: iget() failed for ino #58
+[   19.451728] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #56 with mode 0x2000 had more than one node
+[   19.451740] jffs2: iget() failed for ino #56
+[   19.454010] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #45 with mode 0x2000 had more than one node
+[   19.454022] jffs2: iget() failed for ino #45
+[   19.454788] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #43 with mode 0x2000 had more than one node
+[   19.454799] jffs2: iget() failed for ino #43
+[   19.456313] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #37 with mode 0x2000 had more than one node
+[   19.456324] jffs2: iget() failed for ino #37
+[   19.457090] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #49 with mode 0x2000 had more than one node
+[   19.457101] jffs2: iget() failed for ino #49
+[   19.457865] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #34 with mode 0x2000 had more than one node
+[   19.457876] jffs2: iget() failed for ino #34
+[   19.459412] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+[   19.459423] jffs2: iget() failed for ino #61
+[   19.460948] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #57 with mode 0x2000 had more than one node
+[   19.460959] jffs2: iget() failed for ino #57
+[   19.461725] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #47 with mode 0x2000 had more than one node
+[   19.461736] jffs2: iget() failed for ino #47
+[   19.462502] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #53 with mode 0x2000 had more than one node
+[   19.462513] jffs2: iget() failed for ino #53
+[   19.463778] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #59 with mode 0x2000 had more than one node
+[   19.463789] jffs2: iget() failed for ino #59
+[   19.464554] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #52 with mode 0x2000 had more than one node
+[   19.464564] jffs2: iget() failed for ino #52
+[   19.465329] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #62 with mode 0x2000 had more than one node
+[   19.465339] jffs2: iget() failed for ino #62
+[   19.466357] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #39 with mode 0x2000 had more than one node
+[   19.466367] jffs2: iget() failed for ino #39
+[   19.467133] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #55 with mode 0x2000 had more than one node
+[   19.467143] jffs2: iget() failed for ino #55
+[   19.468914] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #44 with mode 0x2000 had more than one node
+[   19.468926] jffs2: iget() failed for ino #44
+[   19.469694] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #40 with mode 0x2000 had more than one node
+[   19.469704] jffs2: iget() failed for ino #40
+[   19.470470] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #33 with mode 0x2000 had more than one node
+[   19.470480] jffs2: iget() failed for ino #33
+[   19.471527] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #36 with mode 0x2000 had more than one node
+[   19.471538] jffs2: iget() failed for ino #36
+[   19.472555] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #38 with mode 0x2000 had more than one node
+[   19.472566] jffs2: iget() failed for ino #38
+[   19.474338] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #60 with mode 0x2000 had more than one node
+[   19.474349] jffs2: iget() failed for ino #60
+[   19.475115] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #35 with mode 0x2000 had more than one node
+[   19.475125] jffs2: iget() failed for ino #35
+[   19.475891] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #50 with mode 0x2000 had more than one node
+[   19.475901] jffs2: iget() failed for ino #50
+[   19.476665] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #46 with mode 0x2000 had more than one node
+[   19.476676] jffs2: iget() failed for ino #46
+[   19.477440] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+[   19.477451] jffs2: iget() failed for ino #63
+[   19.478971] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #41 with mode 0x2000 had more than one node
+[   19.478983] jffs2: iget() failed for ino #41
+[   19.479750] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #51 with mode 0x2000 had more than one node
+[   19.479761] jffs2: iget() failed for ino #51
+[   19.480526] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #32 with mode 0x2000 had more than one node
+[   19.480536] jffs2: iget() failed for ino #32
+[   19.481379] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+[   19.481391] jffs2: iget() failed for ino #63
+[   19.482938] jffs2: error: (979) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+[   19.482950] jffs2: iget() failed for ino #61
+[   19.796794] kmodloader: loading kernel modules from /etc/modules.d/*
+[   19.868326] zram: Added device: zram0
+[   19.969545] tun: Universal TUN/TAP device driver, 1.6
+[   20.139361] GACT probability on
+[   20.169398] Mirror/redirect action on
+[   20.269397] urngd: v1.0.2 started.
+[   20.493314] u32 classifier
+[   20.493323]     input device check on
+[   20.493325]     Actions configured
+[   20.801039] sfp sfp: Host maximum power 3.0W
+[   20.824609] airoha-en7572 0-0050: BOB A0 profile is erased; every mode runs from the calibrated A2 profile
+[   20.824624] airoha-en7572 0-0050: BOB loaded from NVMEM: A0=empty A2=valid
+[   23.689859] jffs2: compression type 0x06 not available
+[   23.689882] jffs2: Error: jffs2_decompress returned -5
+[   23.689894] jffs2: read_cache_folio() returned error: -5
+[   23.689903] jffs2: Error garbage collecting node at 004a8b18!
+[   24.868962] airoha-en7572 0-0050: installed stock alarm/warning thresholds in the volatile runtime table
+[   25.011333] airoha-en7572 0-0050: MD32 started 100 ms after the image load on probe
+[   25.012733] airoha-en7572 0-0050: MD32 initialized, chip=0x1388 rev=0x04e2 fw=0x2a los=0x00, burst TX disabled
+[   25.022361] airoha-en7572 0-0050: state[probe] fw=0x2a mcu_idle=0xff los=0x00 txdis=0x00001918 sys=0x00000000 alarm=0x0000 warn=0x0000 rssi=0x4c16 temp=0x248b vcc=0x81c4 bias=0x0000 txp=0x0001 rxp=0x0001 prepared=0 gate=0
+[   25.089509] airoha-xpon 1fb64000.ethernet: PON LED triggers registered: pon0-registration, pon0-los, pon0-online
+[   25.090046] airoha-xpon 1fb64000.ethernet: OMCI raw-PDU interface omci0 registered; carrier remains off until O5
+[   25.090449] airoha-xpon 1fb64000.ethernet: OAM raw-PDU interface oam0 registered; carrier remains off until an LLID is active
+[   25.127850] airoha-xpon 1fb64000.ethernet: PON resources bound to pon0; mode=xgpon, MAC irq=43, PHY irq=44
+[   25.144140] PPP generic driver version 2.4.2
+[   25.145866] NET: Registered PF_PPPOX protocol family
+[   25.158452] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[   25.158463] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[   25.179315] kmodloader: done loading kernel modules from /etc/modules.d/*
+[   25.197722] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #54 with mode 0x2000 had more than one node
+[   25.197757] jffs2: iget() failed for ino #54
+[   25.198715] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #48 with mode 0x2000 had more than one node
+[   25.198749] jffs2: iget() failed for ino #48
+[   25.202144] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #58 with mode 0x2000 had more than one node
+[   25.202179] jffs2: iget() failed for ino #58
+[   25.205921] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #56 with mode 0x2000 had more than one node
+[   25.205955] jffs2: iget() failed for ino #56
+[   25.210662] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #45 with mode 0x2000 had more than one node
+[   25.210700] jffs2: iget() failed for ino #45
+[   25.212515] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #43 with mode 0x2000 had more than one node
+[   25.212548] jffs2: iget() failed for ino #43
+[   25.216615] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #37 with mode 0x2000 had more than one node
+[   25.216654] jffs2: iget() failed for ino #37
+[   25.217651] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #49 with mode 0x2000 had more than one node
+[   25.217689] jffs2: iget() failed for ino #49
+[   25.219544] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #34 with mode 0x2000 had more than one node
+[   25.219575] jffs2: iget() failed for ino #34
+[   25.221120] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+[   25.221132] jffs2: iget() failed for ino #61
+[   25.222655] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #57 with mode 0x2000 had more than one node
+[   25.222667] jffs2: iget() failed for ino #57
+[   25.223435] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #47 with mode 0x2000 had more than one node
+[   25.223445] jffs2: iget() failed for ino #47
+[   25.224212] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #53 with mode 0x2000 had more than one node
+[   25.224222] jffs2: iget() failed for ino #53
+[   25.225488] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #59 with mode 0x2000 had more than one node
+[   25.225498] jffs2: iget() failed for ino #59
+[   25.226263] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #52 with mode 0x2000 had more than one node
+[   25.226273] jffs2: iget() failed for ino #52
+[   25.227038] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #62 with mode 0x2000 had more than one node
+[   25.227048] jffs2: iget() failed for ino #62
+[   25.228064] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #39 with mode 0x2000 had more than one node
+[   25.228075] jffs2: iget() failed for ino #39
+[   25.228840] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #55 with mode 0x2000 had more than one node
+[   25.228850] jffs2: iget() failed for ino #55
+[   25.230712] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #44 with mode 0x2000 had more than one node
+[   25.230739] jffs2: iget() failed for ino #44
+[   25.231531] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #40 with mode 0x2000 had more than one node
+[   25.231543] jffs2: iget() failed for ino #40
+[   25.232310] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #33 with mode 0x2000 had more than one node
+[   25.232320] jffs2: iget() failed for ino #33
+[   25.233338] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #36 with mode 0x2000 had more than one node
+[   25.233349] jffs2: iget() failed for ino #36
+[   25.234366] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #38 with mode 0x2000 had more than one node
+[   25.234376] jffs2: iget() failed for ino #38
+[   25.236146] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #60 with mode 0x2000 had more than one node
+[   25.236157] jffs2: iget() failed for ino #60
+[   25.236923] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #35 with mode 0x2000 had more than one node
+[   25.236934] jffs2: iget() failed for ino #35
+[   25.237699] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #50 with mode 0x2000 had more than one node
+[   25.237709] jffs2: iget() failed for ino #50
+[   25.238474] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #46 with mode 0x2000 had more than one node
+[   25.238485] jffs2: iget() failed for ino #46
+[   25.239264] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+[   25.239278] jffs2: iget() failed for ino #63
+[   25.240806] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #41 with mode 0x2000 had more than one node
+[   25.240818] jffs2: iget() failed for ino #41
+[   25.241585] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #51 with mode 0x2000 had more than one node
+[   25.241595] jffs2: iget() failed for ino #51
+[   25.242360] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #32 with mode 0x2000 had more than one node
+[   25.242370] jffs2: iget() failed for ino #32
+[   25.243217] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #63 with mode 0x2000 had more than one node
+[   25.243228] jffs2: iget() failed for ino #63
+[   25.243236] ovl_cache_update: 4 callbacks suppressed
+[   25.243240] overlayfs: failed to look up (00_uhttpd_ubus) for ino (-5)
+[   25.244785] jffs2: error: (1220) jffs2_do_read_inode_internal: Argh. Special inode #61 with mode 0x2000 had more than one node
+[   25.244796] jffs2: iget() failed for ino #61
+[   25.244802] overlayfs: failed to look up (10-fstab) for ino (-5)
+[   26.001857] zram0: detected capacity change from 0 to 440320
+[   26.022261] Adding 220156k swap on /dev/zram0.  Priority:100 extents:1 across:220156k SSDsc
+[   32.716794] jffs2: compression type 0x06 not available
+[   32.716812] jffs2: Error: jffs2_decompress returned -5
+[   32.716817] jffs2: read_cache_folio() returned error: -5
+[   32.716823] jffs2: Error garbage collecting node at 004a8b18!
+[   32.735744] jffs2: compression type 0x06 not available
+[   32.735756] jffs2: Error: jffs2_decompress returned -5
+[   32.735761] jffs2: read_cache_folio() returned error: -5
+[   32.735766] jffs2: Error garbage collecting node at 004a8b18!
+[   32.874539] jffs2: compression type 0x06 not available
+[   32.874556] jffs2: Error: jffs2_decompress returned -5
+[   32.874564] jffs2: read_cache_folio() returned error: -5
+[   32.874569] jffs2: Error garbage collecting node at 004a8b18!
+[   32.962352] airoha_eth 1fb50000.ethernet eth0: Link is Down
+[   32.973004] airoha_eth 1fb50000.ethernet eth0: configuring for fixed/internal link mode
+[   32.973096] airoha_eth 1fb50000.ethernet eth0: Link is Up - 10Gbps/Full - flow control rx/tx
+[   32.980829] mt7530-mmio 1fb58000.switch lan1: configuring for phy/internal link mode
+[   32.994332] mt7530-mmio 1fb58000.switch lan1: Link is Up - 1Gbps/Full - flow control rx/tx
+[   32.994395] br-lan: port 1(lan1) entered blocking state
+[   32.994404] br-lan: port 1(lan1) entered disabled state
+[   32.994440] mt7530-mmio 1fb58000.switch lan1: entered allmulticast mode
+[   32.994448] airoha_eth 1fb50000.ethernet eth0: entered allmulticast mode
+[   32.994700] mt7530-mmio 1fb58000.switch lan1: entered promiscuous mode
+[   32.997863] br-lan: port 1(lan1) entered blocking state
+[   33.011692] airoha_eth 1fb50000.ethernet: eth1: wrong mac addr, MSBs must be ce:a1:15
+[   33.011711] airoha_eth 1fb50000.ethernet: FE hw forwarding won't work properly
+[   33.011835] airoha_eth 1fb50000.ethernet eth1: configuring for inband/usxgmii link mode
+[   33.043818] br-lan: port 2(eth1) entered blocking state
+[   33.051073] br-lan: port 2(eth1) entered disabled state
+[   33.051122] airoha_eth 1fb50000.ethernet eth1: entered allmulticast mode
+[   33.057320] airoha_eth 1fb50000.ethernet eth1: entered promiscuous mode
+[   33.173783] airoha-en7572 0-0050: state[prepared] fw=0x2a mcu_idle=0xff los=0x01 txdis=0x00001918 sys=0x00000000 alarm=0x0000 warn=0x0000 rssi=0x4c1a temp=0x27c2 vcc=0x81ad bias=0x0000 txp=0x0001 rxp=0x0001 prepared=1 gate=0
+[   33.318518] br-lan: port 1(lan1) entered blocking state
+[   33.319798] br-lan: port 1(lan1) entered disabled state
+[   33.320810] br-lan: port 1(lan1) entered blocking state
+[   33.511370] br-lan: port 1(lan1) entered blocking state
+[   33.573372] jffs2: error: (2781) jffs2_do_read_inode_internal: Argh. Special inode #22 with mode 0x2000 had more than one node
+[   33.573410] jffs2: iget() failed for ino #22
+[   33.708084] jffs2: error: (2855) jffs2_do_read_inode_internal: Argh. Special inode #16 with mode 0x2000 had more than one node
+[   33.708123] jffs2: iget() failed for ino #16
+[   33.769442] airoha-pcs 1fa08000.pcs: PON line configured: mode=1, WAN_SEL=9, full SerDes analog init
+[   33.771974] airoha-xpon 1fb64000.ethernet: XG-PON RX started, irq=43, ONU-ID=1023 (invalid), burst TX remains disabled
+[   33.772649] airoha-xpon 1fb64000.ethernet: PON RX stopping: optical signal absent, PHY events=0x00000000
+[   35.933353] br-lan: port 1(lan1) entered learning state
+[   35.933837] br-lan: port 1(lan1) entered forwarding state
+[   40.329833] jffs2: compression type 0x06 not available
+[   40.329856] jffs2: Error: jffs2_decompress returned -5
+[   40.329867] jffs2: read_cache_folio() returned error: -5
+[   40.329876] jffs2: Error garbage collecting node at 004a8b18!
+[   68.996373] airoha-en7572 0-0050: state[prepared] fw=0x2a mcu_idle=0xff los=0x01 txdis=0x00001918 sys=0x00000000 alarm=0x0000 warn=0x0000 rssi=0x4c18 temp=0x2802 vcc=0x81aa bias=0x0000 txp=0x0001 rxp=0x0001 prepared=1 gate=0
+[   69.031977] airoha-xpon 1fb64000.ethernet: XG-PON RX started, irq=43, ONU-ID=1023 (invalid), burst TX remains disabled
+[   69.032691] airoha-xpon 1fb64000.ethernet: PON RX stopping: optical signal absent, PHY events=0x00000000

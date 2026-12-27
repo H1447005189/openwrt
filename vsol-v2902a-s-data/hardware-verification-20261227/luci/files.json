@@ -1,0 +1,236 @@
+{
+ "/etc/os-release": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/banner": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/mtd": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   0,
+   {
+    "data": "dev:    size   erasesize  name\nmtd0: 00080000 00020000 \"bootloader\"\nmtd1: 02000000 00020000 \"tclinux\"\nmtd2: 02000000 00020000 \"tclinux_slave\"\nmtd3: 02800000 00020000 \"rootfs_data\"\nmtd4: 00100000 00020000 \"factory\"\nmtd5: 00380000 00020000 \"art\"\n"
+   }
+  ]
+ },
+ "/proc/cpuinfo": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/meminfo": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/uptime": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/loadavg": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/interrupts": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/net/dev": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/net/route": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/proc/cmdline": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/firmware/devicetree/base/model": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/firmware/devicetree/base/compatible": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/pon0/operstate": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/pon0/address": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/br-lan/operstate": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/br-lan/address": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/eth0/operstate": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/eth0/address": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/lan1/operstate": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/lan1/address": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/lan1/speed": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/class/net/lan1/carrier": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/bus/nvmem/devices/mtd5/uevent": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/sys/bus/nvmem/devices/mtd5/cells/calibration@260000,0": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/network": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/system": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/firewall": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/dhcp": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/airoha-pon-debug": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/cpufreq": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/iptv": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ },
+ "/etc/config/dropbear": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+   6
+  ]
+ }
+}

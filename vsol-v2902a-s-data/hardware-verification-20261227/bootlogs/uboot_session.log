@@ -1,0 +1,159 @@
+
+OpenWrt login: boardinfo[635]: Receive stop signal: 15
+[  196.692370] reboot: Restarting system
+INFO:    PSCI Power Domain Map:
+INFO:      Domain Node : Level 2, parent_node 4294967295, State ON (0x0)
+INFO:      Domain Node : Level 1, parent_node 0, State ON (0x0)
+INFO:      CPU Node : MPID 0x0, parent_node 1, State ON (0x0)
+INFO:      CPU Node : MPID 0x1, parent_node 1, State ON (0x0)
+INFO:    EcoNet System Reset
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL2: Built : 09:01:35, Oct 24 2021
+NOTICE:  
+Current in BL21
+NOTICE:  LZMA: Image address............... 0x1e843c24
+NOTICE:  LZMA: Properties address.......... 0x1e843c24
+NOTICE:  LZMA: Uncompressed size address... 0x1e843c29
+NOTICE:  LZMA: Compressed data address..... 0x1e843c31
+NOTICE:  LZMA: Destination address......... 0x8004000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0xc865
+NOTICE:  LZMA: Uncompresed ................ 0x18279
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+Secure key does not exist
+HWCONF is 1f
+NOTICE:  ASIC Mode by register
+enable r2c_rd_bypass_wt
+NOTICE:  ASIC Mode by register
+NOTICE:  ASIC Mode by register
+NOTICE:  ASIC Mode by register
+
+AN7583DRAMC V0.6
+SW reboot DRAM init.
+RBUS out of order setting.
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL2: Built : 09:01:35, Oct 24 2021
+NOTICE:  
+Current in BL22
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL2: Built : 09:01:35, Oct 24 2021
+NOTICE:  
+Current in BL21
+NOTICE:  LZMA: Image address............... 0x1e85048e
+NOTICE:  LZMA: Properties address.......... 0x1e85048e
+NOTICE:  LZMA: Uncompressed size address... 0x1e850493
+NOTICE:  LZMA: Compressed data address..... 0x1e85049b
+NOTICE:  LZMA: Destination address......... 0x81000000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0xd4d7
+NOTICE:  LZMA: Uncompresed ................ 0x162fd
+NOTICE:  LZMA: Image address............... 0x1e85d96a
+NOTICE:  LZMA: Properties address.......... 0x1e85d96a
+NOTICE:  LZMA: Uncompressed size address... 0x1e85d96f
+NOTICE:  LZMA: Compressed data address..... 0x1e85d977
+NOTICE:  LZMA: Destination address......... 0x81100000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0x420
+NOTICE:  LZMA: Uncompresed ................ 0x55f4
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+Secure key does not exist
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL2: Built : 09:01:35, Oct 24 2021
+NOTICE:  
+Current in BL23
+NOTICE:  2-5-1
+NOTICE:  4-2
+NOTICE:  FW UN-ENCRYPTION
+NOTICE:  LZMA: Image address............... 0x81880000
+NOTICE:  LZMA: Properties address.......... 0x81880000
+NOTICE:  LZMA: Uncompressed size address... 0x81880005
+NOTICE:  LZMA: Compressed data address..... 0x8188000d
+NOTICE:  LZMA: Destination address......... 0x1f001000
+NOTICE:  LZMA: Uncompresed size............ 0x580000
+NOTICE:  LZMA: Compresed size.............. 0xbb17
+NOTICE:  LZMA: Uncompresed ................ 0x1e300
+NOTICE:  BL2: Booting BL31
+
+U-Boot TPL 2023.04-g72347dea9 (Oct 19 2026 - 02:31:03 +0000)
+hwtrap_cfg = f
+BOOT_DEVICE_SPI has chose
+Trying to boot from SPI
+boot from slave
+parse_slave_info_from_flash: invalid slave offset because of wrong magic(0xffffffff)
+## Checking hash(es) for Image atf ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image tee ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image aeon_fw ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image uboot ... sha1,rsa4096:dev+ OK
+## Checking hash(es) for Image fdt-100 ... sha1,rsa4096:dev+ OK
+L2C_type:256K_L2C
+L1D cache size: 32 KB (with set/asso/line==128/4/64)
+L1I cache size: 32 KB (with set/asso/line==256/2/64)
+L2U cache size: 256 KB (with set/asso/line==256/16/64)
+NOTICE:  BL31: v2.10.0	(release):V7_3_283_1455_verify_20241230_v041-dirty
+NOTICE:  BL31: Built : 09:01:35, Oct 24 2021
+NOTICE:  2-2-6
+NOTICE:  SECURE_INVAILD
+INFO:    Disabling authentication of images dynamically
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    Maximum SPI INTID supported: 287
+INFO:    BL31: Initializing runtime services
+INFO:     next pc = 0x8a800000 
+INFO:    BL31: Initializing BL32
+INFO:     next pc = 0x8a800000 
+I/TC: 
+I/TC: OP-TEE version: Unknown_3.21 (gcc version 9.1.0 (Buildroot 2019.08.1)) #1 Sun Oct 24 09:01:35 UTC 2021 aarch64
+I/TC: WARNING: This OP-TEE configuration might be insecure!
+I/TC: WARNING: Please check https://optee.readthedocs.io/en/latest/architecture/porting_guidelines.html
+I/TC: Primary CPU initializing
+I/TC: Primary CPU switching to normal world boot
+INFO:     next pc = 0x81e00000 
+INFO:    BL31: Preparing for EL3 exit to normal world
+INFO:    Entry point address = 0x81e00000
+INFO:    SPSR = 0x3c9
+
+
+U-Boot 2023.04-g6f232e2b1 (May 27 2026 - 10:11:00 +0000)
+
+CPU:   Airoha AN7583
+DRAM:  512 MiB
+AN7583ST
+Core:  18 devices, 15 uclasses, devicetree: separate
+MMC:   mmc@1fa0e000: 0
+Loading Environment from MMC... *** Warning - No block device, using default environment
+
+Loading Environment from SNANDFlash...  spi_base is set : 000000001fa10000
+ nfi_base is set : 000000001fa11000
+spi_nand_probe: mfr_id=0xef, dev_id=0xae 0x21
+Set ECC threshold = 0x30
+Using Flash ECC.
+Detected SPI NAND Flash :  _SPI_NAND_DEVICE_ID_W25N01KV, Flash Size=0x8000000
+bmt pool size: 81 
+BMT & BBT Init Success 
+OK
+initr_gpt: mmc dev 0 NOT available
+initr_gpio: value of gpio 35 is 0
+initr_gpio: value of gpio 35 is 1
+In:    serial
+Out:   serial
+Err:   serial
+rfb_id1=0
+rfb_id2=00
+rfb_cfg=000,310,005,005,002,aaa,bbb
+serdes_pon=000
+serdes_ethernet=310
+serdes_wifi1=005
+serdes_wifi2=005
+serdes_usb1=002
+Net:   eth0: eth@1fb59000
+Hit any key to stop autoboot:  5 ecnt_eth_check_serdes_pon 0
+Serdes2 XFI MODE Init, ETH VER = AN7583_ETH.0.09.16
+QP HSGMII VER = AN7583_ETH.0.3.240613
+Could not get PHY for eth@1fb59000: addr 15
+
+UserName: admin
+Password: *********
+
+V2902A-S> 

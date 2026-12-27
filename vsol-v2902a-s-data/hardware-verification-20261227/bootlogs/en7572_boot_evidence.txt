@@ -1,0 +1,12 @@
+[   19.034722] IC detect: 757x
+[   19.147319]  EN7572 RESET 
+[   19.154966] Load /etc/lddla/bob.conf to flash_bob[]
+[   22.098226] MD32 PM load data done! 
+[   22.839567] MD32 DM load data done! 
+[   22.939577] MD32 BOB load data done! 
+[   22.975270] * PHY_VERSION:  X.25        Date: 20241212 *
+[   22.987023] AN7583_SERDES
+[   23.002906] XGPON mode
+[   23.010480] [an7583_func_init:876] EN7583 XGPON mode
+[   23.114343] XGPON mode
+[   23.121835] [an7583_func_init:876] EN7583 XGPON mode

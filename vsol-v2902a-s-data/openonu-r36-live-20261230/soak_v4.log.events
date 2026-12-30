@@ -1,0 +1,613 @@
+TRIGGER=['NOTICE:  BL2:']
+sg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     393181931  291254      0      15       0  287101 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        177241    2585      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        137227    1690      0      21       0     187 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      12462470   12189      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        115818    1138      0       1       0     163 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11682780   11043      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=6411018e ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=6411018f ib2=0003e660 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+425.67 795.79
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+onu_state":"O5"
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+service_ready":true}
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+rx_power_dbm":-14.9894
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+tx_power_dbm":5.4088
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+upstream_tx_armed":true}}
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     423711104  313798      0      15       0  309435 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        182063    2655      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        140321    1733      0      21       0     187 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      12484929   12425      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        123263    1211      0       1       0     163 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11699320   11252      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=641101a8 ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=641101aa ib2=0003e660 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+452.41 847.60
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+onu_state":"O5"
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+service_ready":true}
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+rx_power_dbm":-15.0169
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+tx_power_dbm":5.2955
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+upstream_tx_armed":true}}
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     454265014  336375      0      15       0  331757 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        190788    2772      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        147481    1825      0      21       0     187 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      12548601   12707      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        125508    1233      0       1       0     163 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11710175   11402      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=641101c3 ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=641101c5 ib2=0003e660 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+479.10 899.13
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+onu_state":"O5"
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+service_ready":true}
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+rx_power_dbm":-15.0031
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+tx_power_dbm":5.3395
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+upstream_tx_armed":true}}
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     484838933  358983      0      15       0  354092 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        201550    2916      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        156666    1944      0      21       0     190 
+
+    TX:  bytes packets errors droppet carrier collsns           
+
+      12614895   13010      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        131488    1291      0       1       0     163 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11724600   11585      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=641101df ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=641101df ib2=0003e660 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+505.82 950.85
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+onu_state":"O5"
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+service_ready":true}
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+rx_power_dbm":-15.0031
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+tx_power_dbm":5.4013
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+upstream_tx_armed":true}}
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as x�k��has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     515398704  381588      0      15       0  376415 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        221633    3169      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        177561    2198      0      21       0     219 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      12682789   13317      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        138061    1357      0       1       0     172 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11738638   11765      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=641101fa ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=641101fa ib2=0003e660 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+532.55 1002.51
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     546974711  404901      0      15       0  398737 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        283839    3940      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        237085    2931      0      21       0     219 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      13769596   14346      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        166293    1642      0       1       0     191 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11772005   12133      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=64110215 ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=64110215 ib2=0003e660 packets=0 bytes=0
+
+01be8 BND     L2B eth=d4:c1:c8:8c:96:a0->00:f1:fc:93:13:1e etype=0000 data=007f1800 vlan=47,0 ib1=64110215 ib2=0003e660 packets=0 bytes=0
+
+01f94 BND     L2B eth=00:f1:fc:93:13:1e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=64110215 ib2=0003e241 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# cat /proc/uptime
+
+559.25 1054.12
+
+root@OpenONU:~# ponctl status --json | grep -o "onu_state[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "service_ready[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "rx_power_dbm[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "tx_power_dbm[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpected word (expecting ")")
+
+root@OpenONU:~# ponctl status --json | grep -o "upstream_tx_armed[^,]*"
+
+/usr/sbin/ponctl: line 1: syntax error: unexpec|ed word (expecting ")")
+
+root@OpenONU:~# dmesg | grep -c Deactivate_ONU-ID
+
+0
+
+root@OpenONU:~# dmesg | grep -c "entered O5"
+
+3
+
+root@OpenONU:~# dmesg | grep -ci "oops\|panic"
+
+0
+
+root@OpenONU:~# dmesg | grep -ci "Rebooting as procd has crashed"
+
+0
+
+root@OpenONU:~# ip -s link show pon0 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+     580393301  429445      0      15       0  421067 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+        377559    5210      0       0       0       0 
+
+root@OpenONU:~# ip -s link show eth1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        329141    4175      0      21       0     219 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      16687070   16586      0       0       0       0 
+
+root@OpenONU:~# ip -s link show lan1 | tail -n 4
+
+    RX:  bytes packets errors dropped  missed   mcast           
+
+        171593    1691      0       1       0     191 
+
+    TX:  bytes packets errors dropped carrier collsns           
+
+      11786451   12318      0       4       0       0 
+
+root@OpenONU:~# bridge fdb show | grep -c offload
+
+14
+
+root@OpenONU:~# bridge mdb show | grep -c offload
+
+8
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind | head -n 40
+
+01534 BND     L2B eth=00:52:51:5a:39:7e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=6411022f ib2=0003e241 packets=0 bytes=0
+
+019c4 BND     L2B eth=d4:c1:c8:8c:96:a0->00:52:51:5a:39:7e etype=0000 data=007f1800 vlan=47,0 ib1=6411022f ib2=0003e660 packets=0 bytes=0
+
+01be8 BND     L2B eth=d4:c1:c8:8c:96:a0->00:f1:fc:93:13:1e etype=0000 data=007f1800 vlan=47,0 ib1=6411022e ib2=0003e660 packets=0 bytes=0
+
+01f94 BND     L2B eth=00:f1:fc:93:13:1e->d4:c1:c8:8c:96:a0 etype=040e data=007f0800 vlan=47,0 ib1=6411022e ib2=0003e241 packets=0 bytes=0
+
+root@OpenONU:~# cat /sys/kernel/debug/ppe/bind_rate
+
+ppe0: l2b=30 l3=30
+
+root@OpenONU:~# [  573.679414] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000004
+
+[  573.687092] SMP: stopping secondary CPUs
+
+[  573.691033] Kernel Offset: disabled
+
+[  573.694523] CPU features: 0x0,00000000,00000000,00200002,0800800b
+
+[  573.700626] Memory Limit: none
+
+[  573.703686] Rebooting in 3 seconds..
+
+INFO:    PSCI Power Domain Map:
+
+INFO:      Domain Node : Level 2, parent_node 4294967295, State ON (0x0)
+
+INFO:      Domain Node : Level 1, parent_node 0, State ON (0x0)
+
+INFO:      CPU Node : MPID 0x0, parent_node 1, State ON (0x0)
+
+INFO:      CPU Node : MPID 0x1, parent_node 1, State ON (0x0)
+
+NOTICE:  BL2: v2.10.0	(release):V7_3_283_1455_verify_20241230_v0
+=== EVENT END ===

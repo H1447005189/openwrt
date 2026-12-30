@@ -1,0 +1,112 @@
+00b460: str        x0, [sp, #0x18]
+00b464: str        wzr, [sp, #0x2c]
+00b468: adrp       x0, #0xb000 ; sym493+0x0
+00b46c: add        x0, x0, #0 ; sym493+0x0
+00b470: ldr        x0, [x0]
+00b474: add        x0, x0, #0x2e, lsl #12
+00b478: ldrh       w0, [x0, #0x146e]
+00b47c: and        w0, w0, #0x10
+00b480: cmp        w0, #0
+00b484: b.eq       #0xb4f4
+00b488: str        wzr, [sp, #0x28]
+00b48c: adrp       x0, #0xb000 ; sym1154+0x0
+00b490: add        x0, x0, #0 ; sym1154+0x0
+00b494: ldr        x0, [x0]
+00b498: mov        x1, x0
+00b49c: adrp       x0, #0xb000 ; '\n[%lu]PLOAM: Receive key control ploam message:'
+00b4a0: add        x0, x0, #0 ; '\n[%lu]PLOAM: Receive key control ploam message:'
+00b4a4: bl         #0xb4a4 ; sym1136+0x0
+00b4a8: str        wzr, [sp, #0x28]
+00b4ac: b          #0xb4dc
+00b4b0: ldr        x0, [sp, #0x18]
+00b4b4: ldr        w1, [sp, #0x28]
+00b4b8: ldr        w0, [x0, x1, lsl #2]
+00b4bc: bl         #0x7c80
+00b4c0: mov        w1, w0
+00b4c4: adrp       x0, #0xb000 ; ' %.8X'
+00b4c8: add        x0, x0, #0 ; ' %.8X'
+00b4cc: bl         #0xb4cc ; sym1136+0x0
+00b4d0: ldr        w0, [sp, #0x28]
+00b4d4: add        w0, w0, #1
+00b4d8: str        w0, [sp, #0x28]
+00b4dc: ldr        w0, [sp, #0x28]
+00b4e0: cmp        w0, #0xc
+00b4e4: b.ls       #0xb4b0
+00b4e8: adrp       x0, #0xb000 ; '\n'
+00b4ec: add        x0, x0, #0 ; '\n'
+00b4f0: bl         #0xb4f0 ; sym1136+0x0
+00b4f4: ldr        x0, [sp, #0x18]
+00b4f8: ldrb       w0, [x0]
+00b4fc: lsl        w0, w0, #8
+00b500: ldr        x1, [sp, #0x18]
+00b504: ldrb       w1, [x1, #1]
+00b508: orr        w0, w0, w1
+00b50c: str        w0, [sp, #0x2c]
+00b510: adrp       x0, #0xb000 ; sym802+0x0
+00b514: add        x0, x0, #0 ; sym802+0x0
+00b518: ldr        x0, [x0]
+00b51c: ldr        w0, [x0, #0x38c]
+00b520: ldr        w1, [sp, #0x2c]
+00b524: cmp        w1, w0
+00b528: b.eq       #0xb594
+00b52c: ldr        w0, [sp, #0x2c]
+00b530: cmp        w0, #0x3ff
+00b534: b.eq       #0xb594
+00b538: ldr        w0, [sp, #0x2c]
+00b53c: cmp        w0, #0x3fe
+00b540: b.eq       #0xb594
+00b544: adrp       x0, #0xb000 ; sym493+0x0
+00b548: add        x0, x0, #0 ; sym493+0x0
+00b54c: ldr        x0, [x0]
+00b550: add        x0, x0, #0x2e, lsl #12
+00b554: ldrh       w0, [x0, #0x146e]
+00b558: mov        w1, w0
+00b55c: mov        w0, #0x11
+00b560: and        w0, w1, w0
+00b564: cmp        w0, #0
+00b568: b.eq       #0xb58c
+00b56c: adrp       x0, #0xb000 ; sym1154+0x0
+00b570: add        x0, x0, #0 ; sym1154+0x0
+00b574: ldr        x0, [x0]
+00b578: ldr        w2, [sp, #0x2c]
+00b57c: mov        x1, x0
+00b580: adrp       x0, #0xb000 ; '[%lu]The dest. address(%.4x) of PLOAM message is incorrect.\n'
+00b584: add        x0, x0, #0 ; '[%lu]The dest. address(%.4x) of PLOAM message is incorrect.\n'
+00b588: bl         #0xb588 ; sym1136+0x0
+00b58c: mov        w0, #-1
+00b590: b          #0xb6ec
+00b594: adrp       x0, #0xb000 ; sym802+0x0
+00b598: add        x0, x0, #0 ; sym802+0x0
+00b59c: ldr        x0, [x0]
+00b5a0: ldr        w0, [x0]
+00b5a4: cmp        w0, #5
+00b5a8: b.eq       #0xb5d8
+00b5ac: adrp       x0, #0xb000 ; sym802+0x0
+00b5b0: add        x0, x0, #0 ; sym802+0x0
+00b5b4: ldr        x0, [x0]
+00b5b8: ldr        w0, [x0]
+00b5bc: cmp        w0, #9
+00b5c0: b.ne       #0xb69c
+00b5c4: adrp       x0, #0xb000 ; sym761+0x0
+00b5c8: add        x0, x0, #0 ; sym761+0x0
+00b5cc: ldr        w0, [x0]
+00b5d0: cmp        w0, #0
+00b5d4: b.eq       #0xb69c
+00b5d8: ldr        x0, [sp, #0x18]
+00b5dc: ldrb       w0, [x0, #7]
+00b5e0: cmp        w0, #0
+00b5e4: b.ne       #0xb62c
+00b5e8: adrp       x0, #0xb000 ; sym493+0x0
+00b5ec: add        x0, x0, #0 ; sym493+0x0
+00b5f0: ldr        x0, [x0]
+00b5f4: add        x0, x0, #0x2e, lsl #12
+00b5f8: ldrh       w0, [x0, #0x146e]
+00b5fc: and        w0, w0, #0x10
+00b600: cmp        w0, #0
+00b604: b.eq       #0xb624
+00b608: adrp       x0, #0xb000 ; sym1154+0x0
+00b60c: add        x0, x0, #0 ; sym1154+0x0
+00b610: ldr        x0, [x0]
+00b614: mov        x1, x0
+00b618: adrp       x0, #0xb000 ; '[%lu]PLOAM: 256 bytes data encryption key is not support\n'
+00b61c: add        x0, x0, #0 ; '[%lu]PLOAM: 256 bytes data encryption key is not support\n'

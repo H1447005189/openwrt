@@ -1,0 +1,64 @@
+{
+  "fdt_size": 27845,
+  "image_size": 84140040,
+  "image_mib": 80.242,
+  "kernel_range": [
+    "0x84a00000",
+    "0x89a3e007"
+  ],
+  "fdt_range": [
+    "0x8f800000",
+    "0x8f806cc4"
+  ],
+  "fdt_overlaps_image_bytes": 0,
+  "uboot_reloc": "0x9fd3f000",
+  "reserved_memory": [
+    {
+      "node": "atf@80000000",
+      "start": "0x80000000",
+      "end": "0x801fffff",
+      "size_mib": 2.0,
+      "overlap_with_kernel_image_bytes": 0,
+      "overlap_mib": 0.0
+    },
+    {
+      "node": "npu-binary@84000000",
+      "start": "0x84000000",
+      "end": "0x849fffff",
+      "size_mib": 10.0,
+      "overlap_with_kernel_image_bytes": 0,
+      "overlap_mib": 0.0
+    },
+    {
+      "node": "qdma0-buf@87000000",
+      "start": "0x87000000",
+      "end": "0x88ffffff",
+      "size_mib": 32.0,
+      "overlap_with_kernel_image_bytes": 33554432,
+      "overlap_mib": 32.0
+    },
+    {
+      "node": "qdma1-buf@89000000",
+      "start": "0x89000000",
+      "end": "0x89ffffff",
+      "size_mib": 16.0,
+      "overlap_with_kernel_image_bytes": 10739720,
+      "overlap_mib": 10.242
+    }
+  ],
+  "uimage_overlaps": [
+    "qdma0-buf@87000000",
+    "qdma1-buf@89000000"
+  ],
+  "max_image_size_avoiding_overlap": {
+    "bytes": 39845888,
+    "mib": 38.0,
+    "first_reserved_after_kernel_start": "0x87000000"
+  },
+  "free_window_after_image": {
+    "start": "0x89a3f000",
+    "end": "0x9fd3efff",
+    "size_mib": 355.0
+  },
+  "memreserve": []
+}

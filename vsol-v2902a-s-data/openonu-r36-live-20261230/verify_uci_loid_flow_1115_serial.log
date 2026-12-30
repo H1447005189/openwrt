@@ -1,0 +1,176 @@
+echo ===ONLINE===; date; cat /proc/uptime; uname -a; cat /etc/op
+enwrt_release | head -n 4
+===ONLINE===
+Thu Jan  1 07:16:17 GMT 1970
+26177.17 51566.31
+Linux OpenONU 7.4.0 #0 SMP PREEMPT Tue Dec 29 13:22:12 2026 aarch64 GNU/Linux
+DISTRIB_ID='OpenONU'
+DISTRIB_RELEASE='SNAPSHOT'
+DISTRIB_REVISION='r0-c71cff1'
+DISTRIB_TARGET='airoha/an7583'
+root@OpenONU:~# echo ===RAMBOUND===; mount | grep -E "on / | /etc| /overlay|jffs
+2|mtdblock|tmpfs" ; echo ---MTD---; cat /proc/mtd; echo ---UCI_PENDING---; ls -l
+a /tmp/.uci/pon 2>/dev/null || echo none
+===RAMBOUND===
+tmpfs on / type tmpfs (rw,relatime)
+tmpfs on /tmp type tmpfs (rw,nosuid,nodev,noatime)
+tmpfs on /tmp/.ujail type tmpfs (ro,nosuid,nodev,noexec,relatime,size=4k,mode=000)
+tmpfs on /dev type tmpfs (rw,nosuid,noexec,noatime,size=512k,mode=755)
+/dev/mtdblock3 on /mnt/mtdblock3 type jffs2 (rw,relatime)
+---MTD---
+dev:    size   erasesize  name
+mtd0: 00080000 00020000 "bootloader"
+mtd1: 02000000 00020000 "tclinux"
+mtd2: 02000000 00020000 "tclinux_slave"
+mtd3: 02800000 00020000 "rootfs_data"
+mtd4: 00100000 00020000 "factory"
+mtd5: 00380000 00020000 "art"
+---UCI_PENDING---
+none
+root@OpenONU:~# echo ===INIT===; grep -n "procd_add_reload_trigger\|bounce_line_
+device\|reload_service" /etc/init.d/airoha-pond
+===INIT===
+37:bounce_line_device() {
+59:		bounce_line_device "$device"
+107:	procd_add_reload_trigger pon
+116:reload_service() {
+root@OpenONU:~# echo ===PRE===; uci show pon.line0_omci; grep -n "loid" /etc/con
+fig/pon; pondctl status --line line0; ponctl status --json; cat /sys/kernel/debu
+g/airoha-xpon-pon0/frontend; echo -n "deact="; dmesg | grep -c "Deactivate_ONU-I
+D"; ip -s link show pon0 | head -n 4
+===PRE===
+pon.line0_omci=omci
+pon.line0_omci.line='line0'
+pon.line0_omci.device='omci0'
+pon.line0_omci.omcc_version='0xb0'
+pon.line0_omci.disable_enhanced_security='0'
+pon.line0_omci.loid='REDACTED_OPERATOR_LOID'
+pon.line0_omci.loid_padding='trailing'
+pon.line0_omci.loid_password='123456789'
+29:	option loid 'REDACTED_OPERATOR_LOID'
+32:	option loid_padding 'trailing'
+33:	option loid_password '123456789'
+54:	option loid ''
+57:	option loid_padding 'leading'
+58:	option loid_password ''
+{"protocol_version":1,"interface":"omci0","channel_available":true,"loid_configured":true,"authentication_status":1,"authentication_meaning":"accepted","olt_vendor_id":"ZTEG","olt_equipment_id":"","olt_version":"","rx_messages":316,"tx_messages":316,"parse_errors":0,"tcont_count":1,"gem_port_count":2,"gem_iwtp_count":2,"vlan_rule_count":1,"vlan_ids":[],"multicast_vlan_ids":[3800],"igmp_upstream_vlan_ids":[],"igmp_upstream_tag_controls":[],"enhanced_security":true,"broadcast_key_indexes":[],"data_path_candidate_count":2,"data_path_all_vlans":true,"backend_state":"applied","active_alloc_id":1042,"active_gem_id":1038,"backend_error":null,"event_sequence":636,"last_transaction":{"tci":47059,"action":18,"class_id":263,"entity_id":1,"attribute_mask":1792,"result":0}}
+{"schema_version":1,"counters":{"full_reinitializations":0,"ploamd_rx":"14302","ploamu_tx":"20382331","recoveries":0,"rx_start_count":5,"sync_losses":0,"upstream_bursts_tx":"20380847","xgem_rx":"179498","xgem_tx":"14847","xgtc_rx":"209464519"},"datapath":{"data_path_configured":true,"service_ready":true},"frontend":{"calibration":"ready","error":0,"rx_power_dbm":-15.0031,"temperature_celsius":42.8906,"tx_bias_ma":12.0140,"tx_gate_enabled":true,"tx_power_dbm":5.3974,"voltage_volts":3.3125},"line":{"active_mode":"xgpon","configured_mode":"xgpon","last_start_error":0,"lifecycle":"operational","mode_pending":false,"optical_signal":true,"pcs_profile":"xgpon","pcs_profile_valid":true,"phy_ready":true,"rx_active":true,"xgtc_sync":"in-sync"},"registration":{"mpcp_state":"not-applicable","onu_id":153,"onu_id_valid":true,"onu_state":"O5","registration_id_configured":false,"serial_configured":true,"upstream_tx_armed":true}}
+error: 0
+calibration: ready
+tx_gate_enabled: 1
+tx_path_ready: 1
+temperature_8472: 0x2ae4
+voltage_8472: 0x8165
+tx_bias_8472: 0x1777
+tx_power_8472: 0x875d
+rx_power_8472: 0x013c
+deact=0
+3: pon0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 72:af:b1:c1:9a:e6 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     202314370  177807      3       3       0  146755 
+root@OpenONU:~# echo ===APPLY===; uci set pon.line0_omci.loid='REDACTED_OPERATOR_LOID
+48'; uci set pon.line0_omci.loid_password='123456789'; uci commit pon; uci show 
+pon.line0_omci; grep -n "loid" /etc/config/pon; echo ---UCI_PENDING_AFTER_COMMIT
+---; ls -la /tmp/.uci/pon 2>/dev/null || echo none; echo ---RELOAD---; /etc/init
+.d/airoha-pond reload; cat /proc/uptime
+===APPLY===
+pon.line0_omci=omci
+pon.line0_omci.line='line0'
+pon.line0_omci.device='omci0'
+pon.line0_omci.omcc_version='0xb0'
+pon.line0_omci.disable_enhanced_security='0'
+pon.line0_omci.loid='REDACTED_OPERATOR_LOID'
+pon.line0_omci.loid_padding='trailing'
+pon.line0_omci.loid_password='123456789'
+29:	option loid 'REDACTED_OPERATOR_LOID'
+32:	option loid_padding 'trailing'
+33:	option loid_password '123456789'
+54:	option loid ''
+57:	option loid_padding 'leading'
+58:	option loid_password ''
+---UCI_PENDING_AFTER_COMMIT---
+none
+---RELOAD---
+re-registering line 'line0' on pon0
+26254.78 51717.47
+root@OpenONU:~# echo ===T0===; cat /proc/uptime; pondctl status --line line0; po
+nctl status --json; echo -n "deact="; dmesg | grep -c "Deactivate_ONU-ID"; echo 
+-n "o5="; dmesg | grep -c "entered O5"; cat /sys/bus/platform/devices/1fb64000.e
+thernet/data_path; grep -E "rx_power_dbm|tx_power_dbm|tx_gate_enabled" /sys/kern
+el/debug/airoha-xpon-pon0/frontend; ip -s link show pon0 | head -n 4; dmesg | ta
+il -n 6
+===T0===
+26307.61 51815.84
+{"protocol_version":1,"interface":"omci0","channel_available":true,"loid_configured":true,"authentication_status":1,"authentication_meaning":"accepted","olt_vendor_id":"ZTEG","olt_equipment_id":"","olt_version":"","rx_messages":296,"tx_messages":296,"parse_errors":0,"tcont_count":1,"gem_port_count":2,"gem_iwtp_count":2,"vlan_rule_count":1,"vlan_ids":[],"multicast_vlan_ids":[3800],"igmp_upstream_vlan_ids":[],"igmp_upstream_tag_controls":[],"enhanced_security":true,"broadcast_key_indexes":[],"data_path_candidate_count":2,"data_path_all_vlans":true,"backend_state":"applied","active_alloc_id":1042,"active_gem_id":1038,"backend_error":null,"event_sequence":596,"last_transaction":{"tci":14540,"action":9,"class_id":11,"entity_id":4,"attribute_mask":17920,"result":0}}
+{"schema_version":1,"counters":{"full_reinitializations":0,"ploamd_rx":"14311","ploamu_tx":"20525152","recoveries":0,"rx_start_count":6,"sync_losses":0,"upstream_bursts_tx":"20523667","xgem_rx":"180002","xgem_tx":"15492","xgtc_rx":"210088670"},"datapath":{"data_path_configured":true,"service_ready":true},"frontend":{"calibration":"ready","error":0,"rx_power_dbm":-15.0031,"temperature_celsius":42.8906,"tx_bias_ma":11.9900,"tx_gate_enabled":true,"tx_power_dbm":5.3441,"voltage_volts":3.3120},"line":{"active_mode":"xgpon","configured_mode":"xgpon","last_start_error":0,"lifecycle":"operational","mode_pending":false,"optical_signal":true,"pcs_profile":"xgpon","pcs_profile_valid":true,"phy_ready":true,"rx_active":true,"xgtc_sync":"in-sync"},"registration":{"mpcp_state":"not-applicable","onu_id":153,"onu_id_valid":true,"onu_state":"O5","registration_id_configured":false,"serial_configured":true,"upstream_tx_armed":true}}
+deact=0
+o5=33
+configured=1 count=2 pending=0 path=1042:1038:65535:ff:0 path=65535:4095:3800:ff:1
+tx_gate_enabled: 1
+3: pon0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 72:af:b1:c1:9a:e6 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     202342750  178312      3       4       0  146757 
+[26265.796302] br-lan: left allmulticast mode
+[26266.347192] airoha_eth 1fb50000.ethernet pon0: entered allmulticast mode
+[26266.347317] br-lan: entered allmulticast mode
+[26266.347495] br-lan: left allmulticast mode
+[26266.347610] br-lan: entered allmulticast mode
+[26268.493451] airoha-en7572 0-0050: state[tx+8.0s] fw=0x2a mcu_idle=0xff los=0x00 txdis=0x00001818 sys=0x00000001 alarm=0x0000 warn=0x0000 rssi=0x5733 temp=0x2acf vcc=0x8177 bias=0x1777 txp=0x86ae rxp=0x013c prepared=1 gate=1
+root@OpenONU:~# echo ===T1===; cat /proc/uptime; pondctl status --line line0; po
+nctl status --json; echo -n "deact="; dmesg | grep -c "Deactivate_ONU-ID"; echo 
+-n "o5="; dmesg | grep -c "entered O5"; cat /sys/bus/platform/devices/1fb64000.e
+thernet/data_path; grep -E "rx_power_dbm|tx_power_dbm|tx_gate_enabled" /sys/kern
+el/debug/airoha-xpon-pon0/frontend; ip -s link show pon0 | head -n 4; dmesg | ta
+il -n 6
+===T1===
+26362.71 51924.75
+{"protocol_version":1,"interface":"omci0","channel_available":true,"loid_configured":true,"authentication_status":1,"authentication_meaning":"accepted","olt_vendor_id":"ZTEG","olt_equipment_id":"","olt_version":"","rx_messages":296,"tx_messages":296,"parse_errors":0,"tcont_count":1,"gem_port_count":2,"gem_iwtp_count":2,"vlan_rule_count":1,"vlan_ids":[],"multicast_vlan_ids":[3800],"igmp_upstream_vlan_ids":[],"igmp_upstream_tag_controls":[],"enhanced_security":true,"broadcast_key_indexes":[],"data_path_candidate_count":2,"data_path_all_vlans":true,"backend_state":"applied","active_alloc_id":1042,"active_gem_id":1038,"backend_error":null,"event_sequence":596,"last_transaction":{"tci":14540,"action":9,"class_id":11,"entity_id":4,"attribute_mask":17920,"result":0}}
+{"schema_version":1,"counters":{"full_reinitializations":0,"ploamd_rx":"14311","ploamu_tx":"20635580","recoveries":0,"rx_start_count":6,"sync_losses":0,"upstream_bursts_tx":"20634096","xgem_rx":"180200","xgem_tx":"15510","xgtc_rx":"210530408"},"datapath":{"data_path_configured":true,"service_ready":true},"frontend":{"calibration":"ready","error":0,"rx_power_dbm":-15.0031,"temperature_celsius":42.8906,"tx_bias_ma":11.9420,"tx_gate_enabled":true,"tx_power_dbm":5.4532,"voltage_volts":3.3137},"line":{"active_mode":"xgpon","configured_mode":"xgpon","last_start_error":0,"lifecycle":"operational","mode_pending":false,"optical_signal":true,"pcs_profile":"xgpon","pcs_profile_valid":true,"phy_ready":true,"rx_active":true,"xgtc_sync":"in-sync"},"registration":{"mpcp_state":"not-applicable","onu_id":153,"onu_id_valid":true,"onu_state":"O5","registration_id_configured":false,"serial_configured":true,"upstream_tx_armed":true}}
+deact=0
+o5=33
+configured=1 count=2 pending=0 path=1042:1038:65535:ff:0 path=65535:4095:3800:ff:1
+tx_gate_enabled: 1
+3: pon0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 72:af:b1:c1:9a:e6 brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+     202355886  178509      3       4       0  146757 
+[26265.796302] br-lan: left allmulticast mode
+[26266.347192] airoha_eth 1fb50000.ethernet pon0: entered allmulticast mode
+[26266.347317] br-lan: entered allmulticast mode
+[26266.347495] br-lan: left allmulticast mode
+[26266.347610] br-lan: entered allmulticast mode
+[26268.493451] airoha-en7572 0-0050: state[tx+8.0s] fw=0x2a mcu_idle=0xff los=0x00 txdis=0x00001818 sys=0x00000001 alarm=0x0000 warn=0x0000 rssi=0x5733 temp=0x2acf vcc=0x8177 bias=0x1777 txp=0x86ae rxp=0x013c prepared=1 gate=1
+root@OpenONU:~# pondctl events --line line0 | tail -n 30
+{"sequence":567,"timestamp_ms":26264380,"kind":"rx","message":"tci=0x6028 action=0x08 class=268 entity=1038 mask=0x0040"}
+{"sequence":568,"timestamp_ms":26264384,"kind":"tx","message":"tci=0x6028 action=0x08 class=268 entity=1038 result=0x00 retransmission=false"}
+{"sequence":569,"timestamp_ms":26264388,"kind":"rx","message":"tci=0x38c2 action=0x09 class=247 entity=0 mask=0x2000"}
+{"sequence":570,"timestamp_ms":26264390,"kind":"tx","message":"tci=0x38c2 action=0x09 class=247 entity=0 result=0x00 retransmission=false"}
+{"sequence":571,"timestamp_ms":26264390,"kind":"rx","message":"tci=0x38c3 action=0x0b class=2 entity=0 mask=0x0000"}
+{"sequence":572,"timestamp_ms":26264399,"kind":"tx","message":"tci=0x38c3 action=0x0b class=2 entity=0 result=none retransmission=false"}
+{"sequence":573,"timestamp_ms":26264399,"kind":"rx","message":"tci=0x38c4 action=0x09 class=7 entity=0 mask=0xf000"}
+{"sequence":574,"timestamp_ms":26264400,"kind":"tx","message":"tci=0x38c4 action=0x09 class=7 entity=0 result=0x00 retransmission=false"}
+{"sequence":575,"timestamp_ms":26264400,"kind":"rx","message":"tci=0x38c5 action=0x09 class=7 entity=1 mask=0xf000"}
+{"sequence":576,"timestamp_ms":26264402,"kind":"tx","message":"tci=0x38c5 action=0x09 class=7 entity=1 result=0x00 retransmission=false"}
+{"sequence":577,"timestamp_ms":26264960,"kind":"rx","message":"tci=0x6b2e action=0x08 class=65530 entity=0 mask=0x1000"}
+{"sequence":578,"timestamp_ms":26264960,"kind":"authentication","message":"status=1 meaning=accepted"}
+{"sequence":579,"timestamp_ms":26264961,"kind":"tx","message":"tci=0x6b2e action=0x08 class=65530 entity=0 result=0x00 retransmission=false"}
+{"sequence":580,"timestamp_ms":26268960,"kind":"rx","message":"tci=0x6b2e action=0x08 class=65530 entity=0 mask=0x1000"}
+{"sequence":581,"timestamp_ms":26268960,"kind":"authentication","message":"status=1 meaning=accepted"}
+{"sequence":582,"timestamp_ms":26268960,"kind":"tx","message":"tci=0x6b2e action=0x08 class=65530 entity=0 result=0x00 retransmission=true"}
+{"sequence":583,"timestamp_ms":26285161,"kind":"rx","message":"tci=0x38c6 action=0x09 class=263 entity=1 mask=0x004c"}
+{"sequence":584,"timestamp_ms":26285171,"kind":"tx","message":"tci=0x38c6 action=0x09 class=263 entity=1 result=0x00 retransmission=false"}
+{"sequence":585,"timestamp_ms":26288162,"kind":"rx","message":"tci=0xb8c7 action=0x12 class=263 entity=1 mask=0x0700"}
+{"sequence":586,"timestamp_ms":26288168,"kind":"tx","message":"tci=0xb8c7 action=0x12 class=263 entity=1 result=0x00 retransmission=false"}
+{"sequence":587,"timestamp_ms":26294162,"kind":"rx","message":"tci=0xb8c8 action=0x12 class=247 entity=1 mask=0x0700"}
+{"sequence":588,"timestamp_ms":26294164,"kind":"tx","message":"tci=0xb8c8 action=0x12 class=247 entity=1 result=0x02 retransmission=false"}
+{"sequence":589,"timestamp_ms":26297162,"kind":"rx","message":"tci=0x38c9 action=0x09 class=11 entity=1 mask=0x4600"}
+{"sequence":590,"timestamp_ms":26297164,"kind":"tx","message":"tci=0x38c9 action=0x09 class=11 entity=1 result=0x00 retransmission=false"}
+{"sequence":591,"timestamp_ms":26300163,"kind":"rx","message":"tci=0x38ca action=0x09 class=11 entity=2 mask=0x4600"}
+{"sequence":592,"timestamp_ms":26300164,"kind":"tx","message":"tci=0x38ca action=0x09 class=11 entity=2 result=0x00 retransmission=false"}
+{"sequence":593,"timestamp_ms":26303162,"kind":"rx","message":"tci=0x38cb action=0x09 class=11 entity=3 mask=0x4600"}
+{"sequence":594,"timestamp_ms":26303164,"kind":"tx","message":"tci=0x38cb action=0x09 class=11 entity=3 result=0x00 retransmission=false"}
+{"sequence":595,"timestamp_ms":26306171,"kind":"rx","message":"tci=0x38cc action=0x09 class=11 entity=4 mask=0x4600"}
+{"sequence":596,"timestamp_ms":26306172,"kind":"tx","message":"tci=0x38cc action=0x09 class=11 entity=4 result=0x00 retransmission=false"}
+root@OpenONU:~# 

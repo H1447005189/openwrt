@@ -1,0 +1,178 @@
+{
+ "title": "VSOL V2902A-S / OpenONU v20261230-r36 full RAM-only working dataset",
+ "generated": "2026-12-30T17:18+08",
+ "device": "VSOL V2902A-S XG (AN7583ST + EN7572 BoB, 512 MiB DDR, 128 MiB W25N01KV SPI-NAND)",
+ "firmware": "OpenONU/OpenONU v20261230-r36 (commit dbf7b9b, Linux 7.4 Final, native PON)",
+ "safety": "RAM-only: TFTP booti from stock U-Boot with volatile setenv; no NAND writes, no saveenv, no sysupgrade; power-cycle restores stock V1.4 O5.",
+ "redaction": "Operator LOID, PPPoE credentials and personal API tokens are redacted; hardware/register/timing/traffic data are unmodified.",
+ "files": [
+  {
+   "name": "verify_uci_loid_flow_1115.py",
+   "source": "tools/verify_uci_loid_flow_1115.py",
+   "sha256": "fc494b85df35c3604cc98f8bb4ca7a0d223404e70d3971705f8b086af418f2b1",
+   "bytes": 3492
+  },
+  {
+   "name": "verify_uci_loid_flow_1115.json",
+   "source": "tools/verify_uci_loid_flow_1115.json",
+   "sha256": "63ed5a2fbca170148f603e9aff00d6abdd2c6c2baad9c85589b0d90316a9ddbf",
+   "bytes": 16962
+  },
+  {
+   "name": "verify_uci_loid_flow_1115_serial.log",
+   "source": "tools/verify_uci_loid_flow_1115_serial.log",
+   "sha256": "af96793af97c939f5508fe5ffd8e85d61377e0c724fe9ea50b302c53d73f6801",
+   "bytes": 15433
+  },
+  {
+   "name": "uboot_finish_precheck_and_boot_r36_1144.py",
+   "source": "tools/uboot_finish_precheck_and_boot_r36_1144.py",
+   "sha256": "38a22cc06c3ec36a02cede17e3cbf0c761b31aeced6afc6e0c25795278ad3f30",
+   "bytes": 4599
+  },
+  {
+   "name": "uboot_finish_precheck_and_boot_r36_1144.json",
+   "source": "tools/uboot_finish_precheck_and_boot_r36_1144.json",
+   "sha256": "1e1c455daa0351727b45d4697e0e606acba3d894749784661eaed9325d08bef6",
+   "bytes": 5022
+  },
+  {
+   "name": "verify_sfu_with_sn_r36_1210.py",
+   "source": "tools/verify_sfu_with_sn_r36_1210.py",
+   "sha256": "4a803ad6dff07591e3c50f9f1eba5965f2a6a1a371a44f5cceaeb26415869182",
+   "bytes": 2679
+  },
+  {
+   "name": "verify_sfu_with_sn_r36_1210.json",
+   "source": "tools/verify_sfu_with_sn_r36_1210.json",
+   "sha256": "a53bc8347962ae25fc0426331e12118606334d8bd3eb102df83ca19011f316ab",
+   "bytes": 18213
+  },
+  {
+   "name": "check_sfu_live_1235.py",
+   "source": "tools/check_sfu_live_1235.py",
+   "sha256": "c6f6d1f9bda563d672a01a81ae567f1bdbf9b8c5ae7857872efc8ab10ff3a2bb",
+   "bytes": 1892
+  },
+  {
+   "name": "check_sfu_live_1235.json",
+   "source": "tools/check_sfu_live_1235.json",
+   "sha256": "3d8e0ccb29f3999b547996f9f83560b7438f79a5ea69189e1f4186b4a21e0fca",
+   "bytes": 6509
+  },
+  {
+   "name": "detailed_traffic_snapshot_1258.json",
+   "source": "tools/detailed_traffic_snapshot_1258.json",
+   "sha256": "abaa72b9306568d260588e3a8852e040e2bba84112dbdfc0aa400b53435bf628",
+   "bytes": 8947
+  },
+  {
+   "name": "round2_boot_sfu_audit_1545.py",
+   "source": "tools/round2_boot_sfu_audit_1545.py",
+   "sha256": "89d3c8af6e7636e4f586f4f4491ba251d0cb119e5fc3c39c95ec6c3ebb6d3506",
+   "bytes": 9014
+  },
+  {
+   "name": "round2_boot_sfu_audit_1545.json",
+   "source": "tools/round2_boot_sfu_audit_1545.json",
+   "sha256": "0fb7df579c69b23e2508fe8e992bef5e0f9b02f7065b60993cab3cf0a714d279",
+   "bytes": 53170
+  },
+  {
+   "name": "offline_deep_research_1558.json",
+   "source": "tools/offline_deep_research_1558.json",
+   "sha256": "7c7e0ce7619a51c3586f4558208eb52c0b38683747b3622db3d9f13602a91aeb",
+   "bytes": 3990
+  },
+  {
+   "name": "fdt_layout_1641.py",
+   "source": "tools/fdt_layout_1641.py",
+   "sha256": "99fcf4d0f9063273d5fa761ff9c51ceeb07c290f0d0e795ca63f8193ae174a85",
+   "bytes": 4539
+  },
+  {
+   "name": "fdt_layout_1641.json",
+   "source": "tools/fdt_layout_1641.json",
+   "sha256": "e980160644c1c487041f3a8255ba5a181377ebb52968413c511bd9a22204251a",
+   "bytes": 1494
+  },
+  {
+   "name": "round3_full_1617.py",
+   "source": "tools/round3_full_1617.py",
+   "sha256": "8eb719d7cf10cba7c0d5d3e1b2942ed6065eb318ddf90c1e36b9c5204b976c8a",
+   "bytes": 7728
+  },
+  {
+   "name": "round3_full_1617.json",
+   "source": "tools/round3_full_1617.json",
+   "sha256": "4cb3eb2a920be2a6064e22b4921607d252321a73d739317adb16d28b9d809d50",
+   "bytes": 26060
+  },
+  {
+   "name": "soak_v4.py",
+   "source": "tools/soak_v4.py",
+   "sha256": "02862edc38b936a409783ef8e636af06a29eae3003b9f6bc6a8b2604ef807bf6",
+   "bytes": 7716
+  },
+  {
+   "name": "soak_v4.log.crash",
+   "source": "tools/soak_v4.log.crash",
+   "sha256": "dd09f9df70221c02c997b6fae995b4f61bda0284cd5218175744e747f87099c3",
+   "bytes": 16664
+  },
+  {
+   "name": "soak_v4.log.events",
+   "source": "tools/soak_v4.log.events",
+   "sha256": "57a001359841b7906a58bfd92fa86a01fc03b56ed2e0530fd63cb2d1dba1ad72",
+   "bytes": 16664
+  },
+  {
+   "name": "round4_b_offloadoff_1636.py",
+   "source": "tools/round4_b_offloadoff_1636.py",
+   "sha256": "477900a541d7626c610280acdca3884b19b88d5388a84d006ebedc34037c5cda",
+   "bytes": 8072
+  },
+  {
+   "name": "round4_b_offloadoff_1636.json",
+   "source": "tools/round4_b_offloadoff_1636.json",
+   "sha256": "bacc7ad7c3e16e868fd9faf2cfcc5a987e526f224e1d0b000cfea9a4f8ab51b3",
+   "bytes": 26037
+  },
+  {
+   "name": "soak_v4_b.py",
+   "source": "tools/soak_v4_b.py",
+   "sha256": "8759500aa0be9cc16f79f938cb34357c52714f56e9e06f41fa91a94362fb534d",
+   "bytes": 7912
+  },
+  {
+   "name": "soak_b.log",
+   "source": "tools/soak_b.log",
+   "sha256": "49fe176b93d6703df0eb14c0284f8a56f10c20bfd520b80663a5880b2ea890fe",
+   "bytes": 2050
+  },
+  {
+   "name": "resource_probe.py",
+   "source": "tools/resource_probe.py",
+   "sha256": "6cbf7abf34859aa7e983c05de35d44e699adea72df21a04c4c051484d56d152f",
+   "bytes": 2065
+  },
+  {
+   "name": "offline_stock_keycontrol_disasm.txt",
+   "source": "tools/offline_stock_keycontrol_disasm.txt",
+   "sha256": "e8bb809be95a13a1eaa60c1fa8908c9fc6304f4bc856291849864f719587e3aa",
+   "bytes": 4240
+  },
+  {
+   "name": "RECOVERY-RUNBOOK-DRAFT.md",
+   "source": "uboot-research/RECOVERY-RUNBOOK-DRAFT.md",
+   "sha256": "01dde15c4174cc727c0a65a05f3005e275ecc993aa8989d6b47099510eac432d",
+   "bytes": 6695
+  },
+  {
+   "name": "VSOL-V2902A-S-TX暗态排查完整报告.md",
+   "source": "VSOL-V2902A-S-TX暗态排查完整报告.md",
+   "sha256": "4c4abcd81f4ee938bc708d25ee747a4f1e9c77a5ede121428f140d5fdac2ebad",
+   "bytes": 255039
+  }
+ ]
+}

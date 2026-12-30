@@ -1,0 +1,18 @@
+[2026-12-30 16:38:38] start passive soak v4 (full-field reboot detection) interval=25s duration=10800s
+[2026-12-30 16:38:45] sample#1 up=87.89 146.43 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 16:41:26] sample#7 up=253.96 468.43 state=O5 rx=-14.9621 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 16:44:06] sample#13 up=414.03 778.52 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 16:46:46] sample#19 up=574.19 1089.39 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 16:49:26] sample#25 up=734.23 1399.52 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 16:52:05] sample#31 up=893.83 1709.51 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 16:54:45] sample#37 up=1053.12 2018.83 state=O5 rx=-14.9757 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 16:57:30] sample#43 up=1218.72 2340.42 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:00:10] sample#49 up=1378.33 2650.30 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:02:50] sample#55 up=1538.09 2961.05 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 17:05:29] sample#61 up=1697.60 3271.50 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 17:08:09] sample#67 up=1857.31 3581.32 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:10:55] sample#73 up=2023.11 3902.29 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:13:34] sample#79 up=2182.95 4180.24 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=None ppe=0
+[2026-12-30 17:16:14] sample#85 up=2342.37 4429.14 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 17:18:53] sample#91 up=2502.04 4679.30 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:21:33] sample#97 up=2661.51 4982.25 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0

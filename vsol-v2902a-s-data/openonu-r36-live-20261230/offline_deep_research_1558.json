@@ -1,0 +1,59 @@
+{
+  "ts": "2026-12-30T15:56-16:02+08:00",
+  "mode": "offline-only, RAM-only device untouched, COM3 held by soak_round2_1545.py PID 49960",
+  "stock_hgu_sfu_chain": {
+    "script": "sqfs_main_full/etc/uci-defaults/99_factory_mode",
+    "lines": 459,
+    "mode_decision_line": 445,
+    "mode_decision": "if [ $((DEVICETYPE % 10)) = 1 ] || [ \"$(/userfs/bin/ponmgr gpon get onuType)\" = \"onu type: sfu\" ]; then default_service sfu; default_wan sfu; else default_service hgu; default_wan hgu; fi",
+    "devicetype_source": "DEVICETYPE=$(vsproduct config devicetype)",
+    "binaries": {
+      "userfs/bin/ponmgr": ["onu type: sfu", "onu type: hgu", "onu type unknown!"],
+      "usr/bin/vsproduct": ["sys onutype sfu", "sys onutype hgu", "devicetype=%s"],
+      "usr/bin/tmgr": ["host_name", "ap_mode"]
+    },
+    "sfu_disabled_services": ["8021xd", "bird4", "call", "callloader", "ddns", "dnsmasq", "easycwmpd", "ksmbd", "miniupnpd", "mqtt_vccm", "ntpd", "obuspa", "odhcpd", "omcproxy", "p910nd", "stun-client", "swanctl", "syswan", "TMgr", "url_filter", "vsftpd", "vsol_easymesh", "wireless", "wsdd2"],
+    "hgu_disabled_services": ["bird4", "ddns", "ksmbd", "swanctl", "vsftpd", "wsdd2"],
+    "sfu_network_changes": ["uci add_list network.@device[0].ports=pon", "uci add_list network.@bridge-vlan[0].ports=pon", "uci delete firewall.@zone[1].masq"],
+    "sfu_wireless_cleanup": ["rm -f /etc/modules.d/vlanfilter", "rmmod vlanfilter", "del_list ra0/rai0 from @device[0].ports and @bridge-vlan[0].ports"],
+    "ui_and_gating": {
+      "TMgr": "/etc/config/TMgr host_name='HGU' + /etc/init.d/TMgr -> /usr/bin/tmgr -d",
+      "luci_menu": "/etc/config/custom newweb.custom_page.show_luci_menu='0' (vs_board_init sets 1 in factory mode)",
+      "multicast_module": "/etc/init.d/xponconfig:173 TCSUPPORT_PON_SFU_HGU_HYBRID -> gpon_igmp.ko vs xpon_igmp.ko"
+    },
+    "upstream_comment_id": 8214305727
+  },
+  "recovery_runbook_draft": {
+    "path": "uboot-research/RECOVERY-RUNBOOK-DRAFT.md",
+    "status": "DRAFT, not executed on device",
+    "mtd0_sha256": "430ffdb3e8591661f46ece6dd037ba2fd4f19b690d284e3c95d5be9e4b4bfae6",
+    "env_offset": "0x7c000",
+    "env_crc32_le": "0x91083592",
+    "env_vars": 78,
+    "bootloader_readonly_crc32_verified": "63aa6322",
+    "backup_slot_phys_offset": "0x2080000",
+    "backup_slot_size": "0x2000000",
+    "erase_block": "128 KiB (0x20000)",
+    "gates": ["help nand syntax check", "mtd0 read + CRC compare", "slave slot first 512 KiB compare", "bootflag/tclinux_info active slot check", "SPI-NAND WP + TTL + TFTP 192.168.1.101 check", "full 112 MiB backup retained"]
+  },
+  "procd_crash_semantics": {
+    "source": "openwrt/procd master signal.c",
+    "message": "<3>procd: Rebooting as procd has crashed\\n",
+    "mechanism": "crash_kmsg() writes directly to /dev/kmsg (bypasses syslog); handler sa_crash runs sync(); sleep(2); reboot(RB_AUTOBOOT)",
+    "signals": ["SIGSEGV", "SIGBUS"],
+    "excluded": ["watchdog timeout (instance watchdog timer expired)", "ubus disconnect", "SIGTERM/SIGINT/SIGUSR1/SIGUSR2/SIGPWR graceful shutdown", "kernel panic/oops", "PON Deactivate_ONU-ID"],
+    "round1_evidence": {
+      "last_healthy_sample": "13:03:38 uptime 4465.99 s O5 service_ready=true rx=-15.0169 dBm deact=0 oops=0 fdb_off=15 mdb_off=8 ppe=4",
+      "crash_line": "[ 4479.322949] procd: Rebooting as procd has crashed",
+      "reboot_line": "[ 4481.364674] reboot: Restarting system",
+      "delta_seconds": 2.042,
+      "matches_sleep_2": true,
+      "serial_command_effect": "interrupted U-Boot autoboot AFTER crash, causing UserName:/Password: login state; not the crash cause"
+    },
+    "binary_strings": {
+      "sqfs_main_full/sbin/procd": "contains 'Rebooting as procd has crashed'",
+      "tools/initramfs_extracted/sbin/procd": "contains 'Got unexpected signal %d' (newer format)"
+    },
+    "recommendation": "if recurring in round-2 soak, request procd debug symbols / core dump / larger udebug procd_log ring buffer from upstream"
+  }
+}

@@ -23,3 +23,7 @@ Related: openwrt/openwrt#27866, Sirherobrine23/openwrt@471e6901, Sirherobrine23/
 - **XG and XGS share one stock firmware image and one BoB config** (owner confirmed; both load `en7572.ko`, no `en7573.ko`, identical `A60993.elf.pm`/`.dm` and `/etc/lddla/bob.conf`, only `pon_mode` XGPON vs XGSPON and cmdline labels differ).
 - **xPON board-level DTS/image patch**: `H1447005189/openwrt:vsol-v2902a-s-xpon` -> `https://github.com/Sirherobrine23/openwrt/pull/7` (based on `Sirherobrine23/openwrt@airoha` / `471e6901`). Includes `art@6c80000` `calibration@60000`, `&i2c0 lddla@50` (`airoha,en7572`), `&xpon optical-frontends = <&en7572>`, `vsol_v2902a-s` initramfs-uImage.itb target.
 - `V2902A-S-adaptation-cheatsheet.md`: one-page hardware/partition/calibration/UART/bring-up summary.
+
+## 2026-12-30 update: OpenONU r36 full RAM-only working dataset
+
+- **`openonu-r36-live-20261230/`** — complete desensitized underlying data that brought VSOL V2902A-S XG to O5 + SFU + PPPoE real traffic on OpenONU `v20261230-r36`: raw serial logs, measurement scripts, JSON evidence, FDT/QDMA overlap arithmetic, A/B stability isolation, RAM footprint and consolidated report. `SETUP-AND-FINDINGS.md` is the reproducible quick-start; `MANIFEST.json` lists sha256 of every file. Operator LOID, PPPoE credentials and tokens are redacted.

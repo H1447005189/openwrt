@@ -16,3 +16,38 @@
 [2026-12-30 17:16:14] sample#85 up=2342.37 4429.14 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
 [2026-12-30 17:18:53] sample#91 up=2502.04 4679.30 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
 [2026-12-30 17:21:33] sample#97 up=2661.51 4982.25 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:24:13] sample#103 up=2821.14 5287.44 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:26:52] sample#109 up=2980.88 5593.09 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=13 mdb=8 ppe=0
+[2026-12-30 17:29:32] sample#115 up=3140.76 5899.83 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:32:12] sample#121 up=3300.50 6205.80 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:34:52] sample#127 up=3460.36 6510.03 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:37:32] sample#133 up=3620.65 6810.41 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:40:12] sample#139 up=3780.80 7117.25 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 17:42:52] sample#145 up=3940.85 7424.65 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:45:32] sample#151 up=4100.78 7731.09 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=8 ppe=0
+[2026-12-30 17:48:12] sample#157 up=4260.75 8038.09 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=8 ppe=0
+[2026-12-30 17:50:52] sample#163 up=4420.86 8346.36 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=7 mdb=0 ppe=0
+[2026-12-30 17:53:32] sample#169 up=4580.61 8652.29 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=0 ppe=0
+[2026-12-30 17:56:12] sample#175 up=4740.46 8959.00 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=15 mdb=0 ppe=0
+[2026-12-30 17:58:52] sample#181 up=4900.37 9265.58 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=13 mdb=0 ppe=0
+[2026-12-30 18:01:31] sample#187 up=5060.06 9571.84 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:04:11] sample#193 up=5219.84 9877.32 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:06:51] sample#199 up=5379.70 10187.05 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:09:31] sample#205 up=5539.78 10502.09 state=None rx=-15.0307 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:12:11] sample#211 up=5699.71 10816.67 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=13 mdb=0 ppe=0
+[2026-12-30 18:14:51] sample#217 up=5859.72 11131.57 state=O5 rx=-14.9757 deact=0 procd=0 oops=0 fdb=15 mdb=0 ppe=0
+[2026-12-30 18:17:31] sample#223 up=6019.59 11446.28 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:20:11] sample#229 up=6179.60 11761.29 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:22:51] sample#235 up=6339.39 12075.70 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:25:31] sample#241 up=6499.36 12390.50 state=O5 rx=-15.0031 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:28:11] sample#247 up=6659.42 12705.42 state=O5 rx=-14.9757 deact=0 procd=0 oops=0 fdb=14 mdb=0 ppe=0
+[2026-12-30 18:30:51] sample#253 up=6819.26 13017.29 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=15 mdb=None ppe=0
+[2026-12-30 18:33:31] sample#259 up=6979.26 13327.53 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=15 mdb=0 ppe=0
+[2026-12-30 18:36:10] sample#265 up=7139.06 13637.07 state=O5 rx=-15.0169 deact=0 procd=0 oops=0 fdb=16 mdb=0 ppe=2
+[2026-12-30 18:38:50] sample#271 up=7298.89 13946.33 state=O5 rx=-14.9894 deact=0 procd=0 oops=0 fdb=16 mdb=0 ppe=0
+[2026-12-30 18:47:43] sample#277 up=> state=None rx=None deact=None procd=None oops=None fdb=None mdb=None ppe=1
+[2026-12-30 19:00:26] sample#283 up=> state=None rx=None deact=None procd=None oops=None fdb=None mdb=None ppe=1
+[2026-12-30 19:13:10] sample#289 up=> state=None rx=None deact=None procd=None oops=None fdb=None mdb=None ppe=1
+[2026-12-30 19:25:53] sample#295 up=> state=None rx=None deact=None procd=None oops=None fdb=None mdb=None ppe=1
+[2026-12-30 19:38:37] sample#301 up=> state=None rx=None deact=None procd=None oops=None fdb=None mdb=None ppe=1
+[2026-12-30 19:39:02] stop after 301 samples, 0 reboot events

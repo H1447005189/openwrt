@@ -1,0 +1,7 @@
+{
+ "ts": "2026-12-30T19:40:01.186303",
+ "before": "",
+ "after_ctrlc": "^C\r\n\r\nroot@OpenONU:~# ",
+ "after_cr": "\r\nroot@OpenONU:~# ",
+ "shell_prompt_ok": true
+}

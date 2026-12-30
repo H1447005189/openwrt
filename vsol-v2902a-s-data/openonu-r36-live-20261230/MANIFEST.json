@@ -147,8 +147,8 @@
   {
    "name": "soak_b.log",
    "source": "tools/soak_b.log",
-   "sha256": "49fe176b93d6703df0eb14c0284f8a56f10c20bfd520b80663a5880b2ea890fe",
-   "bytes": 2050
+   "sha256": "c334d8115a04ec45a6e618b94e6e9eeb2efb0c2c13957d4f42e82ec2be405510",
+   "bytes": 6064
   },
   {
    "name": "resource_probe.py",
@@ -173,6 +173,42 @@
    "source": "VSOL-V2902A-S-TX暗态排查完整报告.md",
    "sha256": "4c4abcd81f4ee938bc708d25ee747a4f1e9c77a5ede121428f140d5fdac2ebad",
    "bytes": 255039
+  },
+  {
+   "name": "soak_b.jsonl",
+   "source": "tools/soak_b.jsonl",
+   "sha256": "a2cb5c3a8482d52cd4bcd4ecb84f5d964b4cabe524cc911b02a9b95400651fe7",
+   "bytes": 351812
+  },
+  {
+   "name": "final_r36_and_reboot_1942.json",
+   "source": "tools/final_r36_and_reboot_1942.json",
+   "sha256": "2685e53656896f0e806519b0f3127542f1deea7e1def27bd68fb81f232f3a6d5",
+   "bytes": 825
+  },
+  {
+   "name": "passive_probe_1940.json",
+   "source": "tools/passive_probe_1940.json",
+   "sha256": "48cf72d666b6bb5af756a99dfab0964440dbb5eb505a94c0bdecf6a84b038476",
+   "bytes": 80
+  },
+  {
+   "name": "clear_ps2_1940.json",
+   "source": "tools/clear_ps2_1940.json",
+   "sha256": "e48422776fcb5a8d1e950380dc9cd830a4903d4b7f4f12438f847e313b08e1c4",
+   "bytes": 169
+  },
+  {
+   "name": "resource_r36_sfu_b.json",
+   "source": "tools/resource_r36_sfu_b.json",
+   "sha256": "1bea976741dd3e5bbfe3288c2292a960604c648d4dec8b69f71aa8a08db37d49",
+   "bytes": 12838
+  },
+  {
+   "name": "resource_stock_v14.json",
+   "source": "tools/resource_stock_v14.json",
+   "sha256": "40ea8ce9b7ae0b63d1f0bfc31fe7d99e2f2d62aa5ae7252cc4822b21df5d430a",
+   "bytes": 6875
   }
  ]
 }

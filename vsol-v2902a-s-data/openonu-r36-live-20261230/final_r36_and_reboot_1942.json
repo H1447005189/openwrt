@@ -1,0 +1,10 @@
+{
+ "ts": "2026-12-30T19:40:47.187732",
+ "cmds": {
+  "uptime": "cat /proc/uptime\n\n11018.74 21115.27\n\nroot@OpenONU:~# ",
+  "pon_status": "ponctl status | head -n 22\n\n[line]\n\nactive_mode: xgpon\n\nconfigured_mode: xgpon\n\nlast_start_error: 0\n\nlifecycle: operational\n\nmode_pending: 0\n\noptical_signal: 1\n\npcs_profile: xgpon\n\npcs_profile_valid: 1\n\nphy_ready: 1\n\nrx_active: 1\n\nxgtc_sync: in-sync\n\n\n\n[frontend]\n\ncalibration: ready\n\nerror: 0\n\nrx_power_dbm: -15.02\n\ntemperature_celsius: 42.77\n\ntx_bias_ma: 12.09\n\ntx_gate_enabled: 1\n\ntx_power_dbm: 5.43\n\nvoltage_volts: 3.32\n\nroot@OpenONU:~# ",
+  "ppe_bind": "cat /sys/kernel/debug/ppe/bind\n\nroot@OpenONU:~# ",
+  "hw_offload": "uci get firewall.@defaults[0].flow_offloading_hw\n\n0\n\nroot@OpenONU:~# "
+ },
+ "reboot_sent": true
+}
